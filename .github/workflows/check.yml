@@ -80,6 +80,12 @@ jobs:
               if not m:
                   continue
               fm, body = m.group(1), m.group(2)
+              # The description is the RSS <description>, i.e. the excerpt in subscriber emails
+              dm = re.search(r'^description\s*=\s*"((?:[^"\\]|\\.)*)"', fm, re.M)
+              if not dm:
+                  errors.append(f"{p}: missing description in front matter (used as the email excerpt)")
+              elif len(dm.group(1).strip()) < 100:
+                  errors.append(f"{p}: description is {len(dm.group(1).strip())} chars, needs at least 100 (used as the email excerpt)")
               fim = re.search(r'^feature_image\s*=\s*"([^"]+)"', fm, re.M)
               if fim:
                   im = fim.group(1)

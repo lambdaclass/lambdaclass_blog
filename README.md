@@ -56,7 +56,7 @@ title = "My Post Title"
 date = 2026-12-01
 path = "my-post-title"
 slug = "my-post-title"
-description = "One or two sentences shown in link previews and search results (up to about 160 characters)."
+description = "A short abstract of the post, at least 100 characters. It is the excerpt subscribers see in the email, and its start is used in link previews and search results."
 
 [taxonomies]
 tag = ["ethereum", "cryptography"]
@@ -76,7 +76,7 @@ Your post starts here, in Markdown.
 | `date` | yes | Publication date, `YYYY-MM-DD`. Posts are sorted by it. |
 | `path` | yes | The URL: `blog.lambdaclass.com/<path>/`. Use the same value as the file name. Without it the post would land under `/posts/`, unlike every other post. |
 | `slug` | yes | Same value as `path`. |
-| `description` | recommended | Used for SEO, the RSS feed and link previews on X, Slack, etc. |
+| `description` | yes | Plain-text abstract, at least 100 characters (CI checks it). It is the RSS `<description>`, which Buttondown sends as the email excerpt, so write it for subscribers: no LaTeX, no HTML. Link previews and search results use its first ~160 characters. |
 | `tag` | recommended | Reuse existing tags (see below). |
 | `authors` | yes | List of names, e.g. `["Jane Doe", "John Roe"]`. |
 | `feature_image` | recommended | Cover image at the top of the post, on the home page and in link previews. If it is missing, a default LambdaClass image is used for previews. |
