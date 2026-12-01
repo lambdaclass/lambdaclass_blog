@@ -96,7 +96,7 @@ jobs:
           # it is the RSS <description>, i.e. the excerpt in subscriber emails.
           # Only added posts are checked, so edits to older posts aren't blocked.
           added = subprocess.check_output(
-              ["git", "diff", "--name-only", "--diff-filter=A", f"origin/{base_ref}...HEAD"], text=True
+              ["git", "diff", "--name-only", "--no-renames", "--diff-filter=A", f"origin/{base_ref}...HEAD"], text=True
           ).splitlines()
           for p in added:
               if not (p.startswith("content/posts/") and p.endswith(".md") and os.path.exists(p)):
