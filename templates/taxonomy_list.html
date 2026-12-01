@@ -2,6 +2,8 @@
 
 {% block title %}Topics - {{ config.title }}{% endblock %}
 
+{% block description %}Browse LambdaClass Blog articles by topic: {{ terms | sort(attribute="page_count") | reverse | slice(end=8) | map(attribute="name") | join(sep=", ") }} and more.{% endblock %}
+
 {% block content %}
 <section class="taxonomy-list-page wrap">
     <header class="listing-head">

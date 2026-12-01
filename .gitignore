@@ -29,3 +29,6 @@ result
 
 # macOS
 .DS_Store
+
+# Zola resized-image cache
+static/processed_images/

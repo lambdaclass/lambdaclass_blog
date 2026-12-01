@@ -1,3 +1,4 @@
+{% import "macros/img.html" as img %}
 {#- One row in a listing (all articles, a topic): text on the left, cover on the right. -#}
 {% macro river_item(page) %}
 <li class="river-item{% if not page.extra.feature_image %} no-media{% endif %}">
@@ -18,7 +19,7 @@
     </div>
     {% if page.extra.feature_image %}
     <a href="{{ page.permalink }}" class="river-media" tabindex="-1" aria-hidden="true">
-        <img src="{{ get_url(path=page.extra.feature_image) }}" alt="" loading="lazy">
+        {{ img::thumb(path=page.extra.feature_image, sizes="(max-width: 640px) 100vw, 240px") }}
     </a>
     {% endif %}
 </li>

@@ -1,0 +1,28 @@
+{#-
+  Responsive, build-time-resized images. Feature images are often multi-megabyte
+  originals; these macros serve WebP at the size each slot actually needs and set
+  width/height so the layout does not shift while images load.
+-#}
+
+{#- A 3:2 cropped thumbnail for cards and listing rows. -#}
+{% macro thumb(path, sizes="(max-width: 640px) 100vw, 33vw") %}
+{%- set p = path | trim_start_matches(pat="/") -%}
+{%- set s = resize_image(path=p, width=480, height=320, op="fill", format="webp", quality=78) -%}
+{%- set l = resize_image(path=p, width=960, height=640, op="fill", format="webp", quality=74) -%}
+<img src="{{ s.url }}" srcset="{{ s.url }} 480w, {{ l.url }} 960w" sizes="{{ sizes }}" width="480" height="320" alt="" loading="lazy" decoding="async">
+{%- endmacro thumb %}
+
+{#- The full image, uncropped, scaled to fit a column. `priority` for the image that is the page's LCP. -#}
+{% macro fit(path, alt="", sizes="100vw", priority=false) %}
+{%- set p = path | trim_start_matches(pat="/") -%}
+{%- set m = resize_image(path=p, width=800, op="fit_width", format="webp", quality=80) -%}
+{%- set l = resize_image(path=p, width=1600, op="fit_width", format="webp", quality=76) -%}
+<img src="{{ m.url }}" srcset="{{ m.url }} {{ m.width }}w, {{ l.url }} {{ l.width }}w" sizes="{{ sizes }}" width="{{ m.width }}" height="{{ m.height }}" alt="{{ alt }}" {% if priority %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+{%- endmacro fit %}
+
+{#- A 1200x630 JPEG for Open Graph / Twitter cards (what social networks expect). -#}
+{% macro og_url(path) -%}
+{%- set p = path | trim_start_matches(pat="/") -%}
+{%- set o = resize_image(path=p, width=1200, height=630, op="fill", format="jpg", quality=82) -%}
+{{ o.url }}
+{%- endmacro og_url %}

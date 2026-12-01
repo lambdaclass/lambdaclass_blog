@@ -1,3 +1,4 @@
+{% import "macros/img.html" as img %}
 {% extends "base.html" %}
 
 {% block title %}{{ page.title }} - {{ config.title }}{% endblock %}
@@ -28,7 +29,10 @@
 <meta property="og:title" content="{{ page.title }}">
 <meta property="og:description" content="{% if page.description %}{{ page.description | truncate(length=160) }}{% elif page.summary %}{{ page.summary | striptags | truncate(length=160) }}{% else %}{{ config.description }}{% endif %}">
 <meta property="og:url" content="{{ page.permalink }}">
-<meta property="og:image" content="{% if page.extra.feature_image %}{{ get_url(path=page.extra.feature_image) }}{% else %}{{ get_url(path="images/og-default.jpg") }}{% endif %}">
+<meta property="og:image" content="{% if page.extra.feature_image %}{{ img::og_url(path=page.extra.feature_image) }}{% else %}{{ get_url(path="images/og-default.jpg") }}{% endif %}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ page.title }}">
 <meta property="article:published_time" content="{{ page.date }}">
 {% if page.updated %}<meta property="article:modified_time" content="{{ page.updated }}">{% endif %}
 {% if page.taxonomies.tag %}{% for tag in page.taxonomies.tag %}<meta property="article:tag" content="{{ tag }}">
@@ -38,8 +42,50 @@
 {% block twitter_tags %}
 <meta name="twitter:title" content="{{ page.title }}">
 <meta name="twitter:description" content="{% if page.description %}{{ page.description | truncate(length=160) }}{% elif page.summary %}{{ page.summary | striptags | truncate(length=160) }}{% else %}{{ config.description }}{% endif %}">
-<meta name="twitter:image" content="{% if page.extra.feature_image %}{{ get_url(path=page.extra.feature_image) }}{% else %}{{ get_url(path="images/og-default.jpg") }}{% endif %}">
+<meta name="twitter:image" content="{% if page.extra.feature_image %}{{ img::og_url(path=page.extra.feature_image) }}{% else %}{{ get_url(path="images/og-default.jpg") }}{% endif %}">
 {% endblock twitter_tags %}
+
+{% block head_extra %}
+{%- set desc = page.description | default(value=page.summary | default(value="") | striptags) | truncate(length=300) -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": {{ page.permalink ~ "#article" | json_encode | safe }},
+      "mainEntityOfPage": {{ page.permalink | json_encode | safe }},
+      "headline": {{ page.title | json_encode | safe }},
+      "description": {{ desc | json_encode | safe }},
+      "datePublished": {{ page.date | json_encode | safe }},
+      "dateModified": {{ page.updated | default(value=page.date) | json_encode | safe }},
+      {% if page.extra.feature_image %}"image": {{ img::og_url(path=page.extra.feature_image) | json_encode | safe }},{% endif %}
+      "author": [{% for a in page.extra.authors | default(value=[]) %}{"@type": "Person", "name": {{ a | json_encode | safe }}}{% if not loop.last %}, {% endif %}{% endfor %}],
+      "publisher": {"@id": {{ config.base_url ~ "/#organization" | json_encode | safe }}},
+      "keywords": {{ page.taxonomies.tag | default(value=[]) | join(sep=", ") | json_encode | safe }},
+      "wordCount": {{ page.word_count }},
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Organization",
+      "@id": {{ config.base_url ~ "/#organization" | json_encode | safe }},
+      "name": "LambdaClass",
+      "url": "https://lambdaclass.com",
+      "logo": {{ get_url(path="favicon-32x32.png") | json_encode | safe }},
+      "sameAs": ["https://github.com/lambdaclass", "https://x.com/class_lambda"]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Blog", "item": {{ config.base_url ~ "/" | json_encode | safe }}}{% if page.taxonomies.tag %},
+        {"@type": "ListItem", "position": 2, "name": {{ page.taxonomies.tag | first | title | json_encode | safe }}, "item": {{ get_taxonomy_url(kind="tag", name=page.taxonomies.tag | first) | json_encode | safe }}}{% endif %},
+        {"@type": "ListItem", "position": {% if page.taxonomies.tag %}3{% else %}2{% endif %}, "name": {{ page.title | json_encode | safe }}}
+      ]
+    }
+  ]
+}
+</script>
+{% endblock head_extra %}
 
 {% block content %}
 <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
@@ -66,7 +112,7 @@
 
     {% if page.extra.feature_image %}
     <div class="post-hero-image">
-        <img src="{{ get_url(path=page.extra.feature_image) }}" alt="{{ page.title }}">
+        {{ img::fit(path=page.extra.feature_image, alt=page.title, sizes="(max-width: 1040px) 100vw, 960px", priority=true) }}
     </div>
     {% endif %}
 

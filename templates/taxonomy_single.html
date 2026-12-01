@@ -1,7 +1,11 @@
 {% import "macros/listing.html" as listing %}
 {% extends "base.html" %}
 
-{% block title %}{{ term.name | title }} - {{ config.title }}{% endblock %}
+{% block title %}{{ term.name | title }}{% if paginator and paginator.current_index > 1 %} - Page {{ paginator.current_index }}{% endif %} - {{ config.title }}{% endblock %}
+
+{% block description %}{%- set recent = term.pages | slice(end=2) | map(attribute="title") | join(sep="; ") -%}
+{%- set n = term.pages | length -%}{%- set d = n ~ " LambdaClass articles about " ~ term.name ~ ", including " ~ recent -%}
+{{ d | truncate(length=155) }}{% endblock %}
 
 {% block content %}
 <section class="taxonomy-page wrap">

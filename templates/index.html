@@ -1,6 +1,34 @@
+{% import "macros/img.html" as img %}
 {% extends "base.html" %}
 
 {% block title %}{{ config.title }} - Technical Insights{% endblock %}
+
+{% block head_extra %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": {{ config.base_url ~ "/#website" | json_encode | safe }},
+      "url": {{ config.base_url ~ "/" | json_encode | safe }},
+      "name": {{ config.title | json_encode | safe }},
+      "description": {{ config.description | json_encode | safe }},
+      "publisher": {"@id": {{ config.base_url ~ "/#organization" | json_encode | safe }}},
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Organization",
+      "@id": {{ config.base_url ~ "/#organization" | json_encode | safe }},
+      "name": "LambdaClass",
+      "url": "https://lambdaclass.com",
+      "logo": {{ get_url(path="favicon-32x32.png") | json_encode | safe }},
+      "sameAs": ["https://github.com/lambdaclass", "https://x.com/class_lambda"]
+    }
+  ]
+}
+</script>
+{% endblock head_extra %}
 
 {% block content %}
 {% set section = get_section(path="posts/_index.md", metadata_only=false) %}
@@ -26,7 +54,7 @@
         <article class="lead">
             {% if lead.extra.feature_image %}
             <a href="{{ lead.permalink }}" class="lead-media" tabindex="-1" aria-hidden="true">
-                <img src="{{ get_url(path=lead.extra.feature_image) }}" alt="">
+                {{ img::fit(path=lead.extra.feature_image, sizes="(max-width: 900px) 100vw, 55vw", priority=true) }}
             </a>
             {% endif %}
             <div class="lead-body">
@@ -62,7 +90,7 @@
                 <article class="card">
                     {% if page.extra.feature_image %}
                     <a href="{{ page.permalink }}" class="card-media" tabindex="-1" aria-hidden="true">
-                        <img src="{{ get_url(path=page.extra.feature_image) }}" alt="" loading="lazy">
+                        {{ img::thumb(path=page.extra.feature_image) }}
                     </a>
                     {% endif %}
                     {% if page.taxonomies.tag %}
