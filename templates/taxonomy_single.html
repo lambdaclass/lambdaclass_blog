@@ -7,6 +7,9 @@
 {%- set n = term.pages | length -%}{%- set d = n ~ " LambdaClass articles about " ~ term.name ~ ", including " ~ recent -%}
 {{ d | truncate(length=155) }}{% endblock %}
 
+{#- Topics with only one or two articles are thin pages; keep them out of the index but let crawlers follow their links. -#}
+{% block robots %}{% if term.pages | length < 3 %}<meta name="robots" content="noindex, follow">{% endif %}{% endblock %}
+
 {% block content %}
 <section class="taxonomy-page wrap">
     <header class="listing-head">
