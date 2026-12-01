@@ -15,9 +15,17 @@
 {#- The full image, uncropped, scaled to fit a column. `priority` for the image that is the page's LCP. -#}
 {% macro fit(path, alt="", sizes="100vw", priority=false) %}
 {%- set p = path | trim_start_matches(pat="/") -%}
-{%- set m = resize_image(path=p, width=800, op="fit_width", format="webp", quality=80) -%}
-{%- set l = resize_image(path=p, width=1600, op="fit_width", format="webp", quality=76) -%}
+{#- Never upscale: narrow originals are served at their own width. -#}
+{%- set meta = get_image_metadata(path=p) -%}{%- set w = meta.width -%}
+{%- if w > 800 %}{% set mw = 800 %}{% else %}{% set mw = w %}{% endif -%}
+{%- set m = resize_image(path=p, width=mw, op="fit_width", format="webp", quality=80) -%}
+{%- if w > 800 -%}
+{%- if w > 1600 %}{% set lw = 1600 %}{% else %}{% set lw = w %}{% endif -%}
+{%- set l = resize_image(path=p, width=lw, op="fit_width", format="webp", quality=76) -%}
 <img src="{{ m.url }}" srcset="{{ m.url }} {{ m.width }}w, {{ l.url }} {{ l.width }}w" sizes="{{ sizes }}" width="{{ m.width }}" height="{{ m.height }}" alt="{{ alt }}" {% if priority %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+{%- else -%}
+<img src="{{ m.url }}" width="{{ m.width }}" height="{{ m.height }}" alt="{{ alt }}" {% if priority %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+{%- endif -%}
 {%- endmacro fit %}
 
 {#- A 1200x630 JPEG for Open Graph / Twitter cards (what social networks expect). -#}

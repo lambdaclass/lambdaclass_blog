@@ -1,0 +1,26 @@
+{#-
+  A page's description: its front-matter `description`, else its summary, else
+  the start of its text. Half the posts have no description, and no post uses a
+  <!-- more --> summary, so without the last fallback they showed nothing.
+-#}
+{% macro describe(page, length=160) -%}
+{%- if page.description -%}{{ page.description | truncate(length=length) }}
+{%- elif page.summary -%}{{ page.summary | striptags | trim | truncate(length=length) }}
+{%- elif page.content is containing("<p>") -%}{{ page.content | split(pat="<p>") | nth(n=1) | split(pat="</p>") | first | striptags | trim | truncate(length=length) }}
+{%- else -%}{{ page.content | striptags | trim | truncate(length=length) }}
+{%- endif -%}
+{%- endmacro describe %}
+
+{#- Open Graph and Twitter tags for listing pages (posts use their own, in post.html). -#}
+{% macro social(title, description, url) %}
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ url }}">
+<meta property="og:image" content="{{ get_url(path="images/og-default.jpg") }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:title" content="{{ title }}">
+<meta name="twitter:description" content="{{ description }}">
+<meta name="twitter:image" content="{{ get_url(path="images/og-default.jpg") }}">
+{% endmacro social %}

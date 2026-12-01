@@ -1,8 +1,9 @@
+{% import "macros/seo.html" as seo %}
 {% extends "base.html" %}
 
 {% block title %}{{ page.title }} - {{ config.title }}{% endblock %}
 
-{% block description %}{% if page.description %}{{ page.description | truncate(length=160) }}{% elif page.summary %}{{ page.summary | striptags | truncate(length=160) }}{% else %}{{ config.description }}{% endif %}{% endblock %}
+{% block description %}{{ seo::describe(page=page) }}{% endblock %}
 
 {% block canonical %}{{ page.permalink }}{% endblock %}
 

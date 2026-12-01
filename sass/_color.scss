@@ -51,3 +51,7 @@
 .eyebrow a { color: var(--lc-link); }
 .eyebrow a:hover { text-decoration: underline; text-underline-offset: 2px; }
 .masthead-meta a, .section-head a { color: var(--lc-link); }
+
+// Tag names are shown as written (so "AI", "RSA", "zkVM" survive); just capitalise the first letter.
+.topic-name, .taxonomy-page .listing-head h1 { display: inline-block; }
+.topic-name::first-letter, .taxonomy-page .listing-head h1::first-letter { text-transform: uppercase; }
