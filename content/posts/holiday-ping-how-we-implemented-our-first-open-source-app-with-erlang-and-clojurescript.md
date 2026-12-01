@@ -1,6 +1,7 @@
 +++
 title = "Holiday Ping: how we implemented our first open source app with Erlang and Clojurescript"
 date = 2017-11-14
+path = "holiday-ping-how-we-implemented-our-first-open-source-app-with-erlang-and-clojurescript"
 slug = "holiday-ping-how-we-implemented-our-first-open-source-app-with-erlang-and-clojurescript"
 description = "After almost ten years of working as a developer for different companies, two years ago I started my own company LambdaClass. I did so…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/After_the_Battle_of_Grunwald_-_Alfons_Mucha.jpg
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["API", "Erlang", "Clojure", "Postgresql"]
+tag = ["API", "Erlang", "Clojure", "Postgresql"]
 +++
 
 After almost ten years of working as a developer for different companies, two years ago I started my own company [LambdaClass](https://github.com/lambdaclass/). I did so because I wanted to have more freedom in choosing the type of projects and team I work with.

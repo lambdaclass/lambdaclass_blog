@@ -1,6 +1,7 @@
 +++
 title = "lambdaworks - recap and updated roadmap"
 date = 2024-09-24
+path = "lambdaworks-recap-and-updated-roadmap"
 slug = "lambdaworks-recap-and-updated-roadmap"
 
 [extra]

@@ -1,6 +1,7 @@
 +++
 title = "Lambdaworks Design and Usage: Part 1 - Finite Fields"
 date = 2024-01-02
+path = "lambdaworks-design-and-usage-part-1-finite-fields"
 slug = "lambdaworks-design-and-usage-part-1-finite-fields"
 
 [extra]

@@ -1,6 +1,7 @@
 +++
 title = "Languages I want to learn and use this 2014"
 date = 2014-04-01
+path = "languages-i-want-to-learn-and-use-this-2014"
 slug = "languages-i-want-to-learn-and-use-this-2014"
 description = "Take aim much higher than the mark"
 

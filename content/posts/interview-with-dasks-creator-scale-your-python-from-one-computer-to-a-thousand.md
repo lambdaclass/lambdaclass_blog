@@ -1,6 +1,7 @@
 +++
 title = "Interview with Dask’s creator: Scale your Python from one computer to a thousand"
 date = 2019-09-03
+path = "interview-with-dasks-creator-scale-your-python-from-one-computer-to-a-thousand"
 slug = "interview-with-dasks-creator-scale-your-python-from-one-computer-to-a-thousand"
 description = "My love for building distributed systems with Erlang, databases and fetching huge volumes of data still lives on. But nowadays I want to…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.18.43---PM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Data Science", "Distributed Systems", "Python"]
+tag = ["Data Science", "Distributed Systems", "Python"]
 +++
 
 My love for building distributed systems with Erlang, databases and fetching huge volumes of data still lives on. But nowadays I want to have better theoretical and practical tools to understand the data. That is why I have been seriously studying probability, statistics and getting better at Python, numpy, pandas, scikit-learn, scipy and R. If you have read my earlier interviews you are probably aware of this.

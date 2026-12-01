@@ -1,6 +1,7 @@
 +++
 title = "The eleventh year: what to do after having taught yourself programming in ten years"
 date = 2015-01-11
+path = "the-eleventh-year-what-to-do-after-having-taught-yourself-programming-in-ten-years"
 slug = "the-eleventh-year-what-to-do-after-having-taught-yourself-programming-in-ten-years"
 description = "You have followed the “Teach Yourself Programming in Ten Years” advice. Now what?"
 

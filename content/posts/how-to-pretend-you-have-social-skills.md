@@ -1,6 +1,7 @@
 +++
 title = "How to pretend you have social skills"
 date = 2018-08-14
+path = "how-to-pretend-you-have-social-skills"
 slug = "how-to-pretend-you-have-social-skills"
 description = "This time I decided to do something uncommon. I have asked Martina Cantaro, a psychologist that works for our company Lambdaclass, to write…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Va--clavBROZ--I--K-Defenestrace.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Programming", "Soft Skills"]
+tag = ["Programming", "Soft Skills"]
 +++
 
 ![](/images/max/2000/1-Zn-cHY_cpFVxmhkIAwhYzw.png)A software company from another dimension

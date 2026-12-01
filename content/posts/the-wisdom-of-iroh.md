@@ -1,6 +1,7 @@
 +++
 title = "The Wisdom of Iroh"
 date = 2025-04-09
+path = "the-wisdom-of-iroh"
 slug = "the-wisdom-of-iroh"
 description = "We interview the team developing Iroh, a Rust peer-to-peer library that just works. "
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Carl_Blechen_-_Waldweg_bei_Spandau_-_Google_Art
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Distributed Systems", "Distributed Computing"]
+tag = ["Distributed Systems", "Distributed Computing"]
 +++
 
 As we’ve written before, most of us at Lambda are internet natives. The formative experiences that made us who we are include meeting people on the other side of the world through IRC, sharing knowledge, media, and code via BitTorrent, wikipedia, and software version control systems, the birth of the first search engines, and the feeling that _everything_  was accessible. We then grew up and found frustration that this experience did not yet extend to the financial tasks needed to be an adult, and that terms like _walled garden_  better described the new state of our internet home.

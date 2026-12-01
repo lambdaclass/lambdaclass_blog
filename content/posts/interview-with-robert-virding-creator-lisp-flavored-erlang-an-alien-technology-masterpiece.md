@@ -1,6 +1,7 @@
 +++
 title = "Interview with Robert Virding, creator of Lisp Flavored Erlang, an alien technology masterpiece"
 date = 2016-02-29
+path = "interview-with-robert-virding-creator-lisp-flavored-erlang-an-alien-technology-masterpiece"
 slug = "interview-with-robert-virding-creator-lisp-flavored-erlang-an-alien-technology-masterpiece"
 description = "This time I interviewed Robert Virding, co-creator of Erlang and creator of Lisp Flavored Erlang (LFE). I am an Erlang developer and Lisp…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/William-Adolphe_Bouguereau_-1825-1905-_-_Not_To
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Functional Programming", "Erlang", "Development"]
+tag = ["Functional Programming", "Erlang", "Development"]
 +++
 
 ![](/images/max/2000/1-0_N8_5MqdROjW5duRb6Dpw.png)As you might know zombies, skeletons and momies are good friends of aliens

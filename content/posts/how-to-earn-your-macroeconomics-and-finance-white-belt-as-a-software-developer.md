@@ -1,6 +1,7 @@
 +++
 title = "How to earn your Macroeconomics and Finance white belt (as a software developer)"
 date = 2019-03-07
+path = "how-to-earn-your-macroeconomics-and-finance-white-belt-as-a-software-developer"
 slug = "how-to-earn-your-macroeconomics-and-finance-white-belt-as-a-software-developer"
 description = "I was always interested in economics. However until a few years ago I never really studied finance. Since I decided to change that, I have…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Iva--n_el_Terrible_y_su_hijo-_por_Ilia--_Repin.
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Finance"]
+tag = ["Finance"]
 +++
 
 ![](/images/max/2000/1-DqV2jwq55q04VQDnm1lP-A.jpeg)

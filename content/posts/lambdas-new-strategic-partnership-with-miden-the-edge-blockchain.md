@@ -1,6 +1,7 @@
 +++
 title = "Lambda's new strategic partnership with Miden: the Edge blockchain"
 date = 2025-05-05
+path = "lambdas-new-strategic-partnership-with-miden-the-edge-blockchain"
 slug = "lambdas-new-strategic-partnership-with-miden-the-edge-blockchain"
 
 [extra]

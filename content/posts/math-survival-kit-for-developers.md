@@ -1,6 +1,7 @@
 +++
 title = "Math Survival Kit for Developers"
 date = 2022-08-19
+path = "math-survival-kit-for-developers"
 slug = "math-survival-kit-for-developers"
 
 [extra]
@@ -8,7 +9,7 @@ feature_image = "/images/2025/12/Gallen_Kallela_The_Forging_of_the_Sampo.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Math", "cryptography"]
+tag = ["Math", "cryptography"]
 +++
 
 ## Introduction

@@ -1,6 +1,7 @@
 +++
 title = "For the first time, enjoy all the talks of BuzzConf 2020 online and free of charge!"
 date = 2020-07-26
+path = "for-the-first-time-enjoy-all-the-talks-of-buzzconf-2020-online-and-free-of-charge"
 slug = "for-the-first-time-enjoy-all-the-talks-of-buzzconf-2020-online-and-free-of-charge"
 description = "Enjoy talks on functional programming, Julia, Python, data science, machine learning, observability, operating systems and more!"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Schubert_Ulysses_and_Circe.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Conference", "Data Science", "Julia", "Programming", "Functional Programming"]
+tag = ["Conference", "Data Science", "Julia", "Programming", "Functional Programming"]
 +++
 
 ### Come see BuzzConf 2020, a software and data science conference, open and online for one and for all!

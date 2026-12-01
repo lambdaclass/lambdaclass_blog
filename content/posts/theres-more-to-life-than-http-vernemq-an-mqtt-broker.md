@@ -1,6 +1,7 @@
 +++
 title = "There’s more to life than HTTP: VerneMQ a high-performance and distributed MQTT broker"
 date = 2018-09-05
+path = "theres-more-to-life-than-http-vernemq-an-mqtt-broker"
 slug = "theres-more-to-life-than-http-vernemq-an-mqtt-broker"
 description = "At LambdaClass and our blog This is not a Monad tutorial we are a big fans of exploring new topics, different operating systems, platforms…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Joan_of_arc_interrogation.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Programming", "Mqtt", "Protocol"]
+tag = ["Programming", "Mqtt", "Protocol"]
 +++
 
 ![](/images/max/2000/1-vHHvudyYcHEpI5d52doOcQ.png)

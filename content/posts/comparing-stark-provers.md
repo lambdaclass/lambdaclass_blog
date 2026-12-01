@@ -1,6 +1,7 @@
 +++
 title = "Comparing STARK provers: Miden and Starknet"
 date = 2024-01-12
+path = "comparing-stark-provers"
 slug = "comparing-stark-provers"
 
 [extra]

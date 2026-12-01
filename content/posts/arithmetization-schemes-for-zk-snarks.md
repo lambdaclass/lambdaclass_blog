@@ -1,6 +1,7 @@
 +++
 title = "Arithmetization schemes for ZK-SNARKs"
 date = 2023-01-14
+path = "arithmetization-schemes-for-zk-snarks"
 slug = "arithmetization-schemes-for-zk-snarks"
 
 [extra]
@@ -8,7 +9,7 @@ feature_image = "/images/2025/12/Siege-alesia-vercingetorix-jules-cesar.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zero knowledge proofs"]
+tag = ["zero knowledge proofs"]
 +++
 
 ## Introduction

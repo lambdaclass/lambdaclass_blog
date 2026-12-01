@@ -1,6 +1,7 @@
 +++
 title = "Why we believe that Pod, an optimal-latency, censorship-free, and accountable generalized consensus layer, is a groundbreaking technology for blockchains and distributed systems"
 date = 2025-02-13
+path = "why-we-believe-that-pod-an-optimal-latency-censorship-free-and-accountable-generalized-consensus-layer-is-a-groundbreaking-technology-for-blockchains-and-distributed-systems"
 slug = "why-we-believe-that-pod-an-optimal-latency-censorship-free-and-accountable-generalized-consensus-layer-is-a-groundbreaking-technology-for-blockchains-and-distributed-systems"
 
 [extra]

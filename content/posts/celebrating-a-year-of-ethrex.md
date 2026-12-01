@@ -1,6 +1,7 @@
 +++
 title = "Celebrating a year of ethrex"
 date = 2025-05-16
+path = "celebrating-a-year-of-ethrex"
 slug = "celebrating-a-year-of-ethrex"
 description = "We celebrate a year of development on ethrex and talk about what sets it apart."
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Jean-Le--on_Ge--ro--me_-_Louis_XIV_and_Moliere.
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["ethereum", "ethrex"]
+tag = ["ethereum", "ethrex"]
 +++
 
 We have been working at LambdaClass on an Ethereum L1 Execution and L2 client called ethrex since June 2024. Now that it's maturing and[ _recently added to Hive_](https://github.com/ethereum/hive/pull/1286), we think it's time to talk about it a bit and highlight what sets it apart from others. 

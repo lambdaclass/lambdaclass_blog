@@ -1,6 +1,7 @@
 +++
 title = "A walkthrough on the open source Aleo VM implemented with Arkworks and blockchain implemented with Tendermint"
 date = 2023-02-03
+path = "open-source-aleo-vm-implemented-with-arkworks-and-blockchain-implemented-with-tendermint"
 slug = "open-source-aleo-vm-implemented-with-arkworks-and-blockchain-implemented-with-tendermint"
 
 [extra]
@@ -8,7 +9,7 @@ feature_image = "/images/2025/12/Ani--bal_vencedor_que_por_primera_vez_mira_Ital
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Vm", "Distributed Systems"]
+tag = ["Vm", "Distributed Systems"]
 +++
 
 ## Introduction
@@ -40,7 +41,7 @@ You can see the code for this implementation [here](https://github.com/AleoHQ/al
 
 ### Design considerations
 
-![](/images/external/architecture.png?raw=true)
+![](/images/external/architecture.png)
 
 Considering the VM implementation and the requirements from the blockchain, we had to make several design decisions on the consensus layer. Here's a general overview of how Tendermint Core was implemented:
 

@@ -1,6 +1,7 @@
 +++
 title = "What every developer needs to know about elliptic curves"
 date = 2022-08-06
+path = "what-every-developer-needs-to-know-about-elliptic-curves"
 slug = "what-every-developer-needs-to-know-about-elliptic-curves"
 
 [extra]
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Jose--_Moreno_Carbonero_-_Fundacio--n_de_Buenos
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["cryptography", "elliptic curves", "Math"]
+tag = ["cryptography", "elliptic curves", "Math"]
 +++
 
 Elliptic curves (EC) have become one of the most useful tools for modern cryptography. They were proposed in the 1980s and became widespread used after 2004. Its main advantage is that it offers smaller key sizes to attain the same level of security of other methods, resulting in smaller storage and transmission requirements. For example, EC cryptography (ECC) needs 256-bit keys to attain the same level of security as a 3000-bit key using RSA (another public-key cryptographic system, born in the late 70s). ECC and RSA work by hiding things inside a certain mathematical structure known as a finite cyclic group (we will explain this soon). The hiding is done rather in plain sight: you could break the system if you could reverse the math trick (spoiler alert: if done properly, it would take you several lifetimes). It is as if you put $1.000.000 inside an unbreakable glass box and anyone could take it if they could break it.

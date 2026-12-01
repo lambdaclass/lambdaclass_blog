@@ -1,6 +1,7 @@
 +++
 title = "Interview with Nenad Rakocevic about Red, a Rebol inspired programming language"
 date = 2015-08-28
+path = "interview-with-nenad-rakocevic-about-red-a-rebol-inspired-programming-language"
 slug = "interview-with-nenad-rakocevic-about-red-a-rebol-inspired-programming-language"
 description = "After our last interview with Brian McKenna for This is not a Monad tutorial we interviewed Nenad Rakocevic, creator of the Red programming…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Copy_after_Jan_van_Huchtenburgh_-Haarlem_1647-A
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Programming", "Programming Languages"]
+tag = ["Programming", "Programming Languages"]
 +++
 
 After our [last interview with Brian McKenna](https://medium.com/this-is-not-a-monad-tutorial/interview-with-brian-mckenna-about-roy-purescript-haskell-idris-and-dependent-types-63bb1289ea3d) for [This is not a Monad tutorial](https://medium.com/this-is-not-a-monad-tutorial) we interviewed [Nenad Rakocevic](https://github.com/dockimbel), creator of the [Red](http://www.red-lang.org/) programming language.

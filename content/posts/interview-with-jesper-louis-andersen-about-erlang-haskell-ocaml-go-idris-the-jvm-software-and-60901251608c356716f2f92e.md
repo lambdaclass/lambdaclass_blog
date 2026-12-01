@@ -1,6 +1,7 @@
 +++
 title = "Interview with Jesper Louis Andersen about Erlang, Haskell, OCaml, Go, Idris, the JVM, software and…"
 date = 2015-12-29
+path = "interview-with-jesper-louis-andersen-about-erlang-haskell-ocaml-go-idris-the-jvm-software-and-60901251608c356716f2f92e"
 slug = "interview-with-jesper-louis-andersen-about-erlang-haskell-ocaml-go-idris-the-jvm-software-and-60901251608c356716f2f92e"
 description = "This is part II of the interview with Jesper Louis Andersen. You can read part I here. This part of the interview is mostly about Erlang…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Anton_van_Dyck_-_Samson_and_Delilah_-_Google_Ar
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Functional Programming", "Erlang", "Java"]
+tag = ["Functional Programming", "Erlang", "Java"]
 +++
 
 ### Interview with Jesper Louis Andersen about Erlang, Haskell, OCaml, Go, Idris, the JVM, software and protocol design — PART II

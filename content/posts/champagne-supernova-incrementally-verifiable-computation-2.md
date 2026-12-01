@@ -1,6 +1,7 @@
 +++
 title = "Champagne SuperNova, incrementally verifiable computation"
 date = 2023-02-02
+path = "champagne-supernova-incrementally-verifiable-computation-2"
 slug = "champagne-supernova-incrementally-verifiable-computation-2"
 
 [extra]
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Abel-_Joseph_-_Self-Portrait_in_the_Studio_-_Go
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zero knowledge proofs"]
+tag = ["zero knowledge proofs"]
 +++
 
 ## Introduction

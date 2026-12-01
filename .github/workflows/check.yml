@@ -1,0 +1,100 @@
+name: Check Zola Build
+
+on:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Nix
+        uses: cachix/install-nix-action@v27
+        with:
+          nix_path: nixpkgs=channel:nixos-unstable
+
+      - name: Build with Zola
+        run: nix develop --command zola build
+
+      - name: Minify CSS
+        run: nix develop --command sh -c 'find public -name "*.css" -exec lightningcss --minify {} -o {} \;'
+
+      - name: Minify JS
+        run: nix develop --command sh -c 'find public -name "*.js" ! -name "*.min.js" -exec terser {} -o {} -c -m \;'
+
+      - name: Check tags and changed post assets
+        run: |
+          python3 - << 'EOF'
+          import glob, os, re, subprocess, sys
+          from collections import defaultdict
+
+          errors = []
+          tag_slugs = defaultdict(set)
+
+          for p in sorted(glob.glob("content/posts/*.md")):
+              if p.endswith("_index.md"):
+                  continue
+              txt = open(p, encoding="utf-8").read()
+              m = re.match(r"^\+\+\+\s*\n(.*?)\n\+\+\+\s*\n(.*)$", txt, re.S)
+              if not m:
+                  errors.append(f"{p}: missing TOML frontmatter")
+                  continue
+              fm = m.group(1)
+              tm = re.search(r"^tag\s*=\s*\[([^\]]*)\]", fm, re.M)
+              if tm:
+                  for t in re.findall(r'"([^"]+)"', tm.group(1)):
+                      slug = re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+                      tag_slugs[slug].add(t)
+
+          for slug, variants in sorted(tag_slugs.items()):
+              if len(variants) > 1:
+                  errors.append(f"Tag casing collision for '{slug}': {sorted(variants)}")
+
+          # Verify all local images in posts added/modified in this PR
+          base_ref = os.environ.get("GITHUB_BASE_REF", "main")
+          subprocess.run(["git", "fetch", "--depth=1", "origin", base_ref], check=False)
+          diff = subprocess.check_output(
+              ["git", "diff", "--name-only", f"origin/{base_ref}...HEAD"], text=True
+          ).splitlines()
+
+          for p in diff:
+              if not (p.startswith("content/posts/") and p.endswith(".md") and os.path.exists(p)):
+                  continue
+              if p.endswith("_index.md"):
+                  continue
+              txt = open(p, encoding="utf-8").read()
+              m = re.match(r"^\+\+\+\s*\n(.*?)\n\+\+\+\s*\n(.*)$", txt, re.S)
+              if not m:
+                  continue
+              fm, body = m.group(1), m.group(2)
+              fim = re.search(r'^feature_image\s*=\s*"([^"]+)"', fm, re.M)
+              if fim:
+                  im = fim.group(1)
+                  if not im.startswith("/") or not os.path.exists("static" + im):
+                      errors.append(f"{p}: missing feature_image '{im}'")
+              for im in re.findall(r"!\[[^\]]*\]\(([^)]+)\)", body):
+                  im_clean = im.split()[0]
+                  if im_clean.startswith(("http://", "https://")):
+                      continue
+                  if not im_clean.startswith("/") or not os.path.exists("static" + im_clean):
+                      errors.append(f"{p}: missing local image '{im_clean}'")
+
+          if errors:
+              for e in errors:
+                  print(f"::error::{e}")
+              sys.exit(1)
+          print("All Zola asset and taxonomy checks passed.")
+          EOF

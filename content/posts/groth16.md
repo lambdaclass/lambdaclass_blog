@@ -1,6 +1,7 @@
 +++
 title = "An overview of the Groth16 proof system"
 date = 2023-10-17
+path = "groth16"
 slug = "groth16"
 
 [extra]
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Rosa_-_The_Death_of_Regulus-_ca._1650-1652.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zero knowledge proofs"]
+tag = ["zero knowledge proofs"]
 +++
 
 ## Introduction

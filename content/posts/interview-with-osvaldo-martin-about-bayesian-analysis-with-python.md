@@ -1,6 +1,7 @@
 +++
 title = "Interview with Osvaldo Martin about Bayesian Analysis with Python"
 date = 2019-02-11
+path = "interview-with-osvaldo-martin-about-bayesian-analysis-with-python"
 slug = "interview-with-osvaldo-martin-about-bayesian-analysis-with-python"
 description = "Like our previous interviewee Osvaldo Martin is one of the developers of PyMC3 and ArviZ. He is a researcher specialized in Bayesian…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/1873.jpeg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Data Science", "Python", "Probabilistic Programming"]
+tag = ["Data Science", "Python", "Probabilistic Programming"]
 +++
 
 ![](/images/max/2000/1-NpQf9G3ZdnMXLT-QT3sErQ.jpeg)

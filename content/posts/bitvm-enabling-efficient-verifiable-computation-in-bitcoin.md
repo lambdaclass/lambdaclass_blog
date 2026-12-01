@@ -1,6 +1,7 @@
 +++
 title = "BitVM: enabling efficient verifiable computation in Bitcoin"
 date = 2025-06-26
+path = "bitvm-enabling-efficient-verifiable-computation-in-bitcoin"
 slug = "bitvm-enabling-efficient-verifiable-computation-in-bitcoin"
 
 [extra]

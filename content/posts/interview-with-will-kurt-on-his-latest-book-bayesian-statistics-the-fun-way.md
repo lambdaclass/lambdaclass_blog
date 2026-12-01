@@ -1,6 +1,7 @@
 +++
 title = "Interview with Will Kurt on his latest book: Bayesian Statistics The Fun Way"
 date = 2019-06-04
+path = "interview-with-will-kurt-on-his-latest-book-bayesian-statistics-the-fun-way"
 slug = "interview-with-will-kurt-on-his-latest-book-bayesian-statistics-the-fun-way"
 description = "As most devs I have a diverse set of  interests: functional programming, operating systems, type systems, distributed systems, and data…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Parisian_Cafe_by_Repin.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Machine Learning", "Statistics", "Books"]
+tag = ["Machine Learning", "Statistics", "Books"]
 +++
 
 ![](/images/max/2000/1-LDJcJQMeyOPU9lqAs98JBQ.jpeg)

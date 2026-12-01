@@ -1,6 +1,7 @@
 +++
 title = "An introduction to Fully Homomorphic Encryption (FHE)"
 date = 2022-12-23
+path = "fully-homomorphic-encryption"
 slug = "fully-homomorphic-encryption"
 description = "Fully homomorphic encryption (FHE) is a powerful cryptographic primitive which allows us parties to compute with encrypted data, without the need of decrypting it first. "
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Weeks_Edwin_Lord_A_Court_in_The_Alhambra_in_the
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Fully Homomorphic Encryption"]
+tag = ["Fully Homomorphic Encryption"]
 +++
 
 ## Introduction

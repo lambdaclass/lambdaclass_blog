@@ -1,6 +1,7 @@
 +++
 title = "Using Metal and Rust to make FFT even faster"
 date = 2023-03-17
+path = "using-metal-and-rust-to-make-fft-even-faster"
 slug = "using-metal-and-rust-to-make-fft-even-faster"
 
 [extra]

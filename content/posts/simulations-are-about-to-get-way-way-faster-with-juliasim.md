@@ -1,6 +1,7 @@
 +++
 title = "Simulations are about to get way, way faster with JuliaSim"
 date = 2021-09-02
+path = "simulations-are-about-to-get-way-way-faster-with-juliasim"
 slug = "simulations-are-about-to-get-way-way-faster-with-juliasim"
 description = "JuliaSim is a cloud-based simulation platform built on top of the Julia open source stack, including SciML and ModelingToolkit"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.37.29---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Julia", "Simulation", "Scientific Computing", "Clojure", "Sciml", "JuliaSim", "Actor Model"]
+tag = ["Julia", "Simulation", "Scientific Computing", "Clojure", "Sciml", "JuliaSim", "Actor Model"]
 +++
 
 Today we're excited to bring you a first glance at the result of a major multi-year project by the Julia Computing team.

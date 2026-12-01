@@ -1,6 +1,7 @@
 +++
 title = "NuShell: the shell where traditional Unix meets  modern development, written in Rust"
 date = 2020-05-14
+path = "nushell-the-shell-where-traditional-unix-meets-modern-development-written-in-rust"
 slug = "nushell-the-shell-where-traditional-unix-meets-modern-development-written-in-rust"
 description = "We interviewed its creators"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.10.37---PM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Shell", "Computer Science", "Programming", "Rust"]
+tag = ["Shell", "Computer Science", "Programming", "Rust"]
 +++
 
 #### We interviewed its creators

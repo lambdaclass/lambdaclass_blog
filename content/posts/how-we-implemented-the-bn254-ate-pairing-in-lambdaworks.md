@@ -1,6 +1,7 @@
 +++
 title = "How we implemented the BN254 Ate pairing in lambdaworks"
 date = 2024-08-20
+path = "how-we-implemented-the-bn254-ate-pairing-in-lambdaworks"
 slug = "how-we-implemented-the-bn254-ate-pairing-in-lambdaworks"
 
 [extra]

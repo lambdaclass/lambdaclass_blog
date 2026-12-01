@@ -1,6 +1,7 @@
 +++
 title = "Beyond Single-Core: Enhancing VM Efficiency in Parallel Environments"
 date = 2024-03-22
+path = "beyond-single-core-enhancing-vm-efficiency-in-parallel-environments"
 slug = "beyond-single-core-enhancing-vm-efficiency-in-parallel-environments"
 
 [extra]

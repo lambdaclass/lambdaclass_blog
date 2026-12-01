@@ -1,6 +1,7 @@
 +++
 title = "Decentralized private computation: ZEXE and VERI-ZEXE"
 date = 2023-01-13
+path = "decentralized-private-computations-zexe-and-veri-zexe"
 slug = "decentralized-private-computations-zexe-and-veri-zexe"
 
 [extra]
@@ -8,7 +9,7 @@ feature_image = "/images/2025/12/Charles_Le_Brun_-_Entry_of_Alexander_into_Babyl
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zero knowledge proofs"]
+tag = ["zero knowledge proofs"]
 +++
 
 ## Introduction

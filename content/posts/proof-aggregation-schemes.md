@@ -1,6 +1,7 @@
 +++
 title = "Proof aggregation schemes:  SnarkPack and aPlonk"
 date = 2023-01-27
+path = "proof-aggregation-schemes"
 slug = "proof-aggregation-schemes"
 
 [extra]

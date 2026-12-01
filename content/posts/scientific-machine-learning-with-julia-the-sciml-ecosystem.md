@@ -1,6 +1,7 @@
 +++
 title = "Scientific Machine Learning with Julia: the SciML ecosystem"
 date = 2020-11-13
+path = "scientific-machine-learning-with-julia-the-sciml-ecosystem"
 slug = "scientific-machine-learning-with-julia-the-sciml-ecosystem"
 description = "Interview with Chris Rackauckas"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.41.30---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Julia", "Machine Learning", "Scientific Computing", "Programming", "Sciml"]
+tag = ["Julia", "Machine Learning", "Scientific Computing", "Programming", "Sciml"]
 +++
 
 #### Interview with Chris Rackauckas

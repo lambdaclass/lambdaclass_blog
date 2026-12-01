@@ -1,6 +1,7 @@
 +++
 title = "A brief introduction to the beauty of Information Theory"
 date = 2020-05-06
+path = "a-brief-introduction-to-the-beauty-of-information-theory"
 slug = "a-brief-introduction-to-the-beauty-of-information-theory"
 description = "Or how to be a hardcore Guess Who gamer"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.10.48---PM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Math", "Statistics", "Data Science", "Information Theory", "Decision Tree"]
+tag = ["Math", "Statistics", "Data Science", "Information Theory", "Decision Tree"]
 +++
 
 #### Or how to be a hardcore Guess Who gamer

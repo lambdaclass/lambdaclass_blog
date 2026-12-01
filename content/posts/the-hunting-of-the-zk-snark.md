@@ -1,6 +1,7 @@
 +++
 title = "The hunting of the (zk)-SNARK"
 date = 2023-01-11
+path = "the-hunting-of-the-zk-snark"
 slug = "the-hunting-of-the-zk-snark"
 
 [extra]
@@ -8,7 +9,7 @@ feature_image = "/images/2025/12/An_Incident_in_the_story_of_Don_Quixote-_by_Rob
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zero knowledge proofs"]
+tag = ["zero knowledge proofs"]
 +++
 
 ## Introduction

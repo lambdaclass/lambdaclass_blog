@@ -1,6 +1,7 @@
 +++
 title = "Fully private applications: A ZEXE protocol"
 date = 2023-01-05
+path = "fully-private-applications-a-zexe-protocol"
 slug = "fully-private-applications-a-zexe-protocol"
 
 [extra]
@@ -8,7 +9,7 @@ feature_image = "/images/2025/12/Blake_Dante_Hell_V.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zero knowledge proofs"]
+tag = ["zero knowledge proofs"]
 +++
 
 ## Introduction

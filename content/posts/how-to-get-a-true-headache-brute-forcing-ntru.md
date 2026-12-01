@@ -1,6 +1,7 @@
 +++
 title = "How to get a true headache: brute forcing NTRU"
 date = 2023-04-24
+path = "how-to-get-a-true-headache-brute-forcing-ntru"
 slug = "how-to-get-a-true-headache-brute-forcing-ntru"
 
 [extra]

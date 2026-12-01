@@ -1,6 +1,7 @@
 +++
 title = "Interview with Timothy Baldridge, Pixie’s language creator"
 date = 2014-12-08
+path = "indie-languages-interview-pixie-and-timothy-baldridge"
 slug = "indie-languages-interview-pixie-and-timothy-baldridge"
 description = "We interviewed Timothy Baldridge, creator of Pixie, a small fast, native lisp with magical powers. We hope you try it out!"
 

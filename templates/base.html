@@ -34,6 +34,33 @@
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="{{ get_url(path="favicon.svg") }}">
 
+    <!-- Apply theme before first paint to avoid a flash: saved choice, else OS preference -->
+    <script>
+        (function () {
+            let savedTheme = null;
+            try {
+                savedTheme = localStorage.getItem('theme');
+            } catch (e) {}
+            if (savedTheme === 'light' || savedTheme === 'dark') {
+                document.documentElement.setAttribute('data-theme', savedTheme);
+                return;
+            }
+            const lightQuery = window.matchMedia('(prefers-color-scheme: light)');
+            const applySystemTheme = () => {
+                document.documentElement.setAttribute('data-theme', lightQuery.matches ? 'light' : 'dark');
+            };
+            applySystemTheme();
+            // Follow OS changes until the visitor picks a theme with the toggle
+            lightQuery.addEventListener('change', () => {
+                let saved = null;
+                try {
+                    saved = localStorage.getItem('theme');
+                } catch (e) {}
+                if (!saved) applySystemTheme();
+            });
+        })();
+    </script>
+
     <!-- Styles -->
     <link rel="stylesheet" href="{{ get_url(path="style.css") }}">
 
@@ -54,9 +81,11 @@
                 </a>
                 <div class="nav-links">
                     <a href="{{ get_url(path="/") }}" {% if current_path is defined and current_path == "/" %}class="active"{% endif %}>Home</a>
-                    <a href="{{ get_url(path="tags") }}" {% if current_path is defined and current_path is containing("tags") %}class="active"{% endif %}>Topics</a>
+                    <a href="{{ get_url(path="tag") }}" {% if current_path is defined and current_path is starting_with("/tag/") %}class="active"{% endif %}>Topics</a>
                     <a href="https://github.com/lambdaclass" target="_blank" rel="noopener">GitHub</a>
                     <a href="https://x.com/class_lambda" target="_blank" rel="noopener">X</a>
+                </div>
+                <div class="nav-actions">
                     <button class="search-toggle" id="search-toggle" aria-label="Search">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
                     </button>
@@ -115,21 +144,13 @@
         const themeToggle = document.getElementById('theme-toggle');
         const html = document.documentElement;
 
-        // Check for saved preference or system preference
-        const savedTheme = localStorage.getItem('theme');
-        const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-
-        if (savedTheme) {
-            html.setAttribute('data-theme', savedTheme);
-        } else if (systemPrefersDark) {
-            html.setAttribute('data-theme', 'dark');
-        }
-
         themeToggle.addEventListener('click', () => {
             const currentTheme = html.getAttribute('data-theme');
             const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
             html.setAttribute('data-theme', newTheme);
-            localStorage.setItem('theme', newTheme);
+            try {
+                localStorage.setItem('theme', newTheme);
+            } catch (e) {}
         });
 
         // Back to top button

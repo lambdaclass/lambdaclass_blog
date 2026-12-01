@@ -1,6 +1,7 @@
 +++
 title = "GKR protocol implementation: deep dive into the code"
 date = 2025-07-22
+path = "gkr-protocol-implementation-deep-dive-into-the-code"
 slug = "gkr-protocol-implementation-deep-dive-into-the-code"
 
 [extra]

@@ -1,6 +1,7 @@
 +++
 title = "SymJAX: symbolic CPU/GPU/TPU programming"
 date = 2020-09-18
+path = "symjax-symbolic-cpu-gpu-tpu-programming"
 slug = "symjax-symbolic-cpu-gpu-tpu-programming"
 description = "A symbolic programming version of JAX"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.10.16---PM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Symjax", "Jax", "Theano", "Symbolic", "Programming"]
+tag = ["Symjax", "Jax", "Theano", "Symbolic", "Programming"]
 +++
 
 #### A symbolic programming version of JAX

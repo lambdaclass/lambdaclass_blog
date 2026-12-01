@@ -1,6 +1,7 @@
 +++
 title = "Pinocchio Virtual Machine: Nearly Practical Verifiable Computation"
 date = 2023-01-13
+path = "pinocchio-virtual-machine-nearly-practical-verifiable-computation"
 slug = "pinocchio-virtual-machine-nearly-practical-verifiable-computation"
 
 [extra]
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Wilhelm_von_Kobell_-_Cattle_Market_before_a_Lar
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zero knowledge proofs"]
+tag = ["zero knowledge proofs"]
 +++
 
 At [LambdaClass](https://lambdaclass.com/) we set up a small research team to work on Zero Knowledge Proofs and Fully Homomorphic Encryption, who in the past few weeks implemented a virtual machine implementing the Pinocchio protocol in Rust.

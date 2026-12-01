@@ -1,6 +1,7 @@
 +++
 title = "Ballista, a distributed compute platform made with Rust and Apache Arrow"
 date = 2021-01-28
+path = "ballista-a-distributed-compute-platform-made-with-rust-and-apache-arrow"
 slug = "ballista-a-distributed-compute-platform-made-with-rust-and-apache-arrow"
 description = "An interview with its creator, Andy Grove"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.49.47---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Ballista", "Rust", "Apache Arrow", "Distributed Computing"]
+tag = ["Ballista", "Rust", "Apache Arrow", "Distributed Computing"]
 +++
 
 #### An interview with its creator, Andy Grove

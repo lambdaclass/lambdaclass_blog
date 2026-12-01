@@ -1,6 +1,7 @@
 +++
 title = "Whirlaway: Multilinear STARKs using WHIR as polynomial commitment scheme"
 date = 2025-08-29
+path = "whirlaway-multilinear-starks-using-whir-as-polynomial-commitment-scheme"
 slug = "whirlaway-multilinear-starks-using-whir-as-polynomial-commitment-scheme"
 
 [extra]

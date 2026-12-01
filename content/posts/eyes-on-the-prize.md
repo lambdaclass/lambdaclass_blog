@@ -1,6 +1,7 @@
 +++
 title = "ZPrize: eyes on the prize"
 date = 2023-01-23
+path = "eyes-on-the-prize"
 slug = "eyes-on-the-prize"
 
 [extra]
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Angelica_Kauffmann_-_Virgil_reading_the_---Aene
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zero knowledge proofs"]
+tag = ["zero knowledge proofs"]
 +++
 
 # Introduction

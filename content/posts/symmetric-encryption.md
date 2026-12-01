@@ -1,6 +1,7 @@
 +++
 title = "Symmetric encryption"
 date = 2023-01-17
+path = "symmetric-encryption"
 slug = "symmetric-encryption"
 
 [extra]
@@ -8,7 +9,7 @@ feature_image = "/images/2025/12/Sandys-_Frederick_-_Morgan_le_Fay.jpeg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["cryptography"]
+tag = ["cryptography"]
 +++
 
 ## Introduction

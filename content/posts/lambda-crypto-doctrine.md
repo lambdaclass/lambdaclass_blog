@@ -1,6 +1,7 @@
 +++
 title = "Lambda Crypto Doctrine"
 date = 2023-08-23
+path = "lambda-crypto-doctrine"
 slug = "lambda-crypto-doctrine"
 
 [extra]

@@ -1,6 +1,7 @@
 +++
 title = "Transforming the Future with Zero-Knowledge Proofs, Fully Homomorphic Encryption and new Distributed Systems algorithms"
 date = 2023-04-13
+path = "transforming-the-future-with-zero-knowledge-proofs-fully-homomorphic-encryption-and-new-distributed-systems-algorithms"
 slug = "transforming-the-future-with-zero-knowledge-proofs-fully-homomorphic-encryption-and-new-distributed-systems-algorithms"
 
 [extra]
@@ -8,7 +9,7 @@ feature_image = "/images/2023/04/Jan_Matejko-_Bitwa_pod_Grunwaldem--2-.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zero knowledge proofs", "Fully Homomorphic Encryption", "Distributed Systems"]
+tag = ["zero knowledge proofs", "Fully Homomorphic Encryption", "Distributed Systems"]
 +++
 
 Disclaimer: To maintain brevity and clarity, we have simplified certain concepts. In this discussion, Zero Knowledge Proofs and Computational Integrity are considered as a single concept, and we will not address the distinct security properties of Proof of Work and Proof of Stake.

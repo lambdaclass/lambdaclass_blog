@@ -1,6 +1,7 @@
 +++
 title = "Our Succinct explanation of jagged polynomial commitments"
 date = 2025-06-06
+path = "our-succinct-explanation-of-jagged-polynomial-commitments"
 slug = "our-succinct-explanation-of-jagged-polynomial-commitments"
 
 [extra]

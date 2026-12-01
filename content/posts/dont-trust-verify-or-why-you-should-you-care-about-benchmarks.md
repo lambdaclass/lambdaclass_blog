@@ -1,6 +1,7 @@
 +++
 title = "Don't trust, verify or why you should care about benchmarks"
 date = 2023-09-02
+path = "dont-trust-verify-or-why-you-should-you-care-about-benchmarks"
 slug = "dont-trust-verify-or-why-you-should-you-care-about-benchmarks"
 
 [extra]

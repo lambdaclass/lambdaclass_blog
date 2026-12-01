@@ -1,6 +1,7 @@
 +++
 title = "CUDA've been faster: learning CUDA from scratch"
 date = 2023-01-23
+path = "cuda-from-scratch"
 slug = "cuda-from-scratch"
 
 [extra]
@@ -8,7 +9,7 @@ feature_image = "/images/2025/12/Antoine_Caron_-_Augustus_and_the_Sibyl_-_WGA427
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Cuda"]
+tag = ["Cuda"]
 +++
 
 # Practical CUDA

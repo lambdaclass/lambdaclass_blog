@@ -1,6 +1,7 @@
 +++
 title = "Fully-homomorphic encryption, zero-knowledge proofs, and multiparty computation"
 date = 2022-12-16
+path = "fully-homomorphic-encryption-zero-knowledge-proofs-and-multiparty-computation"
 slug = "fully-homomorphic-encryption-zero-knowledge-proofs-and-multiparty-computation"
 description = "ZKP can provide integrity of computations, FHE allows data sharing and calculation without compromising it and MPC gives the power to delegate expensive computations to other parties. In this post, we explain the basic ideas behind these primitives."
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Akropolis_by_Leo_von_Klenze.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Fully Homomorphic Encryption", "Multi-Party Computation", "zero knowledge proofs"]
+tag = ["Fully Homomorphic Encryption", "Multi-Party Computation", "zero knowledge proofs"]
 +++
 
 ## Introduction

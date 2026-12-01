@@ -1,6 +1,7 @@
 +++
 title = "Inner Product Argument (IPA) and a Polynomial Commitment Scheme"
 date = 2023-08-25
+path = "ipa-and-a-polynomial-commitment-scheme"
 slug = "ipa-and-a-polynomial-commitment-scheme"
 
 [extra]

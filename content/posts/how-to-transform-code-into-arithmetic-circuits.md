@@ -1,6 +1,7 @@
 +++
 title = "How to transform code into arithmetic circuits"
 date = 2023-01-14
+path = "how-to-transform-code-into-arithmetic-circuits"
 slug = "how-to-transform-code-into-arithmetic-circuits"
 
 [extra]
@@ -8,7 +9,7 @@ feature_image = "/images/2025/12/WATERHOUSE_-_Ulises_y_las_Sirenas_-National_Gal
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zero knowledge proofs"]
+tag = ["zero knowledge proofs"]
 +++
 
 ## Introduction

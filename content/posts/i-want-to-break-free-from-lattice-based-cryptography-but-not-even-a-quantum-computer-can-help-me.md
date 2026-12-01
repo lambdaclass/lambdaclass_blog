@@ -1,6 +1,7 @@
 +++
 title = "I want to break free from Lattice-based cryptography, but not even a quantum computer can help me"
 date = 2023-04-18
+path = "i-want-to-break-free-from-lattice-based-cryptography-but-not-even-a-quantum-computer-can-help-me"
 slug = "i-want-to-break-free-from-lattice-based-cryptography-but-not-even-a-quantum-computer-can-help-me"
 
 [extra]

@@ -1,6 +1,7 @@
 +++
 title = "Diving DEEP FRI in the STARK world: learning your daily moon math with a concrete example"
 date = 2023-03-06
+path = "diving-deep-fri"
 slug = "diving-deep-fri"
 
 [extra]
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Peter_Paul_Rubens_-_The_Fall_of_Phaeton_-Nation
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zero knowledge proofs", "lambdaworks"]
+tag = ["zero knowledge proofs", "lambdaworks"]
 +++
 
 ## Introduction

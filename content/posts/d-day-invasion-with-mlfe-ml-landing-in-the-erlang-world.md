@@ -1,6 +1,7 @@
 +++
 title = "MLFE: ML landing in the Erlang world"
 date = 2016-11-15
+path = "d-day-invasion-with-mlfe-ml-landing-in-the-erlang-world"
 slug = "d-day-invasion-with-mlfe-ml-landing-in-the-erlang-world"
 description = "Time has passed since our last interview for This is not a Monad Tutorial. OpenBSD released its 6.0 version after 20 years of continues…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Po_bitve--_na_Vi--tkove--.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Erlang", "Programming", "Ocaml", "Scala"]
+tag = ["Erlang", "Programming", "Ocaml", "Scala"]
 +++
 
 Time has passed since our last interview for [This is not a Monad Tutorial](http://notamonadtutorial.com/). OpenBSD released its 6.0 version after 20 years of continues releases without agile, OpenSSL vulnerabilities keep on breeding, [Pornhub war against ad blockers continued](http://blog.bugreplay.com/post/152579164219/pornhubdodgesadblockersusingwebsockets), the Macbook Pro is not that Pro anymore, a new javascript package manager was released by Facebook and last but not least Brexit and Trump are a reality that will shape the new world order.

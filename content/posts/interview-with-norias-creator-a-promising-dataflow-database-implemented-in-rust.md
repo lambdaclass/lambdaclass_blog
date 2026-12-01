@@ -1,6 +1,7 @@
 +++
 title = "Interview with Noria’s creator: a promising dataflow research database implemented in Rust"
 date = 2019-10-22
+path = "interview-with-norias-creator-a-promising-dataflow-database-implemented-in-rust"
 slug = "interview-with-norias-creator-a-promising-dataflow-database-implemented-in-rust"
 description = "After reading Tensorflow’s original paper I learnt that four of its authors were authors of Microsoft Naiad’s research paper too. Naiad…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.17.36---PM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Rust", "Big Data", "Distributed Systems"]
+tag = ["Rust", "Big Data", "Distributed Systems"]
 +++
 
 After reading [Tensorflow’s original paper](http://download.tensorflow.org/paper/whitepaper2015.pdf) I learnt that four of its authors were authors of Microsoft [Naiad’s research paper](http://sigops.org/s/conferences/sosp/2013/papers/p439-murray.pdf) too. Naiad influenced many systems like Tensorflow.

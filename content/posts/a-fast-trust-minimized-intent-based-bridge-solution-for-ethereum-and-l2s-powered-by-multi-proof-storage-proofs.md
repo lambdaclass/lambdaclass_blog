@@ -1,6 +1,7 @@
 +++
 title = "A fast trust minimized intent based bridge solution for Ethereum and L2s powered by multi-proof storage proofs"
 date = 2024-01-28
+path = "a-fast-trust-minimized-intent-based-bridge-solution-for-ethereum-and-l2s-powered-by-multi-proof-storage-proofs"
 slug = "a-fast-trust-minimized-intent-based-bridge-solution-for-ethereum-and-l2s-powered-by-multi-proof-storage-proofs"
 description = "Bridges are generally insecure and economically inefficient. We propose a bridge design that is simple, modular, and utilizes multi-storage proofs and the native messaging system between Ethereum and Layer 2 networks (L2s) as a fallback mechanism."
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/F0087_Louvre_Gellee_port_au_soleil_couchant-_IN
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["ethereum", "zero knowledge proofs"]
+tag = ["ethereum", "zero knowledge proofs"]
 +++
 
 **Authors:**[Roberto Catalan](https://twitter.com/thisisrj) and [Federico Carrone](https://twitter.com/federicocarrone)

@@ -1,6 +1,7 @@
 +++
 title = "Interview with Jay Kreps about Apache Kafka"
 date = 2016-02-22
+path = "interview-with-jay-kreps-about-apache-kafka"
 slug = "interview-with-jay-kreps-about-apache-kafka"
 description = "This time we interviewed Jay Kreps, one of the creators of Apache Kafka. Kafka is an open source messaging system with a few design choices…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/William_Bouguereau_-_Dante_and_Virgile_-_Google
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Development", "Big Data", "Analytics"]
+tag = ["Development", "Big Data", "Analytics"]
 +++
 
 ![](/images/max/2000/1-lRRJqrarJFi5TPtnBm_8hA.jpeg)

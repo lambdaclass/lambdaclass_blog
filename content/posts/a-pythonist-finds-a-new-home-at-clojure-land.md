@@ -1,6 +1,7 @@
 +++
 title = "A Pythonist finds a new home at Clojure land"
 date = 2017-04-14
+path = "a-pythonist-finds-a-new-home-at-clojure-land"
 slug = "a-pythonist-finds-a-new-home-at-clojure-land"
 description = "Welcome back to another interview of Not a Monad Tutorial. In this opportunity I decided to interview Facundo Olano, a friend, a teammate…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Marc_Antony-s_Oration_at_Caesar-s_Funeral_by_Ge
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Clojure", "Programming", "Python", "Nodejs"]
+tag = ["Clojure", "Programming", "Python", "Nodejs"]
 +++
 
 Welcome back to another interview of [Not a Monad Tutorial](https://notamonadtutorial.com/). In this opportunity I decided to interview Facundo Olano, a friend, a teammate, and a developer with a [diverse experience](https://github.com/facundoolano). We talked about Python, Node.js, Clojure, Common Lisp and software development in general. Something worth mentioning is that this is not the first time Python and Clojure get mentioned together at Not a Monad Tutorial. [Timothy Baldridge implemented Pixie](https://notamonadtutorial.com/indie-languages-interview-pixie-and-timothy-baldridge-cadbc36418dc), a Lisp language inspired by Clojure, in Python.

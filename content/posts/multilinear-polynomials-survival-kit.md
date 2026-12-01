@@ -1,6 +1,7 @@
 +++
 title = "Multilinear polynomials: survival kit"
 date = 2025-08-26
+path = "multilinear-polynomials-survival-kit"
 slug = "multilinear-polynomials-survival-kit"
 
 [extra]

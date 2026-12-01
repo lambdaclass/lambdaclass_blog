@@ -1,6 +1,7 @@
 +++
 title = "LogUp lookup argument and its implementation using Lambdaworks for continuous read-only memory"
 date = 2024-12-27
+path = "logup-lookup-argument-and-its-implementation-using-lambdaworks-for-continuous-read-only-memory"
 slug = "logup-lookup-argument-and-its-implementation-using-lambdaworks-for-continuous-read-only-memory"
 
 [extra]

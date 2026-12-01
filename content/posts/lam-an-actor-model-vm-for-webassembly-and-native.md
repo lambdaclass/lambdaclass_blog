@@ -1,6 +1,7 @@
 +++
 title = "LAM: an actor-model VM for WebAssembly and native"
 date = 2021-02-26
+path = "lam-an-actor-model-vm-for-webassembly-and-native"
 slug = "lam-an-actor-model-vm-for-webassembly-and-native"
 description = "An interview with its creator, Leandro Ostera"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.43.57---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Actor Model", "Vm", "Webassembly", "Erlang", "Beam"]
+tag = ["Actor Model", "Vm", "Webassembly", "Erlang", "Beam"]
 +++
 
 An interview with its creator, Leandro Ostera.

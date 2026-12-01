@@ -1,6 +1,7 @@
 +++
 title = "Inteview with Thomas Wiecki about Probabilistic programming and PyMC"
 date = 2018-11-16
+path = "inteview-with-thomas-wiecki-about-probabilistic-programming-and-pymc"
 slug = "inteview-with-thomas-wiecki-about-probabilistic-programming-and-pymc"
 description = "After studying and working with distributed systems my interests drifted into data science, artificial intelligence, machine learning and…"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/The_State_Barge_of_Cardinal_Richelieu_on_the_Rh
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Machine Learning"]
+tag = ["Machine Learning"]
 +++
 
 ### Inteview with Thomas Wiecki about PyMC and probabilistic programming

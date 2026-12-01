@@ -1,6 +1,7 @@
 +++
 title = "Soss: Probabilistic Programming with Julia"
 date = 2020-05-19
+path = "soss-probabilistic-programming-with-julia"
 slug = "soss-probabilistic-programming-with-julia"
 description = "An interview with its creator, Chad Scherrer"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.10.27---PM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Julia", "Probabilistic Programming", "Pymc3", "Data Science"]
+tag = ["Julia", "Probabilistic Programming", "Pymc3", "Data Science"]
 +++
 
 #### An interview with its creator, Chad Scherrer

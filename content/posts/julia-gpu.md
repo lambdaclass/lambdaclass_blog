@@ -1,6 +1,7 @@
 +++
 title = "Julia GPU"
 date = 2020-10-20
+path = "julia-gpu"
 slug = "julia-gpu"
 description = "How the Julia language is making it easy for programmers to use GPU capabilities"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.54.04---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Julia", "Gpu", "Cuda", "Data Science", "Machine Learning"]
+tag = ["Julia", "Gpu", "Cuda", "Data Science", "Machine Learning"]
 +++
 
 ### How the Julia language is making it easy for programmers to use GPU capabilities with JuliaGPU

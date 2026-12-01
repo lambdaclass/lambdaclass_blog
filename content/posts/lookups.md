@@ -1,6 +1,7 @@
 +++
 title = "If you don't know, look it up or how to create lookup tables for zero knowledge proofs"
 date = 2023-11-02
+path = "lookups"
 slug = "lookups"
 
 [extra]
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Hubert_Robert_-French_-_A_Hermit_Praying_in_the
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["cryptography"]
+tag = ["cryptography"]
 +++
 
 ## Introduction

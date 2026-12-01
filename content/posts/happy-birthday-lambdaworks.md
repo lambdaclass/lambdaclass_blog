@@ -1,6 +1,7 @@
 +++
 title = "Happy birthday, lambdaworks!"
 date = 2024-01-30
+path = "happy-birthday-lambdaworks"
 slug = "happy-birthday-lambdaworks"
 
 [extra]

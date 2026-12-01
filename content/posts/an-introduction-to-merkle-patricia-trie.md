@@ -1,6 +1,7 @@
 +++
 title = "An introduction to Merkle Patricia Trie"
 date = 2025-06-09
+path = "an-introduction-to-merkle-patricia-trie"
 slug = "an-introduction-to-merkle-patricia-trie"
 
 [extra]

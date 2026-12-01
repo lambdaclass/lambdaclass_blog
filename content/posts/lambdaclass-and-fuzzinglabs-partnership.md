@@ -1,6 +1,7 @@
 +++
 title = "LambdaClass and FuzzingLabs Partner to Create 4G and 5G Telecommunication security solution"
 date = 2023-01-04
+path = "lambdaclass-and-fuzzinglabs-partnership"
 slug = "lambdaclass-and-fuzzinglabs-partnership"
 
 [extra]

@@ -6,18 +6,27 @@
 // --------------------------------------------
 // CSS Custom Properties (Theme Variables)
 // --------------------------------------------
-:root {
-  // Dark cypherpunk colors
+
+// Dark cypherpunk colors (default theme)
+@mixin dark-colors {
+  color-scheme: dark;
+
   --color-bg-primary: #0a0a0f;
   --color-bg-secondary: #12121a;
   --color-bg-tertiary: #1a1a25;
   --color-bg-card: #0f0f18;
   --color-bg-code: #0d0d14;
+  --color-bg-gradient-end: #080810;
+  --color-bg-glow: rgba(0, 255, 136, 0.03);
+  --color-header-bg: rgba(10, 10, 15, 0.95);
+  --color-overlay: rgba(0, 0, 0, 0.8);
+  --color-scanline: rgba(0, 0, 0, 0.1);
 
   --color-text-primary: #e0e0e0;
   --color-text-secondary: #a0a0a0;
   --color-text-tertiary: #707070;
   --color-text-muted: #505050;
+  --color-text-prose: #ffffff;
 
   --color-border: #2a2a3a;
   --color-border-light: #1a1a25;
@@ -32,6 +41,54 @@
   --color-accent: #00ff88;
   --color-accent-hover: #00ffaa;
   --color-accent-dim: rgba(0, 255, 136, 0.15);
+
+  // Glow effects
+  --glow-green: 0 0 10px rgba(0, 255, 136, 0.5), 0 0 20px rgba(0, 255, 136, 0.3), 0 0 30px rgba(0, 255, 136, 0.1);
+  --glow-cyan: 0 0 10px rgba(0, 255, 255, 0.5), 0 0 20px rgba(0, 255, 255, 0.3);
+  --glow-text: 0 0 10px currentColor;
+}
+
+// Light theme: neon hues darkened for contrast on light backgrounds
+@mixin light-colors {
+  color-scheme: light;
+
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #f8fafc;
+  --color-bg-tertiary: #f1f5f9;
+  --color-bg-card: #ffffff;
+  --color-bg-code: #f1f5f9;
+  --color-bg-gradient-end: #f8fafc;
+  --color-bg-glow: rgba(4, 120, 87, 0.04);
+  --color-header-bg: rgba(255, 255, 255, 0.92);
+  --color-overlay: rgba(15, 23, 42, 0.5);
+  --color-scanline: transparent;
+
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-tertiary: #64748b;
+  --color-text-muted: #7c8aa0;
+  --color-text-prose: #0f172a;
+
+  --color-border: #e2e8f0;
+  --color-border-light: #f1f5f9;
+
+  --color-neon-green: #047857;
+  --color-neon-cyan: #0e7490;
+  --color-neon-magenta: #a21caf;
+  --color-neon-yellow: #a16207;
+  --color-neon-red: #be123c;
+
+  --color-accent: #047857;
+  --color-accent-hover: #059669;
+  --color-accent-dim: rgba(4, 120, 87, 0.1);
+
+  --glow-green: 0 0 0 1px rgba(4, 120, 87, 0.15), 0 2px 8px rgba(4, 120, 87, 0.15);
+  --glow-cyan: 0 0 0 1px rgba(14, 116, 144, 0.15), 0 2px 8px rgba(14, 116, 144, 0.15);
+  --glow-text: none;
+}
+
+:root {
+  @include dark-colors;
 
   // Typography - monospace for cypherpunk feel
   --font-mono: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace;
@@ -79,14 +136,19 @@
   --radius-md: 4px;
   --radius-lg: 6px;
 
-  // Glow effects
-  --glow-green: 0 0 10px rgba(0, 255, 136, 0.5), 0 0 20px rgba(0, 255, 136, 0.3), 0 0 30px rgba(0, 255, 136, 0.1);
-  --glow-cyan: 0 0 10px rgba(0, 255, 255, 0.5), 0 0 20px rgba(0, 255, 255, 0.3);
-  --glow-text: 0 0 10px currentColor;
-
   // Transitions
   --transition-fast: 150ms ease;
   --transition-normal: 250ms ease;
+}
+
+:root[data-theme="light"] {
+  @include light-colors;
+
+  // Code blocks keep the dark syntax theme (inline github-dark styles),
+  // so everything inside them keeps the dark palette.
+  pre {
+    @include dark-colors;
+  }
 }
 
 // Scanline overlay effect
@@ -132,10 +194,12 @@ body {
   color: var(--color-text-primary);
   background-color: var(--color-bg-primary);
   background-image:
-    radial-gradient(ellipse at top, rgba(0, 255, 136, 0.03) 0%, transparent 50%),
-    linear-gradient(180deg, var(--color-bg-primary) 0%, #080810 100%);
+    radial-gradient(ellipse at top, var(--color-bg-glow) 0%, transparent 50%),
+    linear-gradient(180deg, var(--color-bg-primary) 0%, var(--color-bg-gradient-end) 100%);
   min-height: 100vh;
   animation: flicker 10s infinite;
+  // Long words/URLs wrap instead of widening the page on narrow screens
+  overflow-wrap: break-word;
 
   // CRT scanline effect
   &::before {
@@ -148,8 +212,8 @@ body {
     pointer-events: none;
     background: repeating-linear-gradient(
       0deg,
-      rgba(0, 0, 0, 0.1) 0px,
-      rgba(0, 0, 0, 0.1) 1px,
+      var(--color-scanline) 0px,
+      var(--color-scanline) 1px,
       transparent 1px,
       transparent 2px
     );
@@ -224,7 +288,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: rgba(10, 10, 15, 0.95);
+  background-color: var(--color-header-bg);
   border-bottom: 1px solid var(--color-border);
   backdrop-filter: blur(10px);
 
@@ -247,9 +311,15 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  // Mobile: logo + action buttons on the first row, links on a second row
+  flex-wrap: wrap;
+  row-gap: var(--spacing-3);
+  column-gap: var(--spacing-2);
 
   @media (min-width: 768px) {
     padding: var(--spacing-4) var(--spacing-8);
+    flex-wrap: nowrap;
+    column-gap: var(--spacing-6);
   }
 }
 
@@ -262,6 +332,7 @@ button {
   font-size: var(--font-size-lg);
   text-transform: uppercase;
   letter-spacing: 0.1em;
+  margin-right: auto;
 
   &:hover {
     color: var(--color-accent);
@@ -282,10 +353,16 @@ button {
 .nav-links {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: var(--spacing-2);
+  order: 1;
+  width: 100%;
 
   @media (min-width: 768px) {
+    justify-content: flex-start;
     gap: var(--spacing-6);
+    order: 0;
+    width: auto;
   }
 
   a {
@@ -307,6 +384,16 @@ button {
   }
 }
 
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+
+  @media (min-width: 768px) {
+    gap: var(--spacing-6);
+  }
+}
+
 .theme-toggle {
   display: flex;
   align-items: center;
@@ -325,6 +412,11 @@ button {
 
   .sun-icon { display: none; }
   .moon-icon { display: block; }
+
+  [data-theme="light"] & {
+    .sun-icon { display: block; }
+    .moon-icon { display: none; }
+  }
 }
 
 // --------------------------------------------
@@ -519,6 +611,7 @@ button {
 
 .post-meta {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: var(--spacing-3);
   font-size: var(--font-size-xs);
@@ -747,15 +840,18 @@ button {
 }
 
 .post-hero-image {
-  margin: calc(var(--spacing-8) * -1);
-  margin-bottom: var(--spacing-8);
+  // Side bleed must not exceed .site-main padding, or the page scrolls sideways
+  margin: calc(var(--spacing-8) * -1) calc(var(--spacing-6) * -1) var(--spacing-8);
   aspect-ratio: 21 / 9;
   overflow: hidden;
   border: 1px solid var(--color-border);
 
   @media (min-width: 768px) {
-    margin: calc(var(--spacing-12) * -1);
-    margin-bottom: var(--spacing-10);
+    margin: calc(var(--spacing-12) * -1) calc(var(--spacing-8) * -1) var(--spacing-10);
+  }
+
+  @media (min-width: 1024px) {
+    margin: calc(var(--spacing-12) * -1) calc(var(--spacing-12) * -1) var(--spacing-10);
   }
 
   img {
@@ -829,7 +925,7 @@ button {
 // Prose Content
 // --------------------------------------------
 .prose {
-  color: #ffffff;
+  color: var(--color-text-prose);
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 1.0625rem;
   font-weight: 400;
@@ -882,13 +978,13 @@ button {
 
   p {
     margin-top: var(--spacing-5);
-    color: #ffffff;
+    color: var(--color-text-prose);
   }
 
   a {
     color: var(--color-accent);
     text-decoration: underline;
-    text-decoration-color: rgba(0, 255, 136, 0.3);
+    text-decoration-color: color-mix(in srgb, var(--color-accent) 30%, transparent);
     text-underline-offset: 3px;
 
     &:hover {
@@ -933,7 +1029,7 @@ button {
   li {
     margin-top: var(--spacing-2);
     padding-left: var(--spacing-2);
-    color: #ffffff;
+    color: var(--color-text-prose);
   }
 
   blockquote {
@@ -1025,6 +1121,14 @@ button {
     margin: var(--spacing-8) 0;
     font-size: var(--font-size-sm);
 
+    // Wide tables scroll on their own instead of widening the page
+    // (positioned so KaTeX's absolutely-positioned MathML is clipped too)
+    @media (max-width: 1023px) {
+      display: block;
+      overflow-x: auto;
+      position: relative;
+    }
+
     th, td {
       padding: var(--spacing-3) var(--spacing-4);
       border: 1px solid var(--color-border);
@@ -1044,11 +1148,20 @@ button {
     }
   }
 
-  // Math
+  // Math. Scroll containers holding math must be positioned: KaTeX's hidden
+  // MathML is absolutely positioned and would otherwise widen the page.
   .katex-display {
     overflow-x: auto;
     overflow-y: hidden;
     padding: var(--spacing-4) 0;
+    position: relative;
+  }
+
+  // Inline formulas can't wrap; let the paragraph scroll instead of the page
+  p:has(.katex) {
+    overflow-x: auto;
+    overflow-y: hidden;
+    position: relative;
   }
 
   // KaTeX dark mode fix - ensure math is visible on dark background
@@ -1594,18 +1707,21 @@ button {
   padding-top: 10vh;
   opacity: 0;
   visibility: hidden;
-  transition: all var(--transition-fast);
+  // Hide only after the fade-out finishes...
+  transition: opacity var(--transition-fast), visibility 0s linear 150ms;
 
   &.active {
     opacity: 1;
     visibility: visible;
+    // ...but show immediately, so the input is focusable when openSearch() runs
+    transition: opacity var(--transition-fast), visibility 0s;
   }
 }
 
 .search-modal-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.8);
+  background: var(--color-overlay);
   backdrop-filter: blur(4px);
 }
 

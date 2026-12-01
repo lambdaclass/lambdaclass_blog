@@ -1,6 +1,7 @@
 +++
 title = "Lambda's new strategic partnership with Nous Research: decentralized artificial intelligence"
 date = 2025-05-06
+path = "lambdas-new-strategic-partnership-with-nous-research-decentralized-artificial-intelligence"
 slug = "lambdas-new-strategic-partnership-with-nous-research-decentralized-artificial-intelligence"
 
 [extra]

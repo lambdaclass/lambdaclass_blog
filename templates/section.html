@@ -35,10 +35,10 @@
                 {% elif page.summary %}
                 <p class="post-excerpt">{{ page.summary | striptags | truncate(length=160) }}</p>
                 {% endif %}
-                {% if page.taxonomies.tags %}
+                {% if page.taxonomies.tag %}
                 <div class="post-tags">
-                    {% for tag in page.taxonomies.tags | slice(end=3) %}
-                    <a href="{{ get_taxonomy_url(kind="tags", name=tag) }}" class="tag">{{ tag }}</a>
+                    {% for tag in page.taxonomies.tag | slice(end=3) %}
+                    <a href="{{ get_taxonomy_url(kind="tag", name=tag) }}" class="tag">{{ tag }}</a>
                     {% endfor %}
                 </div>
                 {% endif %}

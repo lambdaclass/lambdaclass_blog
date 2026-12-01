@@ -1,6 +1,7 @@
 +++
 title = "Need for speed: Elliptic curves chapter"
 date = 2022-08-12
+path = "need-for-speed-elliptic-curves-chapter"
 slug = "need-for-speed-elliptic-curves-chapter"
 
 [extra]
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Foundation_of_the_Ottoman_Empire.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["elliptic curves"]
+tag = ["elliptic curves"]
 +++
 
 ## Introduction

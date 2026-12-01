@@ -1,6 +1,7 @@
 +++
 title = "Incrementally verifiable computation: NOVA"
 date = 2023-01-20
+path = "incrementally-verifiable-computation-nova"
 slug = "incrementally-verifiable-computation-nova"
 
 [extra]
@@ -8,7 +9,7 @@ feature_image = "/images/2025/12/Edmund_blair_leighton_accolade.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zero knowledge proofs"]
+tag = ["zero knowledge proofs"]
 +++
 
 ## Introduction

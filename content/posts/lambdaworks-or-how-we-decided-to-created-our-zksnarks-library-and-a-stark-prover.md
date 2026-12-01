@@ -1,6 +1,7 @@
 +++
 title = "LambdaWorks or how we decided to create our zkSNARKs library and a STARK prover"
 date = 2023-03-01
+path = "lambdaworks-or-how-we-decided-to-created-our-zksnarks-library-and-a-stark-prover"
 slug = "lambdaworks-or-how-we-decided-to-created-our-zksnarks-library-and-a-stark-prover"
 
 [extra]
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Peter_Paul_Rubens_110.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zkp", "zero knowledge proofs"]
+tag = ["zkp", "zero knowledge proofs"]
 +++
 
 ## Introduction

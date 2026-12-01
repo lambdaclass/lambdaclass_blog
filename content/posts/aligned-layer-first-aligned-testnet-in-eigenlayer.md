@@ -1,6 +1,7 @@
 +++
 title = "Aligned Layer: First Aligned Testnet in EigenLayer"
 date = 2024-05-03
+path = "aligned-layer-first-aligned-testnet-in-eigenlayer"
 slug = "aligned-layer-first-aligned-testnet-in-eigenlayer"
 
 [extra]

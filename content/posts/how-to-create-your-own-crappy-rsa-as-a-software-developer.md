@@ -1,6 +1,7 @@
 +++
 title = "How to create your own crappy RSA as a software developer"
 date = 2022-08-26
+path = "how-to-create-your-own-crappy-rsa-as-a-software-developer"
 slug = "how-to-create-your-own-crappy-rsa-as-a-software-developer"
 
 [extra]
@@ -8,7 +9,7 @@ feature_image = "/images/2025/12/Entrada_de_Roger_de_Flor_en_Constantinopla_-Pal
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["cryptography", "RSA"]
+tag = ["cryptography", "RSA"]
 +++
 
 ## Introduction

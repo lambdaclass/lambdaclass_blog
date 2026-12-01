@@ -1,6 +1,7 @@
 +++
 title = "Stumpy: unleashing the power of the matrix profile for time series analysis"
 date = 2020-11-02
+path = "stumpy-unleashing-the-power-of-the-matrix-profile-for-time-series-analysis"
 slug = "stumpy-unleashing-the-power-of-the-matrix-profile-for-time-series-analysis"
 description = "An interview with Stumpy creator Sean Law"
 
@@ -9,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.52.03---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Stumpy", "Time Series", "Data Science", "Python", "Data Mining"]
+tag = ["Stumpy", "Time Series", "Data Science", "Python", "Data Mining"]
 +++
 
 #### An interview with Stumpy creator Sean Law

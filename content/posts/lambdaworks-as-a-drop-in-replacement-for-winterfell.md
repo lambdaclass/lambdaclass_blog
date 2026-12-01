@@ -1,6 +1,7 @@
 +++
 title = "Lambdaworks as a drop-in replacement for Winterfell to prove the Miden-VM"
 date = 2023-12-27
+path = "lambdaworks-as-a-drop-in-replacement-for-winterfell"
 slug = "lambdaworks-as-a-drop-in-replacement-for-winterfell"
 
 [extra]

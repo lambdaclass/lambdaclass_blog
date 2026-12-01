@@ -1,6 +1,7 @@
 +++
 title = "How to use the Consenys's Gnark Zero Knowledge Proof library and disclosure of a DoS bug"
 date = 2023-03-17
+path = "how-to-use-the-consenyss-gnark-zero-knowledge-proof-library-and-disclosure-of-a-ddos-bug"
 slug = "how-to-use-the-consenyss-gnark-zero-knowledge-proof-library-and-disclosure-of-a-ddos-bug"
 
 [extra]

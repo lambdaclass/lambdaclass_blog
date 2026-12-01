@@ -1,6 +1,7 @@
 +++
 title = "The missing institution of the Internet: Ethereum"
 date = 2025-12-02
+path = "the-missing-institution-of-the-internet-ethereum"
 slug = "the-missing-institution-of-the-internet-ethereum"
 
 [extra]
