@@ -10,7 +10,7 @@ feature_image = "/images/2026/ethrex_snap_sync/_The_School_of_Athens__by_Raffael
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["ethereum", "ethrex"]
+tag = ["ethereum", "ethrex"]
 +++
 
 ## What does an Ethereum node do?

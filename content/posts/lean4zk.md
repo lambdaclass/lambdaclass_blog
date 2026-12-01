@@ -6,7 +6,7 @@ slug = "if-it-compiles-it-is-correct-almost-an-introduction-to-lean-4-for-zk-sys
 description = "At LambdaClass, we explore Lean 4 as a formal verification tool for zero-knowledge proof systems. As the ZK ecosystem matures, correctness becomes paramount: a single bug in a zkVM or proof system can compromise the security of billions of dollars in assets."
 
 [taxonomies]
-tags = ["lean", "zero knowledge proofs", "formal verification"]
+tag = ["lean", "zero knowledge proofs", "formal verification"]
 
 [extra]
 authors = ["LambdaClass"]

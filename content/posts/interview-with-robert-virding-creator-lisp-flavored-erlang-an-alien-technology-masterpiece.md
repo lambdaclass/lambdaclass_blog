@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/William-Adolphe_Bouguereau_-1825-1905-_-_Not_To
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Functional Programming", "Erlang", "Development"]
+tag = ["Functional Programming", "Erlang", "Development"]
 +++
 
 ![](/images/max/2000/1-0_N8_5MqdROjW5duRb6Dpw.png)As you might know zombies, skeletons and momies are good friends of aliens

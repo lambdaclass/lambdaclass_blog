@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Salvator_Rosa_-_Pythagoras_Emerging_from_the_Un
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Programming Languages"]
+tag = ["Programming Languages"]
 +++
 
 ## Introduction

@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.17.52---PM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Programming", "Rust", "Data Science"]
+tag = ["Programming", "Rust", "Data Science"]
 +++
 
 ### Interview with Weld’s main contributor: accelerating numpy, scikit and pandas as much as 100x with Rust and LLVM

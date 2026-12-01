@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Aeneas-_Flight_from_Troy_by_Federico_Barocci.jp
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Math"]
+tag = ["Math"]
 +++
 
 ## Introduction

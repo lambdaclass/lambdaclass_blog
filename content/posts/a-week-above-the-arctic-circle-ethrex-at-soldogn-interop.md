@@ -6,7 +6,7 @@ slug = "a-week-above-the-arctic-circle-ethrex-at-soldogn-interop"
 description = "Last week, just over a hundred Ethereum core contributors gathered in Longyearbyen, Svalbard, for the Soldøgn interop: a single-track week of focused, multi-client work on the Glamsterdam network..."
 
 [taxonomies]
-tags = ["ethereum", "ethrex"]
+tag = ["ethereum", "ethrex"]
 
 [extra]
 authors = ["LambdaClass"]

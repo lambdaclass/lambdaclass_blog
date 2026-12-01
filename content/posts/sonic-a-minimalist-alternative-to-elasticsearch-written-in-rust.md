@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Repin_Comune.jpeg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Elasticsearch", "Rust"]
+tag = ["Elasticsearch", "Rust"]
 +++
 
 ![](/images/max/2000/1-ur9rT3EUiunAzys52MePnQ.jpeg)« Sonic » is the mascot of the Sonic project. Valerian drew it to look like a psychedelic hipster hedgehog.

@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Delacroix_barque_of_dante_1822_louvre_189cmx246
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["cairo", "starknet"]
+tag = ["cairo", "starknet"]
 +++
 
 ## Overview

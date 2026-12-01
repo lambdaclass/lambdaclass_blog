@@ -6,7 +6,7 @@ slug = "ethrex-completes-its-first-external-security-audit"
 description = "ethrex, our Ethereum execution client, has completed its first external security audit. Least Authority reviewed the client between January and May 2026 and identified 20 issues and 8 suggestions..."
 
 [taxonomies]
-tags = ["ethrex"]
+tag = ["ethrex"]
 
 [extra]
 authors = ["LambdaClass"]

@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/Gallen_Kallela_The_Forging_of_the_Sampo.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Math", "cryptography"]
+tag = ["Math", "cryptography"]
 +++
 
 ## Introduction

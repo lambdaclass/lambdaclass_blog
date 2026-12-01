@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Peter_Paul_Rubens_110.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zkp", "zero knowledge proofs"]
+tag = ["zkp", "zero knowledge proofs"]
 +++
 
 ## Introduction

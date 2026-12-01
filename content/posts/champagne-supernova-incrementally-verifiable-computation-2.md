@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Abel-_Joseph_-_Self-Portrait_in_the_Studio_-_Go
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["zero knowledge proofs"]
+tag = ["zero knowledge proofs"]
 +++
 
 ## Introduction

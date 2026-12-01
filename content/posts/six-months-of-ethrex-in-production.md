@@ -6,7 +6,7 @@ slug = "six-months-of-ethrex-in-production"
 description = "Ethrex, our Ethereum execution client, has now spent six months running behind other people's mainnet validators. Staking operators put it in production, node-setup tools shipped it, and the..."
 
 [taxonomies]
-tags = ["ethrex"]
+tag = ["ethrex"]
 
 [extra]
 authors = ["LambdaClass"]

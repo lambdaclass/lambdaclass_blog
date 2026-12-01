@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Willem_van_Haecht_-II-_-_Apelles_painting_Campa
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Programming", "Functional Programming", "Erlang"]
+tag = ["Programming", "Functional Programming", "Erlang"]
 +++
 
 ![](/images/max/2000/1-Y6aaUiw3qoh372nY7WNzJg.png)

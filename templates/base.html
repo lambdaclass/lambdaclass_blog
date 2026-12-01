@@ -81,7 +81,7 @@
                 </a>
                 <div class="nav-links">
                     <a href="{{ get_url(path="/") }}" {% if current_path is defined and current_path == "/" %}class="active"{% endif %}>Home</a>
-                    <a href="{{ get_url(path="tags") }}" {% if current_path is defined and current_path is containing("tags") %}class="active"{% endif %}>Topics</a>
+                    <a href="{{ get_url(path="tag") }}" {% if current_path is defined and current_path is starting_with("/tag/") %}class="active"{% endif %}>Topics</a>
                     <a href="https://github.com/lambdaclass" target="_blank" rel="noopener">GitHub</a>
                     <a href="https://x.com/class_lambda" target="_blank" rel="noopener">X</a>
                     <button class="search-toggle" id="search-toggle" aria-label="Search">

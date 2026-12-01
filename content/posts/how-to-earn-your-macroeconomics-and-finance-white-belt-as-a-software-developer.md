@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Iva--n_el_Terrible_y_su_hijo-_por_Ilia--_Repin.
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Finance"]
+tag = ["Finance"]
 +++
 
 ![](/images/max/2000/1-DqV2jwq55q04VQDnm1lP-A.jpeg)

@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/Francisco_de_Zurbara--n_053.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Rust"]
+tag = ["Rust"]
 +++
 
 This article will explore property-based tests and demonstrate their use in two of our open-source projects.  

@@ -26,7 +26,7 @@ theme = "github-dark"
 
 # Taxonomies
 [[taxonomies]]
-name = "tags"
+name = "tag"
 feed = true
 paginate_by = 20
 
@@ -56,7 +56,7 @@ url = "/"
 
 [[extra.menu]]
 name = "Topics"
-url = "/tags"
+url = "/tag"
 
 [[extra.menu]]
 name = "GitHub"

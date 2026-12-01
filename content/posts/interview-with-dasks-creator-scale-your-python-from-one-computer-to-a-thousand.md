@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.18.43---PM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Data Science", "Distributed Systems", "Python"]
+tag = ["Data Science", "Distributed Systems", "Python"]
 +++
 
 My love for building distributed systems with Erlang, databases and fetching huge volumes of data still lives on. But nowadays I want to have better theoretical and practical tools to understand the data. That is why I have been seriously studying probability, statistics and getting better at Python, numpy, pandas, scikit-learn, scipy and R. If you have read my earlier interviews you are probably aware of this.

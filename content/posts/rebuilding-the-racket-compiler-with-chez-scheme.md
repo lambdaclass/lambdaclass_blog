@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.51.21---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Chez Scheme", "Lisp", "Racket", "Racket Cs", "C"]
+tag = ["Chez Scheme", "Lisp", "Racket", "Racket Cs", "C"]
 +++
 
 #### An interview on Racket CS with programmers Gustavo Massaccesi Matthew Flatt

@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/Entrada_de_Roger_de_Flor_en_Constantinopla_-Pal
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["cryptography", "RSA"]
+tag = ["cryptography", "RSA"]
 +++
 
 ## Introduction

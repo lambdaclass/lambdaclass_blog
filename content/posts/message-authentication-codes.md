@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/Frederich_August_Moritz_Retzsch.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["cryptography"]
+tag = ["cryptography"]
 +++
 
 ## Introduction

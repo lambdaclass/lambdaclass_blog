@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.10.48---PM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Math", "Statistics", "Data Science", "Information Theory", "Decision Tree"]
+tag = ["Math", "Statistics", "Data Science", "Information Theory", "Decision Tree"]
 +++
 
 #### Or how to be a hardcore Guess Who gamer

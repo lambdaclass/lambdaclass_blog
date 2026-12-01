@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/The_State_Barge_of_Cardinal_Richelieu_on_the_Rh
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Machine Learning"]
+tag = ["Machine Learning"]
 +++
 
 ### Inteview with Thomas Wiecki about PyMC and probabilistic programming

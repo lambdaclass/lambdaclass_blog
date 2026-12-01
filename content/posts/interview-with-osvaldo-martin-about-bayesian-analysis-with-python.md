@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/1873.jpeg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Data Science", "Python", "Probabilistic Programming"]
+tag = ["Data Science", "Python", "Probabilistic Programming"]
 +++
 
 ![](/images/max/2000/1-NpQf9G3ZdnMXLT-QT3sErQ.jpeg)

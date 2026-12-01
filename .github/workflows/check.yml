@@ -53,7 +53,7 @@ jobs:
                   errors.append(f"{p}: missing TOML frontmatter")
                   continue
               fm = m.group(1)
-              tm = re.search(r"^tags\s*=\s*\[([^\]]*)\]", fm, re.M)
+              tm = re.search(r"^tag\s*=\s*\[([^\]]*)\]", fm, re.M)
               if tm:
                   for t in re.findall(r'"([^"]+)"', tm.group(1)):
                       slug = re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")

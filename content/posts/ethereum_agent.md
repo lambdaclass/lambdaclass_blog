@@ -6,7 +6,7 @@ slug = "ethereum-agent-a-typescript-sdk-designed-for-agents-to-operate-autonomou
 description = "To address the architectural gaps in existing Ethereum libraries for autonomous AI agents, we built eth-agent, a typescript SDK designed from first principles for autonomous Ethereum interaction, with safety constraints that are fundamental to the execution model."
 
 [taxonomies]
-tags = ["ethereum", "AI"]
+tag = ["ethereum", "AI"]
 
 [extra]
 authors = ["LambdaClass"]

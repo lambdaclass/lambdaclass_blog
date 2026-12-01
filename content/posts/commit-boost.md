@@ -5,7 +5,7 @@ path = "commit-boost"
 description = "We interviewed Drew Van der Werff on Commit Boost, a new Ethereum validator sidecar focused on standardizing the communication between validators and third-party protocols."
 
 [taxonomies]
-tags = ["ethereum"]
+tag = ["ethereum"]
 
 [extra]
 authors = ["LambdaClass"]

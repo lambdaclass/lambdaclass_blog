@@ -6,7 +6,7 @@ slug = "a-sharper-look-at-fri"
 description = "A review recent developments in the analysis of cryptographic security of one of the biggest pieces of the ZK engine: the FRI protocol implementing interactive oracle proofs of proximity, IOPPs."
 
 [taxonomies]
-tags = ["cryptography", "zero knowledge proofs"]
+tag = ["cryptography", "zero knowledge proofs"]
 
 [extra]
 authors = ["Manuel Puebla"]

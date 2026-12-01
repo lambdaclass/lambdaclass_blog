@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Jeanne_d-Arc_-_Panthe--on_III.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Functional Programming", "Ocaml", "Erlang"]
+tag = ["Functional Programming", "Ocaml", "Erlang"]
 +++
 
 ### Interview with Jesper Louis Andersen about Erlang, Haskell, OCaml, Go, Idris, the JVM, software and protocol design — PART I

@@ -10,7 +10,7 @@ feature_image = "/images/2026/ethlamdba_fork_choice/Serment_du_Jeu_de_Paume_-_Ja
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["ethereum", "lean consensus", "ethlambda"]
+tag = ["ethereum", "lean consensus", "ethlambda"]
 +++
 
 A deep dive into one of the two consensus mechanisms at the heart of leanConsensus: how the client picks the right chain and decides when a block is permanent.

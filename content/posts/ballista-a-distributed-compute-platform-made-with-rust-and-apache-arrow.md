@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.49.47---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Ballista", "Rust", "Apache Arrow", "Distributed Computing"]
+tag = ["Ballista", "Rust", "Apache Arrow", "Distributed Computing"]
 +++
 
 #### An interview with its creator, Andy Grove

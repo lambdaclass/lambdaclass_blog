@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Leo_Tolstoy02.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Erlang", "Rust", "Programming Languages"]
+tag = ["Erlang", "Rust", "Programming Languages"]
 +++
 
 ### An interview with the creator of Gleam: an ML like language for the Erlang VM with a compiler written in Rust

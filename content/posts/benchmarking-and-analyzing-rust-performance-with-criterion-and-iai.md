@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.45.12---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Rust", "performance"]
+tag = ["Rust", "performance"]
 +++
 
 At [LambdaClass](https://twitter.com/ClassLambda) we are big fans of reading, discussing and implementing distributed systems, compilers, drivers. The last few years we also got our hands dirty with reverse engineering and embedded systems development. Based on our interests it shouldn't be a surprise that we have been using Rust for quite some time. Rust is one of a kind.

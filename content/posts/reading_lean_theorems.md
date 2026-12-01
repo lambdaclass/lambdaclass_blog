@@ -10,7 +10,7 @@ feature_image = "/images/2026/Domenico-Fetti_Archimedes_1620.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["lean", "formal methods"]
+tag = ["lean", "formal methods"]
 +++
 
 You already know more about mathematical proofs than you think. If you have ever written a function with a type signature, you have written something structurally identical to a formal proof. This fact stems from a deep theoretical result called the **Curry-Howard correspondence**, and is the foundation on which proof assistants like Lean 4 are built.

@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/Le_Jugement_de_Salomon_-_1649_-_Nicolas_Poussin
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Erlang", "Programming", "Ocaml"]
+tag = ["Erlang", "Programming", "Ocaml"]
 +++
 
 ![](/images/max/2000/1-Bvd7l2Q-OmEhkVC2qcclJA.png)

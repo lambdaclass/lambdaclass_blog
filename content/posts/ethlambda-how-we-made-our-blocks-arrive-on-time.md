@@ -6,7 +6,7 @@ slug = "ethlambda-how-we-made-our-blocks-arrive-on-time"
 description = "In our previous blog post, we mentioned devnet 5 introduced full-block aggregation, making each block include a single proof for all its attestations. This makes the required bandwidth constant..."
 
 [taxonomies]
-tags = ["ethlambda"]
+tag = ["ethlambda"]
 
 [extra]
 authors = ["LambdaClass"]

@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.41.58---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Data Science", "Julia", "Hackers", "Book", "Machine Learning"]
+tag = ["Data Science", "Julia", "Hackers", "Book", "Machine Learning"]
 +++
 
 #### Learn about data science and Julia while solving real-life problems

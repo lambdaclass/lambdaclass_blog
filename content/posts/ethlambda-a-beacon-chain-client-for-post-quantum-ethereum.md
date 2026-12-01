@@ -6,7 +6,7 @@ slug = "ethlambda-a-beacon-chain-client-for-post-quantum-ethereum"
 description = "Today marks a huge milestone in ethlambda: after months of developing and polishing the client, we are excited to announce the official release of ethlambda v1.0.0! 🎉 This landmark release comes..."
 
 [taxonomies]
-tags = ["ethlambda"]
+tag = ["ethlambda"]
 
 [extra]
 authors = ["LambdaClass"]

@@ -6,7 +6,7 @@ slug = "ethlambda-building-a-post-quantum-ethereum-client-with-the-help-of-share
 description = "This is a follow-up to our introduction of ethlambda, in which we cover what a Lean Consensus client consists of and what tooling facilitates its development."
 
 [taxonomies]
-tags = ["ethereum", "ethlambda", "lean", "post-quantum"]
+tag = ["ethereum", "ethlambda", "lean", "post-quantum"]
 
 [extra]
 authors = ["LambdaClass"]

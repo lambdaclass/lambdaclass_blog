@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Schubert_Ulysses_and_Circe.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Conference", "Data Science", "Julia", "Programming", "Functional Programming"]
+tag = ["Conference", "Data Science", "Julia", "Programming", "Functional Programming"]
 +++
 
 ### Come see BuzzConf 2020, a software and data science conference, open and online for one and for all!

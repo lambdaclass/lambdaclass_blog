@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.40.17---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Julia", "Programming", "Simulation", "Symbolic Programming", "Data Science"]
+tag = ["Julia", "Programming", "Simulation", "Symbolic Programming", "Data Science"]
 +++
 
 #### An interview with Chris Rackauckas

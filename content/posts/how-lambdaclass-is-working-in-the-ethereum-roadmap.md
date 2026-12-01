@@ -6,7 +6,7 @@ slug = "how-lambdaclass-is-working-in-the-ethereum-roadmap"
 description = "The internet made information almost free to move. It never answered who owns something online, who can transfer it, and who settles the disagreement, so the answer defaulted to whoever runs the..."
 
 [taxonomies]
-tags = ["ethrex", "ethlambda", "ethereum", "lean ethereum"]
+tag = ["ethrex", "ethlambda", "ethereum", "lean ethereum"]
 
 [extra]
 authors = ["LambdaClass"]

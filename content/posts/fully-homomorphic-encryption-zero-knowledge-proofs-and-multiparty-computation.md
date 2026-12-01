@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Akropolis_by_Leo_von_Klenze.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Fully Homomorphic Encryption", "Multi-Party Computation", "zero knowledge proofs"]
+tag = ["Fully Homomorphic Encryption", "Multi-Party Computation", "zero knowledge proofs"]
 +++
 
 ## Introduction

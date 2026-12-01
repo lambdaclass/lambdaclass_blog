@@ -6,7 +6,7 @@ slug = "inside-the-propamm-routers-first-billion-dollars"
 description = "In June, the PropAMM Router handled $154,288 across 375 swaps. We were still testing on mainnet. On November 16, less than six months later, it passed $1 billion. Routed through the PropAMM Router..."
 
 [taxonomies]
-tags = ["ethereum", "propamm"]
+tag = ["ethereum", "propamm"]
 
 [extra]
 authors = ["LambdaClass"]

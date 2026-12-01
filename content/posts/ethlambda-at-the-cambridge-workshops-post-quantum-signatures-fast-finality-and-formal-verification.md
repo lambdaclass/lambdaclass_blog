@@ -6,7 +6,7 @@ slug = "ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finali
 description = "From October 10 to 15, the Ethereum Foundation brought more than 120 researchers and engineers to Cambridge for four workshops: one on post-quantum cryptography, followed by three parallel tracks..."
 
 [taxonomies]
-tags = ["ethereum", "ethlambda", "lean ethereum", "post-quantum"]
+tag = ["ethereum", "ethlambda", "lean ethereum", "post-quantum"]
 
 [extra]
 authors = ["LambdaClass"]

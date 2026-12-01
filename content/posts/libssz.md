@@ -10,7 +10,7 @@ feature_image = "/images/2026/Johannes_Vermeer_-_The_lacemaker_-c.1669-1671-.jpg
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Rust", "zero knowledge proofs", "ethereum"]
+tag = ["Rust", "zero knowledge proofs", "ethereum"]
 +++
 
 [SSZ](https://ethereum.github.io/consensus-specs/ssz/simple-serialize) (Simple Serialize) is the serialization and Merkleization format of Ethereum's consensus layer. Consensus clients encode beacon states and blocks in SSZ, and compute Merkle proofs over that data using SSZ hash tree roots. Until recently, SSZ was a consensus-only concern, since execution clients didn't need it.

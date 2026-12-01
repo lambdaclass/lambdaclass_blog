@@ -6,7 +6,7 @@ slug = "making-ethereum-ready-for-pqai-day"
 description = "In Mission 2028 , we argued that Ethereum needs to accelerate its transition to stronger cryptography. In our second post , we examined what could break across accounts, applications, consensus..."
 
 [taxonomies]
-tags = ["ethereum", "ethlambda", "ethrex", "lean ethereum"]
+tag = ["ethereum", "ethlambda", "ethrex", "lean ethereum"]
 
 [extra]
 authors = ["LambdaClass"]

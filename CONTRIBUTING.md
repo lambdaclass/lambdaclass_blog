@@ -17,7 +17,7 @@ To add a blog post, you must:
    description = "Brief description for SEO (max 160 chars)"
 
    [taxonomies]
-   tags = ["rust", "cryptography"] # grep or ask claude for existing tags
+   tag = ["rust", "cryptography"] # grep or ask claude for existing tags
 
    [extra]
    authors = ["Author Name"]

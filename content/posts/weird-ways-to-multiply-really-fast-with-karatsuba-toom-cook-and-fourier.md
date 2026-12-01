@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/Edwin_Austin_Abbey_-1852-1911--y.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Math"]
+tag = ["Math"]
 +++
 
 ## Introduction

@@ -6,7 +6,7 @@ slug = "ethlambda-what-we-learned-running-a-1024-validator-devnet"
 description = "Last week we ran a devnet with 1024 validators, split across 8 aggregation sub-networks. That layout keeps the network scalable, since each aggregator combines 128 signatures per interval, well..."
 
 [taxonomies]
-tags = ["ethlambda"]
+tag = ["ethlambda"]
 
 [extra]
 authors = ["LambdaClass"]

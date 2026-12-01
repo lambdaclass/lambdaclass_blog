@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.10.16---PM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Symjax", "Jax", "Theano", "Symbolic", "Programming"]
+tag = ["Symjax", "Jax", "Theano", "Symbolic", "Programming"]
 +++
 
 #### A symbolic programming version of JAX
