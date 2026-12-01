@@ -3,19 +3,21 @@
 {% block title %}Topics - {{ config.title }}{% endblock %}
 
 {% block content %}
-<section class="taxonomy-list-page">
-    <header class="taxonomy-list-header">
+<section class="taxonomy-list-page wrap">
+    <header class="listing-head">
         <h1>Topics</h1>
-        <p class="taxonomy-list-description">Explore our articles by topic area</p>
+        <p class="listing-dek">{{ terms | length }} topics. Pick one to see every article filed under it.</p>
     </header>
 
-    <div class="tags-cloud">
+    <ul class="topic-list">
         {% for term in terms %}
-        <a href="{{ term.permalink }}" class="tag-cloud-item" style="--weight: {{ term.pages | length }}">
-            <span class="tag-name">{{ term.name | title }}</span>
-            <span class="tag-count">{{ term.pages | length }}</span>
-        </a>
+        <li>
+            <a href="{{ term.permalink }}" class="topic-link">
+                <span class="topic-name">{{ term.name | title }}</span>
+                <span class="topic-count">{{ term.pages | length }}</span>
+            </a>
+        </li>
         {% endfor %}
-    </div>
+    </ul>
 </section>
 {% endblock %}

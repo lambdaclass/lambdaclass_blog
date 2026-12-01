@@ -67,77 +67,80 @@
     </script>
 
     <!-- Styles -->
+    <link rel="preload" href="{{ get_url(path="fonts/pagella-regular-latin.woff2") }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ get_url(path="style.css") }}">
 
-    <!-- Preload fonts -->
+    <!-- Interface and code fonts (the reading face, Pagella, is self-hosted) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
     <!-- Math rendering (KaTeX) - loaded conditionally -->
     {% block katex %}{% endblock %}
 </head>
 <body class="{% block body_class %}{% endblock %}">
+    <a class="skip-link" href="#main">Skip to content</a>
     <div class="site-wrapper">
         <header class="site-header">
-            <nav class="nav-container">
-                <a href="{{ get_url(path="/") }}" class="site-logo">
-                    <span class="logo-text">LambdaClass</span>
-                </a>
+            <nav class="nav-container wrap" aria-label="Main">
+                <a href="{{ get_url(path="/") }}" class="site-logo">LambdaClass <span class="logo-sub">Blog</span></a>
                 <div class="nav-links">
-                    <a href="{{ get_url(path="/") }}" {% if current_path is defined and current_path == "/" %}class="active"{% endif %}>Home</a>
-                    <a href="{{ get_url(path="tag") }}" {% if current_path is defined and current_path is starting_with("/tag/") %}class="active"{% endif %}>Topics</a>
+                    <a href="{{ get_url(path="posts") }}" {% if current_path is defined and current_path is starting_with("/posts") %}aria-current="page"{% endif %}>Articles</a>
+                    <a href="{{ get_url(path="tag") }}" {% if current_path is defined and current_path is starting_with("/tag/") %}aria-current="page"{% endif %}>Topics</a>
                     <a href="https://github.com/lambdaclass" target="_blank" rel="noopener">GitHub</a>
                     <a href="https://x.com/class_lambda" target="_blank" rel="noopener">X</a>
                 </div>
                 <div class="nav-actions">
-                    <button class="search-toggle" id="search-toggle" aria-label="Search">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <button class="icon-button search-toggle" id="search-toggle" aria-label="Search (Ctrl or Cmd + K)" title="Search">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"></circle><line x1="20.5" y1="20.5" x2="16.4" y2="16.4"></line></svg>
                     </button>
-                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
-                        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-                        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    <button class="icon-button theme-toggle" id="theme-toggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+                        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"></circle><line x1="12" y1="1.5" x2="12" y2="3.5"></line><line x1="12" y1="20.5" x2="12" y2="22.5"></line><line x1="4.6" y1="4.6" x2="6" y2="6"></line><line x1="18" y1="18" x2="19.4" y2="19.4"></line><line x1="1.5" y1="12" x2="3.5" y2="12"></line><line x1="20.5" y1="12" x2="22.5" y2="12"></line><line x1="4.6" y1="19.4" x2="6" y2="18"></line><line x1="18" y1="6" x2="19.4" y2="4.6"></line></svg>
+                        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"></path></svg>
                     </button>
                 </div>
             </nav>
         </header>
 
-        <main class="site-main">
+        <main class="site-main" id="main">
             {% block content %}{% endblock %}
         </main>
 
         <footer class="site-footer">
-            <div class="footer-container">
-                <div class="footer-content">
-                    <p class="footer-copyright">&copy; {{ now() | date(format="%Y") }} LambdaClass. All rights reserved.</p>
-                    <div class="footer-links">
-                        <a href="https://github.com/lambdaclass" target="_blank" rel="noopener">GitHub</a>
-                        <a href="https://x.com/class_lambda" target="_blank" rel="noopener">X</a>
-                        <a href="{{ get_url(path="rss.xml") }}">RSS</a>
-                    </div>
+            <div class="footer-content wrap">
+                <div class="footer-brand">
+                    <a href="{{ get_url(path="/") }}" class="site-logo">LambdaClass</a>
+                    <span>&copy; {{ now() | date(format="%Y") }} LambdaClass</span>
+                </div>
+                <div class="footer-links">
+                    <a href="{{ get_url(path="posts") }}">Articles</a>
+                    <a href="{{ get_url(path="tag") }}">Topics</a>
+                    <a href="https://github.com/lambdaclass" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://x.com/class_lambda" target="_blank" rel="noopener">X</a>
+                    <a href="{{ get_url(path="rss.xml") }}">RSS</a>
                 </div>
             </div>
         </footer>
 
         <!-- Back to top button -->
         <button class="back-to-top" id="back-to-top" aria-label="Back to top">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
         </button>
     </div>
 
     <!-- Search Modal -->
-    <div class="search-modal" id="search-modal">
+    <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-label="Search articles">
         <div class="search-modal-overlay"></div>
         <div class="search-modal-content">
             <div class="search-header">
                 <div class="search-input-wrapper">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-                    <input type="text" id="search-input" placeholder="Search articles..." autocomplete="off">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"></circle><line x1="20.5" y1="20.5" x2="16.4" y2="16.4"></line></svg>
+                    <input type="search" id="search-input" placeholder="Search articles" autocomplete="off" aria-label="Search articles">
                     <kbd>ESC</kbd>
                 </div>
             </div>
             <div class="search-results" id="search-results">
-                <div class="search-hint">Type to search articles...</div>
+                <div class="search-hint">Type to search articles</div>
             </div>
         </div>
     </div>
@@ -173,27 +176,34 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
 
-        // Copy code button + language label
-        document.querySelectorAll('pre').forEach(pre => {
+        // Code blocks: wrap each highlighted block so the language label and
+        // copy button stay put while the code scrolls sideways.
+        document.querySelectorAll('.prose pre.giallo').forEach(pre => {
             const code = pre.querySelector('code');
-            pre.style.position = 'relative';
+            const block = document.createElement('div');
+            block.className = 'code-block';
+            pre.parentNode.insertBefore(block, pre);
+            block.appendChild(pre);
 
-            // Add language label
-            if (code && code.className) {
-                const match = code.className.match(/language-(\w+)/);
-                if (match) {
-                    const lang = match[1];
-                    const label = document.createElement('span');
-                    label.className = 'code-lang';
-                    label.textContent = lang.toUpperCase();
-                    pre.appendChild(label);
-                }
+            // Zola's highlighter marks the language with data-lang; older
+            // markup used a language-* class.
+            let lang = code ? (code.dataset.lang || '') : '';
+            if (!lang && code && code.className) {
+                const match = code.className.match(/language-([\w+#-]+)/);
+                if (match) lang = match[1];
+            }
+            if (lang && !['plain', 'text', 'txt', 'plaintext'].includes(lang.toLowerCase())) {
+                const label = document.createElement('span');
+                label.className = 'code-lang';
+                label.textContent = lang;
+                block.classList.add('has-lang');
+                block.appendChild(label);
             }
 
-            // Add copy button
             const button = document.createElement('button');
             button.className = 'copy-code';
-            button.textContent = 'COPY';
+            button.type = 'button';
+            button.textContent = 'Copy';
             button.setAttribute('aria-label', 'Copy code');
 
             button.addEventListener('click', async () => {
@@ -201,21 +211,21 @@
 
                 try {
                     await navigator.clipboard.writeText(text);
-                    button.textContent = 'COPIED!';
+                    button.textContent = 'Copied';
                     button.classList.add('copied');
                     setTimeout(() => {
-                        button.textContent = 'COPY';
+                        button.textContent = 'Copy';
                         button.classList.remove('copied');
                     }, 2000);
                 } catch (err) {
-                    button.textContent = 'ERROR';
+                    button.textContent = 'Error';
                     setTimeout(() => {
-                        button.textContent = 'COPY';
+                        button.textContent = 'Copy';
                     }, 2000);
                 }
             });
 
-            pre.appendChild(button);
+            block.appendChild(button);
         });
 
         // Heading anchor links
@@ -246,7 +256,7 @@
         function closeSearch() {
             searchModal.classList.remove('active');
             searchInput.value = '';
-            searchResults.innerHTML = '<div class="search-hint">Type to search articles...</div>';
+            searchResults.innerHTML = '<div class="search-hint">Type to search articles</div>';
             document.body.style.overflow = '';
         }
 
@@ -263,6 +273,10 @@
             }
         });
 
+        const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (c) => ({
+            '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        })[c]);
+
         let searchIdx = null;
         if (typeof elasticlunr !== 'undefined' && typeof window.searchIndex !== 'undefined') {
             searchIdx = elasticlunr.Index.load(window.searchIndex);
@@ -272,7 +286,7 @@
             const query = e.target.value.trim();
 
             if (!query) {
-                searchResults.innerHTML = '<div class="search-hint">Type to search articles...</div>';
+                searchResults.innerHTML = '<div class="search-hint">Type to search articles</div>';
                 return;
             }
 
@@ -287,7 +301,7 @@
             });
 
             if (results.length === 0) {
-                searchResults.innerHTML = '<div class="search-no-results">No results found for "' + query + '"</div>';
+                searchResults.innerHTML = '<div class="search-no-results">No results for \u201c' + escapeHtml(query) + '\u201d</div>';
                 return;
             }
 
@@ -295,12 +309,12 @@
                 const doc = searchIdx.documentStore.getDoc(result.ref);
                 const title = doc.title || 'Untitled';
                 const body = doc.body || '';
-                const snippet = body.substring(0, 150) + (body.length > 150 ? '...' : '');
+                const snippet = body.substring(0, 160) + (body.length > 160 ? '\u2026' : '');
 
                 return `
-                    <a href="${result.ref}" class="search-result-item">
-                        <span class="search-result-title">${title}</span>
-                        <span class="search-result-snippet">${snippet}</span>
+                    <a href="${escapeHtml(result.ref)}" class="search-result-item">
+                        <span class="search-result-title">${escapeHtml(title)}</span>
+                        <span class="search-result-snippet">${escapeHtml(snippet)}</span>
                     </a>
                 `;
             }).join('');

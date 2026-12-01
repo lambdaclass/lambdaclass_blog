@@ -5,28 +5,13 @@
 {% block description %}The page you're looking for doesn't exist or has been moved.{% endblock %}
 
 {% block content %}
-<section class="error-page">
-    <div class="error-content">
-        <div class="error-code">
-            <span class="glitch" data-text="404">404</span>
-        </div>
-        <h1 class="error-title">// SEGMENTATION FAULT</h1>
-        <p class="error-message">The requested memory address could not be accessed.<br>Page not found in the system.</p>
-        <div class="error-details">
-            <code>
-                <span class="prompt">&gt;</span> ERROR: Resource not found<br>
-                <span class="prompt">&gt;</span> STATUS: 404<br>
-                <span class="prompt">&gt;</span> Returning to safe state...
-            </code>
-        </div>
-        <div class="error-actions">
-            <a href="{{ get_url(path="/") }}" class="error-button">
-                <span class="button-text">cd /home</span>
-            </a>
-            <a href="{{ get_url(path="posts") }}" class="error-button secondary">
-                <span class="button-text">ls /posts</span>
-            </a>
-        </div>
+<section class="error-page wrap">
+    <p class="eyebrow">Error 404</p>
+    <h1>This page doesn&rsquo;t exist.</h1>
+    <p>It may have moved, or the link may be wrong. Search the archive, or start from the latest articles.</p>
+    <div class="error-actions">
+        <a href="{{ get_url(path="/") }}" class="button primary">Latest articles</a>
+        <a href="{{ get_url(path="tag") }}" class="button">Browse topics</a>
     </div>
 </section>
 {% endblock %}

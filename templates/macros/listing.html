@@ -1,0 +1,40 @@
+{#- One row in a listing (all articles, a topic): text on the left, cover on the right. -#}
+{% macro river_item(page) %}
+<li class="river-item{% if not page.extra.feature_image %} no-media{% endif %}">
+    <div class="river-body">
+        {% if page.taxonomies.tag %}
+        <p class="eyebrow post-topics">{% for tag in page.taxonomies.tag | slice(end=2) %}<a href="{{ get_taxonomy_url(kind="tag", name=tag) }}">{{ tag }}</a>{% endfor %}</p>
+        {% endif %}
+        <h2 class="river-title"><a href="{{ page.permalink }}">{{ page.title }}</a></h2>
+        {% if page.description %}
+        <p class="river-dek">{{ page.description | truncate(length=200) }}</p>
+        {% elif page.summary %}
+        <p class="river-dek">{{ page.summary | striptags | truncate(length=200) }}</p>
+        {% endif %}
+        <p class="meta">
+            <time datetime="{{ page.date }}">{{ page.date | date(format="%B %-d, %Y") }}</time>
+            {% if page.reading_time %}<span>{{ page.reading_time }} min read</span>{% endif %}
+        </p>
+    </div>
+    {% if page.extra.feature_image %}
+    <a href="{{ page.permalink }}" class="river-media" tabindex="-1" aria-hidden="true">
+        <img src="{{ get_url(path=page.extra.feature_image) }}" alt="" loading="lazy">
+    </a>
+    {% endif %}
+</li>
+{% endmacro river_item %}
+
+{#- Newer/older links for a paginated listing (pages are sorted newest first). -#}
+{% macro pagination(paginator) %}
+{% if paginator.number_pagers > 1 %}
+<nav class="pagination" aria-label="Pagination">
+    {% if paginator.previous %}
+    <a href="{{ paginator.previous }}" class="pagination-link prev">&larr; Newer</a>
+    {% endif %}
+    <span class="pagination-info">Page {{ paginator.current_index }} of {{ paginator.number_pagers }}</span>
+    {% if paginator.next %}
+    <a href="{{ paginator.next }}" class="pagination-link next">Older &rarr;</a>
+    {% endif %}
+</nav>
+{% endif %}
+{% endmacro pagination %}
