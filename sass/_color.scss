@@ -1,0 +1,53 @@
+// --------------------------------------------
+// Colour
+//
+// Following Butterick's Practical Typography: colour means "clickable". Links in
+// running text, topic labels and the hover state of titles get --lc-link (a deep
+// green, a nod to the LambdaClass brand); nothing decorative is coloured.
+// --------------------------------------------
+
+:root[data-theme="light"] {
+  --lc-bg: #ffffff; --lc-bg-raised: #f4f5f4;
+  --lc-ink: #17191a; --lc-ink-soft: #3d4140; --lc-meta: #66706c;
+  --lc-rule: #e3e6e4; --lc-rule-strong: #c5cbc8; --lc-code-inline: #f0f2f1;
+  --lc-link: #0b6b47; --lc-focus: #0b6b47; --lc-selection: rgba(11, 107, 71, 0.14);
+}
+:root, :root[data-theme="dark"] {
+  --lc-bg: #0a0b0b; --lc-bg-raised: #141616;
+  --lc-ink: #e9ecea; --lc-ink-soft: #bfc5c2; --lc-meta: #85908b;
+  --lc-rule: #222625; --lc-rule-strong: #37403c; --lc-code-inline: #1a1d1c;
+  --lc-link: #6fd3a1; --lc-focus: #6fd3a1; --lc-selection: rgba(111, 211, 161, 0.22);
+}
+
+// Links get the colour; underlines are a lighter tint of it
+.prose a:where(:not([class])) {
+  color: var(--lc-link);
+  text-decoration-color: color-mix(in srgb, var(--lc-link) 35%, transparent);
+
+  &:hover {
+    color: var(--lc-link);
+    text-decoration-color: currentColor;
+  }
+}
+
+.lead:hover .lead-title a,
+.card:hover .card-title a,
+.river-item:hover .river-title a,
+.archive-row:hover .archive-title,
+.topic-link:hover .topic-name,
+.masthead-meta a:hover,
+.section-head a:hover {
+  color: var(--lc-link);
+}
+
+// Butterick: line spacing 120-145%; 1.65 was loose. Slightly less space between paragraphs.
+.prose {
+  line-height: 1.5;
+
+  > * + * { margin-top: 1em; }
+}
+
+// Topic labels are links, so they carry the link colour too (Butterick: colour = clickable)
+.eyebrow a { color: var(--lc-link); }
+.eyebrow a:hover { text-decoration: underline; text-underline-offset: 2px; }
+.masthead-meta a, .section-head a { color: var(--lc-link); }
