@@ -41,7 +41,7 @@ You can see the code for this implementation [here](https://github.com/AleoHQ/al
 
 ### Design considerations
 
-![](/images/external/architecture.png?raw=true)
+![](/images/external/architecture.png)
 
 Considering the VM implementation and the requirements from the blockchain, we had to make several design decisions on the consensus layer. Here's a general overview of how Tendermint Core was implemented:
 
