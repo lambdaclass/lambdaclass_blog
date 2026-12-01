@@ -198,6 +198,8 @@ body {
     linear-gradient(180deg, var(--color-bg-primary) 0%, var(--color-bg-gradient-end) 100%);
   min-height: 100vh;
   animation: flicker 10s infinite;
+  // Long words/URLs wrap instead of widening the page on narrow screens
+  overflow-wrap: break-word;
 
   // CRT scanline effect
   &::before {
@@ -309,9 +311,15 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  // Mobile: logo + action buttons on the first row, links on a second row
+  flex-wrap: wrap;
+  row-gap: var(--spacing-3);
+  column-gap: var(--spacing-2);
 
   @media (min-width: 768px) {
     padding: var(--spacing-4) var(--spacing-8);
+    flex-wrap: nowrap;
+    column-gap: var(--spacing-6);
   }
 }
 
@@ -324,6 +332,7 @@ button {
   font-size: var(--font-size-lg);
   text-transform: uppercase;
   letter-spacing: 0.1em;
+  margin-right: auto;
 
   &:hover {
     color: var(--color-accent);
@@ -344,10 +353,16 @@ button {
 .nav-links {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: var(--spacing-2);
+  order: 1;
+  width: 100%;
 
   @media (min-width: 768px) {
+    justify-content: flex-start;
     gap: var(--spacing-6);
+    order: 0;
+    width: auto;
   }
 
   a {
@@ -366,6 +381,16 @@ button {
       background-color: var(--color-accent-dim);
       text-shadow: var(--glow-text);
     }
+  }
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+
+  @media (min-width: 768px) {
+    gap: var(--spacing-6);
   }
 }
 
@@ -586,6 +611,7 @@ button {
 
 .post-meta {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: var(--spacing-3);
   font-size: var(--font-size-xs);
@@ -814,15 +840,18 @@ button {
 }
 
 .post-hero-image {
-  margin: calc(var(--spacing-8) * -1);
-  margin-bottom: var(--spacing-8);
+  // Side bleed must not exceed .site-main padding, or the page scrolls sideways
+  margin: calc(var(--spacing-8) * -1) calc(var(--spacing-6) * -1) var(--spacing-8);
   aspect-ratio: 21 / 9;
   overflow: hidden;
   border: 1px solid var(--color-border);
 
   @media (min-width: 768px) {
-    margin: calc(var(--spacing-12) * -1);
-    margin-bottom: var(--spacing-10);
+    margin: calc(var(--spacing-12) * -1) calc(var(--spacing-8) * -1) var(--spacing-10);
+  }
+
+  @media (min-width: 1024px) {
+    margin: calc(var(--spacing-12) * -1) calc(var(--spacing-12) * -1) var(--spacing-10);
   }
 
   img {
@@ -1092,6 +1121,14 @@ button {
     margin: var(--spacing-8) 0;
     font-size: var(--font-size-sm);
 
+    // Wide tables scroll on their own instead of widening the page
+    // (positioned so KaTeX's absolutely-positioned MathML is clipped too)
+    @media (max-width: 1023px) {
+      display: block;
+      overflow-x: auto;
+      position: relative;
+    }
+
     th, td {
       padding: var(--spacing-3) var(--spacing-4);
       border: 1px solid var(--color-border);
@@ -1111,11 +1148,20 @@ button {
     }
   }
 
-  // Math
+  // Math. Scroll containers holding math must be positioned: KaTeX's hidden
+  // MathML is absolutely positioned and would otherwise widen the page.
   .katex-display {
     overflow-x: auto;
     overflow-y: hidden;
     padding: var(--spacing-4) 0;
+    position: relative;
+  }
+
+  // Inline formulas can't wrap; let the paragraph scroll instead of the page
+  p:has(.katex) {
+    overflow-x: auto;
+    overflow-y: hidden;
+    position: relative;
   }
 
   // KaTeX dark mode fix - ensure math is visible on dark background
