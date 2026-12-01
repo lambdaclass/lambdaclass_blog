@@ -46,5 +46,5 @@ Place images in `static/images/` and reference them with absolute paths:
 5. Commit and create a PR.
 6. Have two reviewers approve the PR. 
 7. Merge. Once merged to main the [deploy workflow](https://github.com/lambdaclass/lambdaclass_blog/blob/main/.github/workflows/deploy.yml) will run and render and deploy the site to Github pages. 
-   The site build and deploy will also update the [RSS feed](https://lambdaclass.github.io/lambdaclass_blog/rss.xml). 
+   The site build and deploy will also update the [RSS feed](https://blog.lambdaclass.com/rss.xml). 
    Buttondown is [configured](https://buttondown.com/feeds) to read this feed and send an email to subscribers when it is updated. How this works is explained [here](https://docs.buttondown.com/rss-to-email).

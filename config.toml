@@ -1,7 +1,7 @@
 # Zola configuration for LambdaClass Blog
 # Documentation: https://www.getzola.org/documentation/getting-started/configuration/
 
-base_url = "https://lambdaclass.github.io/lambdaclass_blog"
+base_url = "https://blog.lambdaclass.com"
 title = "LambdaClass Blog"
 description = "Deep technical insights on cryptography, distributed systems, zero-knowledge proofs, and cutting-edge software engineering from the LambdaClass team."
 
