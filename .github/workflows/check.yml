@@ -38,7 +38,7 @@ jobs:
       - name: Check tags and changed post assets
         run: |
           python3 - << 'EOF'
-          import glob, os, re, subprocess, sys
+          import glob, os, re, subprocess, sys, tomllib
           from collections import defaultdict
 
           errors = []
@@ -80,12 +80,6 @@ jobs:
               if not m:
                   continue
               fm, body = m.group(1), m.group(2)
-              # The description is the RSS <description>, i.e. the excerpt in subscriber emails
-              dm = re.search(r'^description\s*=\s*"((?:[^"\\]|\\.)*)"', fm, re.M)
-              if not dm:
-                  errors.append(f"{p}: missing description in front matter (used as the email excerpt)")
-              elif len(dm.group(1).strip()) < 100:
-                  errors.append(f"{p}: description is {len(dm.group(1).strip())} chars, needs at least 100 (used as the email excerpt)")
               fim = re.search(r'^feature_image\s*=\s*"([^"]+)"', fm, re.M)
               if fim:
                   im = fim.group(1)
@@ -97,6 +91,32 @@ jobs:
                       continue
                   if not im_clean.startswith("/") or not os.path.exists("static" + im_clean):
                       errors.append(f"{p}: missing local image '{im_clean}'")
+
+          # New posts in this PR must have a description of at least 100 chars:
+          # it is the RSS <description>, i.e. the excerpt in subscriber emails.
+          # Only added posts are checked, so edits to older posts aren't blocked.
+          added = subprocess.check_output(
+              ["git", "diff", "--name-only", "--diff-filter=A", f"origin/{base_ref}...HEAD"], text=True
+          ).splitlines()
+          for p in added:
+              if not (p.startswith("content/posts/") and p.endswith(".md") and os.path.exists(p)):
+                  continue
+              if p.endswith("_index.md"):
+                  continue
+              txt = open(p, encoding="utf-8").read()
+              m = re.match(r"^\+\+\+\s*\n(.*?)\n\+\+\+\s*\n", txt, re.S)
+              if not m:
+                  continue
+              try:
+                  meta = tomllib.loads(m.group(1))
+              except tomllib.TOMLDecodeError as e:
+                  errors.append(f"{p}: invalid TOML front matter: {e}")
+                  continue
+              desc = str(meta.get("description", "")).strip()
+              if not desc:
+                  errors.append(f"{p}: missing description in front matter (used as the email excerpt)")
+              elif len(desc) < 100:
+                  errors.append(f"{p}: description is {len(desc)} chars, needs at least 100 (used as the email excerpt)")
 
           if errors:
               for e in errors:

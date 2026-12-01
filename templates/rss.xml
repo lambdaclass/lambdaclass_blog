@@ -35,8 +35,8 @@
           </author>
           <link>{{ page.permalink | escape_xml | safe }}</link>
           <guid>{{ page.permalink | escape_xml | safe }}</guid>
-          {#- Short plain-text summary (front matter description). Used by Buttondown as item.description for the email excerpt. -#}
-          <description>{% if page.description %}{{ page.description }}{% elif page.summary %}{{ page.summary | striptags | truncate(length=300) }}{% else %}{{ config.description }}{% endif %}</description>
+          {#- Short plain-text summary: the front matter description (required for new posts), else the start of the post. Used by Buttondown as item.description for the email excerpt. -#}
+          <description>{% if page.description %}{{ page.description }}{% else %}{{ page.content | striptags | truncate(length=300) }}{% endif %}</description>
           {#- Full rendered post for feed readers. Used by Buttondown as item.content. -#}
           <content:encoded xml:base="{{ page.permalink | escape_xml | safe }}">{{ page.content }}</content:encoded>
       </item>
