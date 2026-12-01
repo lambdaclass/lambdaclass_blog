@@ -1,10 +1,11 @@
 +++
 title = "Ethlambda: Building a post-quantum Ethereum client with the help of shared tooling"
 date = 2026-02-05
+slug = "ethlambda-building-a-post-quantum-ethereum-client-with-the-help-of-shared-tooling"
 description = "This is a follow-up to our introduction of ethlambda, in which we cover what a Lean Consensus client consists of and what tooling facilitates its development."
 
 [taxonomies]
-tags = ["ethereum", "lean", "post-quantum"]
+tags = ["ethereum", "ethlambda", "lean", "post-quantum"]
 
 [extra]
 authors = ["LambdaClass"]
@@ -12,7 +13,7 @@ feature_image = "/images/2026/Frans_Hals_-_Banquet_of_the_Officers_of_the_St_Had
 math = false
 +++
 
-*This is a follow-up to our [introduction of ethlambda](https://blog.lambdaclass.com/introducing-ethlambda-a-lean-consensus-client-for-ethereums-next-era/), where we covered why we're building a Lean Consensus client and our approach to simplicity. Here we talk about what a Lean Consensus client consists of and what tooling facilitates its development.*
+*This is a follow-up to our [introduction of ethlambda](@/posts/ethlambda.md), where we covered why we're building a Lean Consensus client and our approach to simplicity. Here we talk about what a Lean Consensus client consists of and what tooling facilitates its development.*
 
 ethlambda is participating in `pq-devnet-2`, the latest post-quantum interoperability devnet for Ethereum's Lean Consensus. This devnet focuses on integrating leanMultisig, the signature aggregation scheme that makes post-quantum signatures practical at scale.
 
@@ -32,7 +33,7 @@ The goal of devnet 2 is to benchmark PQ signature aggregation in a live consensu
 
 You can learn more at [leanroadmap.org](https://leanroadmap.org/) and [leanEthereum/pm repository](https://github.com/leanEthereum/pm/tree/main/breakout-rooms/leanConsensus/pq-interop).
 
-![Ethlambda devnet 2 grafana dashboard](/images/2026/ethlambda_devnet_2.jpg)
+![Ethlambda devnet 2 grafana dashboard](/images/2026/ethlambda_devnet_2.png)
 
 ## Additional client requirements
 
@@ -69,7 +70,7 @@ An easy way to start a local devnet or a multi-machine devnet with Ansible. Inte
 
 lean-quickstart makes spinning up a multi-client devnet a single command, which meant we could test interop continuously rather than waiting for scheduled devnet deployments.
 
-[This aligns with something we care deeply about at LambdaClass](https://blog.lambdaclass.com/lambdas-engineering-philosophy/): repositories should build easily and cleanly, and a newcomer should be able to have a project running in minutes. Short feedback loops are essential for fast iteration: you can't fix what you can't observe, and you can't observe without a running system.
+[This aligns with something we care deeply about at LambdaClass](@/posts/lambdas-engineering-philosophy.md): repositories should build easily and cleanly, and a newcomer should be able to have a project running in minutes. Short feedback loops are essential for fast iteration: you can't fix what you can't observe, and you can't observe without a running system.
 
 ### [leanpoint](https://github.com/blockblaz/leanpoint)
 

@@ -1,18 +1,17 @@
 +++
 title = "Ethrex L2: A Different Approach to Building Rollups"
 date = 2026-01-22
+slug = "ethrex-l2-a-different-approach-to-building-rollups"
 description = "We present Ethrex L2, a rollup stack built with a different set of priorities: simplicity, minimalism, and modularity."
 
 [taxonomies]
-tags = ["ethereum"]
+tags = ["ethereum", "ethrex"]
 
 [extra]
 authors = ["LambdaClass"]
 feature_image = "/images/2026/Antonello_da_Messina_-_St_Jerome_in_his_study_-_National_Gallery_London_-_detail.jpg"
 math = false
 +++
-
-# Ethrex L2: A Different Approach to Building Rollups
 
 The Ethereum Layer 2 landscape has evolved dramatically. What started as experimental scaling solutions has matured into a diverse ecosystem of rollups, each making distinct architectural choices about security, decentralization, and performance. Optimistic rollups trade immediate finality for simplicity. ZK rollups invest in cryptographic complexity for faster settlement. Based rollups inherit Ethereum's decentralization directly from L1 validators.
 
@@ -226,7 +225,7 @@ Finally, integration with Ethereum's infrastructure continues to advance. Ethrex
 
 ## The LambdaClass Approach
 
-LambdaClass approaches crypto with specific [beliefs](https://blog.lambdaclass.com/lambda-crypto-doctrine/). Open source is necessary, not optional, because decentralization requires transparency. Building in the open, helping onboard others, and creating movements bigger than individual projects are practical necessities for crypto to achieve its goals.
+LambdaClass approaches crypto with specific [beliefs](@/posts/lambda-crypto-doctrine.md). Open source is necessary, not optional, because decentralization requires transparency. Building in the open, helping onboard others, and creating movements bigger than individual projects are practical necessities for crypto to achieve its goals.
 
 The work must put engineering first as an expression of a broader commitment to building technically excellent systems. We are very proud of what we have achieved in record time.
 

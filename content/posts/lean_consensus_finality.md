@@ -9,12 +9,10 @@ feature_image = "/images/2026/lean_consensus_finality/_The_School_of_Athens__by_
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Lean Ethereum", "Ethlambda"]
+tags = ["lean ethereum", "ethlambda"]
 +++
 
-# Finality in leanConsensus: How ethlambda Implements 3SF-mini
-
-In our [previous post](https://blog.lambdaclass.com/fork-choice-in-leanconsensus-how-ethlambda-implements-lmd-ghost/), we covered how ethlambda uses LMD-GHOST to answer the question *"which chain tip should I follow?"* We ended with an open question: how does the protocol decide when a tip reorg is no longer possible? Fork choice tells you where the chain is going, but it doesn't tell you when a block is **permanent**. 
+In our [previous post](@/posts/ethlambda_fork_choice.md), we covered how ethlambda uses LMD-GHOST to answer the question *"which chain tip should I follow?"* We ended with an open question: how does the protocol decide when a tip reorg is no longer possible? Fork choice tells you where the chain is going, but it doesn't tell you when a block is **permanent**. 
 
 This post covers the other half of consensus: **3SF-mini** (3-Slot Finality, minimal version), the finality gadget used by leanConsensus. If LMD-GHOST is about navigating forks, 3SF-mini is about ending them.
 
@@ -154,7 +152,7 @@ Casper FFG has no equivalent since its epoch spacing is fixed whether the networ
 
 ## Forks and delayed convergence: a worked example
 
-Let's walk through a realistic scenario where a fork delays finalization, and see how the system recovers. This connects 3SF-mini back to the fork choice mechanisms from the [previous post](https://blog.lambdaclass.com/fork-choice-in-leanconsensus-how-ethlambda-implements-lmd-ghost/).
+Let's walk through a realistic scenario where a fork delays finalization, and see how the system recovers. This connects 3SF-mini back to the fork choice mechanisms from the [previous post](@/posts/ethlambda_fork_choice.md).
 
 **Setup:** 9 validators, finalized=100, justified=101. Safe target threshold: 6 votes (2/3 of 9).
 
@@ -318,7 +316,7 @@ Casper FFG has no equivalent since its epoch spacing is fixed whether the networ
 
 ## Forks and delayed convergence: a worked example
 
-Let's walk through a realistic scenario where a fork delays finalization, and see how the system recovers. This connects 3SF-mini back to the fork choice mechanisms from the [previous post](https://blog.lambdaclass.com/fork-choice-in-leanconsensus-how-ethlambda-implements-lmd-ghost/).
+Let's walk through a realistic scenario where a fork delays finalization, and see how the system recovers. This connects 3SF-mini back to the fork choice mechanisms from the [previous post](@/posts/ethlambda_fork_choice.md).
 
 **Setup:** 9 validators, finalized=100, justified=101. Safe target threshold: 6 votes (2/3 of 9).
 

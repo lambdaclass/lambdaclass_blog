@@ -1,6 +1,7 @@
 +++
 title = "Ethereum Agent: a typescript SDK designed for agents to operate autonomously in Ethereum"
 date = 2026-01-23
+slug = "ethereum-agent-a-typescript-sdk-designed-for-agents-to-operate-autonomously-in-ethereum"
 description = "To address the architectural gaps in existing Ethereum libraries for autonomous AI agents, we built eth-agent, a typescript SDK designed from first principles for autonomous Ethereum interaction, with safety constraints that are fundamental to the execution model."
 
 [taxonomies]
@@ -12,11 +13,11 @@ feature_image = "/images/2026/Napoleon_at_the_Battle_of_Rivoli.jpg"
 math = false
 +++
 
-[Ethereum](https://blog.lambdaclass.com/ethereum-is-the-new-financial-backend-of-the-world/) emerged as a general purpose financial backend reducing the cost and complexity of building financial services while improving their speed and security. For decades the internet accelerated communication but did not create a neutral system for defining ownership or enforcing obligations. Ethereum solves these problems by embedding them in software with economic and cryptographic guarantees. Originally, the infrastructure was designed to be operated by humans. The rise of AI introduced agents as tools that assist humans on performing tasks. As AI agents transition to act autonomously, their interaction with financial infrastructure demands a rethinking of the interface design. Most Ethereum libraries were designed for human developers who then review transactions before signing. These offer no guarantees against modes of failure that are unique to autonomous operations.
+[Ethereum](@/posts/ethereum-is-the-new-financial-backend-of-the-world.md) emerged as a general purpose financial backend reducing the cost and complexity of building financial services while improving their speed and security. For decades the internet accelerated communication but did not create a neutral system for defining ownership or enforcing obligations. Ethereum solves these problems by embedding them in software with economic and cryptographic guarantees. Originally, the infrastructure was designed to be operated by humans. The rise of AI introduced agents as tools that assist humans on performing tasks. As AI agents transition to act autonomously, their interaction with financial infrastructure demands a rethinking of the interface design. Most Ethereum libraries were designed for human developers who then review transactions before signing. These offer no guarantees against modes of failure that are unique to autonomous operations.
 
 To address this architectural gaps, we built [eth-agent](https://github.com/lambdaclass/eth-agent), a typescript SDK designed from first principles for autonomous Ethereum interaction, with safety constraints that are not optional middleware but fundamental to the execution model.
 
-![Stablecoins](/static/images/2026/eth_agent_stablecoins.png)
+![Stablecoins](/images/2026/eth_agent_stablecoins.png)
 
 This is part of a larger endeavour to help Ethereum become the backbone of the modern financial systems. We are building [ethrex](https://github.com/lambdaclass/ethrex) (a minimalistic performant Ethereum execution client written in Rust, that can also be used as L2 client and that is built from scratch as a ZK native client), [ethlambda](https://github.com/lambdaclass/ethlambda) (a consensus client for Lean Ethereum), lambda-vm with [Aligned](https://alignedlayer.com/) (a zero-knowledge virtual machine that will allow us to prove correctness of the execution of ethrex in the framework of Lean Ethereum), [lambdaworks](https://github.com/lambdaclass/lambdaworks) and now [eth-agent](https://github.com/lambdaclass/eth-agent).
 

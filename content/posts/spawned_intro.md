@@ -12,9 +12,6 @@ authors = ["LambdaClass"]
 tags = ["Actor Model", "Rust"]
 +++
 
-# Introducing Spawned: Erlang-Style Actors for Rust
-
-
 Section 22.1 of Joe Armstrong's *Programming Erlang* is titled "The Road to the Generic Server", and the author himself calls it the most important section in the entire book. In it, he builds a small server framework — about 15 lines of Erlang — that handles spawning a process, receiving messages, and dispatching them to a callback module. Then he writes a name server on top of it:
 
 ```erlang

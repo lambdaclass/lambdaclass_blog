@@ -1,7 +1,7 @@
 +++
 title = "The hitchhiker's guide to reading Lean 4 theorems"
 date = 2026-03-17
-slug = "th-hitchhikers-guide-to-reading-lean-4-theorems"
+slug = "the-hitchhikers-guide-to-reading-lean-4-theorems"
 description = "Claude can generate Lean code all day long, but eventually you have to read the code and more importantly, the theorems verifying the software's correctness properties. Learn how to read Lean theorems in this short guide."
 
 [extra]
@@ -9,10 +9,8 @@ feature_image = "/images/2026/Domenico-Fetti_Archimedes_1620.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Lean", "Formal Methods"]
+tags = ["lean", "formal methods"]
 +++
-
-# The hitchhiker's guide to reading Lean 4 theorems
 
 You already know more about mathematical proofs than you think. If you have ever written a function with a type signature, you have written something structurally identical to a formal proof. This fact stems from a deep theoretical result called the **Curry-Howard correspondence**, and is the foundation on which proof assistants like Lean 4 are built.
 

@@ -1,6 +1,7 @@
 +++
 title = "Updated roadmap and priorities for lambdaworks for 2026"
 date = 2026-02-03
+slug = "updated-roadmap-and-priorities-for-lambdaworks-for-2026"
 description = "Nearly three years after launching our cryptographic library for zero-knowledge proofs, we outline our 2026 priorities, including new proof systems, GPU support, and performance improvements to support Ethereum's Lean Consensus roadmap."
 
 [taxonomies]
@@ -18,7 +19,7 @@ It's been nearly 3 years since we started [lambdaworks](https://github.com/lambd
                                                         
 ##  Why we built lambdaworks
                                                            
-We saw that many of the [libraries available then were not written in Rust or were difficult to work with](https://blog.lambdaclass.com/lambdaworks-or-how-we-decided-to-created-our-zksnarks-library-and-a-stark-prover/), having unnecessary complexity and were built more for research purposes than for production. Based on the [lambda engineering philosophy](https://blog.lambdaclass.com/lambdas-engineering-philosophy/), we decided that our library had to be:
+We saw that many of the [libraries available then were not written in Rust or were difficult to work with](@/posts/lambdaworks-or-how-we-decided-to-created-our-zksnarks-library-and-a-stark-prover.md), having unnecessary complexity and were built more for research purposes than for production. Based on the [lambda engineering philosophy](@/posts/lambdas-engineering-philosophy.md), we decided that our library had to be:
 - Written in Rust with solid engineering practices
 - Designed for production, not just academic research
 - Simple to use with clear documentation

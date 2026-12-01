@@ -1,6 +1,19 @@
-# Building a Minimalist Post-Quantum Ethereum Client: ethlambda's Architecture
++++
+title = "Building a Minimalist Post-Quantum Ethereum Client: ethlambda's Architecture"
+date = 2026-02-12
+slug = "building-a-minimalist-post-quantum-ethereum-client-ethlambdas-architecture"
+description = "A deep dive into ethlambda's architecture: how our minimalist post-quantum Ethereum Lean Consensus client handles concurrency, cryptography, networking, and metrics."
 
-*This is a follow-up to our post on [building a post-quantum Ethereum client with the help of shared tooling](https://blog.lambdaclass.com/ethlambda-building-a-post-quantum-ethereum-client-with-the-help-of-shared-tooling/), where we covered the devnet progression, baseline client requirements, and ecosystem tooling. Here we detail the ethlambda architecture.*
+[taxonomies]
+tags = ["ethereum", "ethlambda", "lean ethereum", "post-quantum"]
+
+[extra]
+authors = ["LambdaClass"]
+feature_image = "/images/2026/Canaletto_-_The_Piazza_San_Marco_in_Venice_-_Google_Art_Project.jpg"
+math = false
++++
+
+*This is a follow-up to our post on [building a post-quantum Ethereum client with the help of shared tooling](@/posts/ethlambda_2.md), where we covered the devnet progression, baseline client requirements, and ecosystem tooling. Here we detail the ethlambda architecture.*
 
 ethlambda is participating in pq-devnet-2, the latest post-quantum interoperability devnet for Ethereum's Lean Consensus. This devnet focuses on integrating leanMultisig, the signature aggregation scheme that makes post-quantum signatures practical at scale.
 
@@ -43,7 +56,7 @@ We chose an actor model for BlockChain because concurrency should be contained, 
 The Lean Consensus slot time is 4 seconds, and within that window we need to verify signatures, transition state, and produce attestations. 
 The actor boundary keeps the state transition sequential and predictable while the I/O-heavy parts (networking, signature verification) run concurrently around it.
 
-![Ethlambda Architecture](ethlambda_arch.png)
+![Ethlambda Architecture](/images/2026/ethlambda_arch.png)
 
 ## Cryptography
 
@@ -89,7 +102,7 @@ They give us a short feedback loop for fast iteration, catching issues in minute
 **Real networks reveal real problems.** Even when local devnets catch some problems, others only surface in long-lived, distributed devnets. 
 Non-finalization from state transition mismatches, timing-dependent networking bugs, edge cases in signature aggregation: these need real multi-client environments running over time to appear.
 
-**Shared tooling accelerates everyone.** We covered the ecosystem tooling in detail in our [previous post](https://blog.lambdaclass.com/ethlambda-building-a-post-quantum-ethereum-client-with-the-help-of-shared-tooling/). 
+**Shared tooling accelerates everyone.** We covered the ecosystem tooling in detail in our [previous post](@/posts/ethlambda_2.md). 
 The Lean Consensus ecosystem provides shared specifications, cryptographic libraries, metrics standards, and devnet infrastructure that make it significantly easier to start a new client. 
 The Beacon Chain never had this at such an early stage.
 

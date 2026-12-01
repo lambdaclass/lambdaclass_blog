@@ -7,12 +7,11 @@ description = "Verified Code Optimization in Lean 4: How Equality Saturation Gen
 [extra]
 feature_image = "/images/2026/An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby-_1768.jpg"
 authors = ["LambdaClass"]
+math = true
 
 [taxonomies]
-tags = ["Lean", "Zero Knowledge"]
+tags = ["lean", "zero knowledge proofs"]
 +++
-
-# Verified Code Optimization in Lean 4: How Equality Saturation Generates Proven-Correct C Code with Truth Research ZK
 
 Our experiments with Lean and formal verification continue to bear fruit. 
 To further our knowhow and experience, we set out to see if we could apply Lean's strengths to a more advanced topic: compiler optimizations.

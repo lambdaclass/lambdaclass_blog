@@ -1,10 +1,11 @@
 +++
 title = "Introducing ethlambda: A Lean Consensus Client for Ethereum's Next Era"
 date = 2026-01-20
+slug = "introducing-ethlambda-a-lean-consensus-client-for-ethereums-next-era"
 description = "At LambdaClass we have been working on an Ethereum Lean Consensus client called ethlambda. As Ethereum prepares for its most ambitious consensus layer redesign since the Merge, client diversity will be more important than ever."
 
 [taxonomies]
-tags = ["ethereum"]
+tags = ["ethereum", "ethlambda", "lean ethereum"]
 
 [extra]
 authors = ["LambdaClass"]
@@ -46,7 +47,7 @@ ethlambda is our attempt at building the consensus client we wish existed.
 
 Bolstering diversity needs implementations that take different approaches to architecture, abstraction, and philosophy in addition to merely implementing in different languages.
 
-In line with the [LambdaClass work ethos](https://blog.lambdaclass.com/lambdas-engineering-philosophy/), our goal is to always keep things simple and minimal.
+In line with the [LambdaClass work ethos](@/posts/lambdas-engineering-philosophy.md), our goal is to always keep things simple and minimal.
 
 ## Simplicity as Strategy
 

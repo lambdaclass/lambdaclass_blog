@@ -9,16 +9,14 @@ feature_image = "/images/2026/ethlamdba_fork_choice/Serment_du_Jeu_de_Paume_-_Ja
 authors = ["LambdaClass"]
 
 [taxonomies]
-tags = ["Ethereum", "Lean Consensus", "Ethlambda"]
+tags = ["ethereum", "lean consensus", "ethlambda"]
 +++
-
-# Fork Choice in leanConsensus: How ethlambda Implements LMD-GHOST
 
 A deep dive into one of the two consensus mechanisms at the heart of leanConsensus: how the client picks the right chain and decides when a block is permanent.
 
 ---
 
-*This is a follow-up to our posts on [introducing ethlambda](https://blog.lambdaclass.com/introducing-ethlambda-a-lean-consensus-client-for-ethereums-next-era/) and [ethlambda's architecture](https://blog.lambdaclass.com/building-a-minimalist-post-quantum-ethereum-client-ethlambdas-architecture/). Here we explain the two core consensus mechanisms that ethlambda implements: LMD-GHOST for fork choice and 3SF-mini for finality.*
+*This is a follow-up to our posts on [introducing ethlambda](@/posts/ethlambda.md) and [ethlambda's architecture](@/posts/ethlambda_arch.md). Here we explain the two core consensus mechanisms that ethlambda implements: LMD-GHOST for fork choice and 3SF-mini for finality.*
 
 > Much of the conceptual framing in this post is inspired by Ben Edgington's
 > [Eth2 Book](https://eth2book.info/), particularly the [LMD GHOST chapter](https://eth2book.info/latest/part2/consensus/lmd_ghost/).

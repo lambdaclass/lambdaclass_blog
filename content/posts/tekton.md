@@ -12,8 +12,6 @@ authors = ["LambdaClass"]
 tags = ["Software", "Agents", "Tekton"]
 +++
 
-# Tekton: deploying AI Agents at scale for the next generation of software development
-
 We have been following closely the advancements in AI at LambdaClass. In the past few months, the jump in quality for coding agents has been impressive, and this requires a fundamental rethinking of how software is developed. Developers increasingly lean into agents like Claude code, Codex or Kimi for their everyday work; what was once used for menial tasks like adding tests and reviewing code is now being used for entire features or even entire projects.
 
 You can see examples of this on our own github. [Rust libraries](https://github.com/lambdaclass/libssz) rewritten from scratch using AI, with [impressive results](https://github.com/lambdaclass/librlp?tab=readme-ov-file#performance); performance [improvements for ethrex](https://github.com/lambdaclass/ethrex/pull/6207) found constantly using Claude in automated setups; [backtesting software](https://github.com/lambdaclass/options_portfolio_backtester) rewritten in Rust, with new features on top, in a matter of days; [a formally verified optimizing compiler](https://github.com/lambdaclass/amo_lean) written in Lean; 2D and 3D [structural analysis tools](https://github.com/lambdaclass/stabileo) running directly on the browser; the list goes on.

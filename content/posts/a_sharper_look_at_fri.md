@@ -1,6 +1,7 @@
 +++
 title = "A Sharper Look at FRI"
 date = 2026-01-16
+slug = "a-sharper-look-at-fri"
 description = "A review recent developments in the analysis of cryptographic security of one of the biggest pieces of the ZK engine: the FRI protocol implementing interactive oracle proofs of proximity, IOPPs."
 
 [taxonomies]
@@ -11,8 +12,6 @@ authors = ["Manuel Puebla"]
 feature_image = "/images/2026/Hans_Holbein_the_Younger_The_Ambassadors.jpg"
 math = true
 +++
-
-# A sharper look at FRI
 
 In this article, we will review recent developments in the analysis of the cryptographic security of one of the biggest pieces of the ZK engine: the FRI protocol, implementing interactive oracle proofs of proximity, IOPPs. A newly uploaded article by Eli Ben-Sasson, Dan Carmon, Swastik Kopparty, and Shubhangi Saraf, alongside Ulrich Habock (BCHKS25), revisits the foundational 2020 paper "Proximity Gaps for Reed Solomon Code" (BCIKS20), in which the soundness of the RS-IOPP was established using the Correlated Agreement Theorem. By a more detailed and sharper use of linear algebra in the process under the list-decoding regime, they obtained improved security performance bounds for the standard FRI. Here, we will conceptually revise the protocol and give an outline of how their breakthrough was achieved.
 
