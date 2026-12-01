@@ -1,6 +1,7 @@
 +++
 title = "ethlambda: what we learned running a 1024-validator devnet"
 date = 2026-08-26
+path = "ethlambda-what-we-learned-running-a-1024-validator-devnet"
 slug = "ethlambda-what-we-learned-running-a-1024-validator-devnet"
 description = "Last week we ran a devnet with 1024 validators, split across 8 aggregation sub-networks. That layout keeps the network scalable, since each aggregator combines 128 signatures per interval, well..."
 

@@ -1,6 +1,7 @@
 +++
 title = "ZPrize: eyes on the prize"
 date = 2023-01-23
+path = "eyes-on-the-prize"
 slug = "eyes-on-the-prize"
 
 [extra]

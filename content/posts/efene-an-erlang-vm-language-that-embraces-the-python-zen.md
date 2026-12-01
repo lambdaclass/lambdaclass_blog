@@ -1,6 +1,7 @@
 +++
 title = "Efene: an Erlang VM language that embraces the Zen of Python"
 date = 2015-11-27
+path = "efene-an-erlang-vm-language-that-embraces-the-python-zen"
 slug = "efene-an-erlang-vm-language-that-embraces-the-python-zen"
 description = "In this ocasion we interviewed Mariano Guerra, creator of Efene. Efene is “an alternative syntax for the Erlang Programming Language…"
 

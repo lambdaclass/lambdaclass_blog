@@ -1,6 +1,7 @@
 +++
 title = "What a cryptographic break would mean for Ethereum"
 date = 2026-11-17
+path = "what-a-cryptographic-break-would-mean-for-ethereum"
 slug = "what-a-cryptographic-break-would-mean-for-ethereum"
 description = "In our previous post , we shared our takeaways from Devcon 8 and the Ethereum L1 R&amp;D workshop, and why we believe Ethereum should aim for post-quantum readiness by the end of 2028. This post..."
 

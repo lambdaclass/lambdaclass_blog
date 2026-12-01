@@ -1,6 +1,7 @@
 +++
 title = "Secure computation in Rust: Using Intel's SGX instructions with Teaclave and Fortanix"
 date = 2022-05-05
+path = "secure-computation-in-rust-using-intels-sgx-instructions-with-teaclave-and-fortanix"
 slug = "secure-computation-in-rust-using-intels-sgx-instructions-with-teaclave-and-fortanix"
 description = "TEEs can be thought of as processes that are running \"isolated\" from the OS and upper layers in a secure part of the CPU. The idea of this is to help to significantly reduce the attack surface. "
 

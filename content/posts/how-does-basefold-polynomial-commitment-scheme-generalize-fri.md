@@ -1,6 +1,7 @@
 +++
 title = "How does Basefold polynomial commitment scheme generalize FRI"
 date = 2024-02-09
+path = "how-does-basefold-polynomial-commitment-scheme-generalize-fri"
 slug = "how-does-basefold-polynomial-commitment-scheme-generalize-fri"
 
 [extra]

@@ -1,6 +1,7 @@
 +++
 title = "What is property-based testing?  Two examples in Rust"
 date = 2023-02-03
+path = "what-is-property-based-testing"
 slug = "what-is-property-based-testing"
 
 [extra]

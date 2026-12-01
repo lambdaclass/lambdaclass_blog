@@ -1,6 +1,7 @@
 +++
 title = "Incrementally verifiable computation: NOVA"
 date = 2023-01-20
+path = "incrementally-verifiable-computation-nova"
 slug = "incrementally-verifiable-computation-nova"
 
 [extra]

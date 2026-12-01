@@ -1,6 +1,7 @@
 +++
 title = "How we are shaping the future of modular blockchains with  Zero Knowledge Proof, Starknet and Ethereum"
 date = 2023-03-07
+path = "how-we-are-shaping-the-future-of-modular-blockchains-with-zero-knowledge-proof-verifications-in-ethereum"
 slug = "how-we-are-shaping-the-future-of-modular-blockchains-with-zero-knowledge-proof-verifications-in-ethereum"
 
 [extra]

@@ -1,6 +1,7 @@
 +++
 title = "Verified Code Optimization in Lean 4: How Equality Saturation Generates Proven-Correct C Code with Truth Research ZK"
 date = 2026-02-16
+path = "amo-lean-towards-formally-verified-optimization-via-equality-saturation-in-lean-4"
 slug = "verified-code-optimization-in-lean-4"
 description = "Verified Code Optimization in Lean 4: How Equality Saturation Generates Proven-Correct C Code with Truth Research ZK"
 

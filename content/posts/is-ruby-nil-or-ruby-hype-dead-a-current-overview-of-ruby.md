@@ -1,6 +1,7 @@
 +++
 title = "Is Ruby.nil? or Ruby.hype.dead? A current overview of Ruby"
 date = 2014-03-27
+path = "is-ruby-nil-or-ruby-hype-dead-a-current-overview-of-ruby"
 slug = "is-ruby-nil-or-ruby-hype-dead-a-current-overview-of-ruby"
 description = "The main languages I’ve used this year"
 

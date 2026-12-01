@@ -1,6 +1,7 @@
 +++
 title = "Celebrating a year of ethrex"
 date = 2025-05-16
+path = "celebrating-a-year-of-ethrex"
 slug = "celebrating-a-year-of-ethrex"
 description = "We celebrate a year of development on ethrex and talk about what sets it apart."
 

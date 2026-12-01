@@ -1,6 +1,7 @@
 +++
 title = "Become an Erlang Cowboy and tame the Wild Wild Web — Part I"
 date = 2014-06-18
+path = "become-an-erlang-cowboy-and-tame-the-wild-wild-web-part-i"
 slug = "become-an-erlang-cowboy-and-tame-the-wild-wild-web-part-i"
 description = "Erlang: From zero to coding a commenting system"
 

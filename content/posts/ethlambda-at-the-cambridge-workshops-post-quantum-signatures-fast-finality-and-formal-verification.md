@@ -1,6 +1,7 @@
 +++
 title = "ethlambda at the Cambridge workshops: post-quantum signatures, fast finality, and formal verification"
 date = 2026-10-22
+path = "ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finality-and-formal-verification"
 slug = "ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finality-and-formal-verification"
 description = "From October 10 to 15, the Ethereum Foundation brought more than 120 researchers and engineers to Cambridge for four workshops: one on post-quantum cryptography, followed by three parallel tracks..."
 

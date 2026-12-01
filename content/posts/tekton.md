@@ -1,6 +1,7 @@
 +++
 title = "Tekton: deploying AI Agents at scale for the next generation of software development"
 date = 2026-03-17
+path = "tekton-deploying-ai-agents-at-scale-for-the-next-generation-of-software-development"
 slug = "tekton-deploying-ai-agents-at-scale"
 description = "AI is now good enough to tackle most software but it is not yet perfect. The challenge is to leverage AI to increase our productivity without sacrificing quality or safety; keeping humans in the loop, increasing visibility, reducing friction and adding guardrails."
 

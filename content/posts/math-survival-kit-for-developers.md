@@ -1,6 +1,7 @@
 +++
 title = "Math Survival Kit for Developers"
 date = 2022-08-19
+path = "math-survival-kit-for-developers"
 slug = "math-survival-kit-for-developers"
 
 [extra]

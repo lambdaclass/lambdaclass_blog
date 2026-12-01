@@ -1,6 +1,7 @@
 +++
 title = "How to earn your Macroeconomics and Finance white belt (as a software developer)"
 date = 2019-03-07
+path = "how-to-earn-your-macroeconomics-and-finance-white-belt-as-a-software-developer"
 slug = "how-to-earn-your-macroeconomics-and-finance-white-belt-as-a-software-developer"
 description = "I was always interested in economics. However until a few years ago I never really studied finance. Since I decided to change that, I have…"
 

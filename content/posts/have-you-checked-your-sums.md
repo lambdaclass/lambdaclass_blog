@@ -1,6 +1,7 @@
 +++
 title = "Have you checked your sums?"
 date = 2023-10-26
+path = "have-you-checked-your-sums"
 slug = "have-you-checked-your-sums"
 
 [extra]

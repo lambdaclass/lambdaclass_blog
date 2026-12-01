@@ -1,6 +1,7 @@
 +++
 title = "SymJAX: symbolic CPU/GPU/TPU programming"
 date = 2020-09-18
+path = "symjax-symbolic-cpu-gpu-tpu-programming"
 slug = "symjax-symbolic-cpu-gpu-tpu-programming"
 description = "A symbolic programming version of JAX"
 

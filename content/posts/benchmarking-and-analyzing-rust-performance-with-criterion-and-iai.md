@@ -1,6 +1,7 @@
 +++
 title = "Benchmarking and analyzing Rust code performance with Criterion and Iai"
 date = 2022-04-30
+path = "benchmarking-and-analyzing-rust-performance-with-criterion-and-iai"
 slug = "benchmarking-and-analyzing-rust-performance-with-criterion-and-iai"
 description = "In this post, we'll talk about our experience doing benchmarks in Rust, what tools we used and why it was important for us."
 

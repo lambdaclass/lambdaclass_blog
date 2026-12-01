@@ -1,6 +1,7 @@
 +++
 title = "Verifiable AES: encryption using zero-knowledge proofs"
 date = 2023-01-07
+path = "verifiable-encryption-using-zero-knowledge-proofs"
 slug = "verifiable-encryption-using-zero-knowledge-proofs"
 description = "Encryption is transforming messages into random-looking texts to ensure confidentiality between two parties.\n\nWhat is our objective here? We want to generate proof allowing us to verify an encryption algorithm, ensuring it does what it was designed for. "
 

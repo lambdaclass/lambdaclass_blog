@@ -1,6 +1,7 @@
 +++
 title = "There’s more to life than HTTP: VerneMQ a high-performance and distributed MQTT broker"
 date = 2018-09-05
+path = "theres-more-to-life-than-http-vernemq-an-mqtt-broker"
 slug = "theres-more-to-life-than-http-vernemq-an-mqtt-broker"
 description = "At LambdaClass and our blog This is not a Monad tutorial we are a big fans of exploring new topics, different operating systems, platforms…"
 

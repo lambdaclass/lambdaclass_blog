@@ -1,6 +1,7 @@
 +++
 title = "The fields powering Binius"
 date = 2025-06-12
+path = "the-fields-powering-binius"
 slug = "the-fields-powering-binius"
 
 [extra]

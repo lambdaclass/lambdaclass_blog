@@ -1,6 +1,7 @@
 +++
 title = "An overview of the Groth16 proof system"
 date = 2023-10-17
+path = "groth16"
 slug = "groth16"
 
 [extra]

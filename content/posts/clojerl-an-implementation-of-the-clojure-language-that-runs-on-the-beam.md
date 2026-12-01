@@ -1,6 +1,7 @@
 +++
 title = "BEAM all the things! ClojErl, an implementation of Clojure on the Erlang Virtual Machine"
 date = 2021-07-15
+path = "clojerl-an-implementation-of-the-clojure-language-that-runs-on-the-beam"
 slug = "clojerl-an-implementation-of-the-clojure-language-that-runs-on-the-beam"
 description = "An interview with its creator, Juan Facorro."
 

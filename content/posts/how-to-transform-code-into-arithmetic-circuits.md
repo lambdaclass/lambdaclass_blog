@@ -1,6 +1,7 @@
 +++
 title = "How to transform code into arithmetic circuits"
 date = 2023-01-14
+path = "how-to-transform-code-into-arithmetic-circuits"
 slug = "how-to-transform-code-into-arithmetic-circuits"
 
 [extra]

@@ -1,6 +1,7 @@
 +++
 title = "The big old reliable elephant: talking about Postgres with Craig Kerstiens"
 date = 2017-04-26
+path = "the-big-old-reliable-elephant-talking-about-postgres-with-craig-kerstiens"
 slug = "the-big-old-reliable-elephant-talking-about-postgres-with-craig-kerstiens"
 description = "In this opportunity I interviewed Craig Kerstiens. Craig works for citusdata, a company that helps customers scale databases beyond a…"
 

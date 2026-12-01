@@ -1,6 +1,7 @@
 +++
 title = "Responsible disclosure: A potential sequencer-prover inconsistency in the Cairo VM"
 date = 2025-02-07
+path = "responsible-disclosure-a-potential-sequencer-prover-inconsistency-in-the-cairo-vm"
 slug = "responsible-disclosure-a-potential-sequencer-prover-inconsistency-in-the-cairo-vm"
 description = "On January 26th Starkware informed us that they had found a critical issue in the Cairo VM related to a program that would successfully execute on the VM but would violate the AIR constraints. A fix was already implemented in a PR, merged, and a release was made and deployed."
 

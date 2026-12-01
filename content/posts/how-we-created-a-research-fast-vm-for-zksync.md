@@ -1,6 +1,7 @@
 +++
 title = "How we created a research fast VM for ZKsync"
 date = 2024-08-05
+path = "how-we-created-a-research-fast-vm-for-zksync"
 slug = "how-we-created-a-research-fast-vm-for-zksync"
 
 [extra]

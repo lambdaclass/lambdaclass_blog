@@ -1,6 +1,7 @@
 +++
 title = "The hitchhiker's guide to reading Lean 4 theorems"
 date = 2026-03-17
+path = "the-hitchhikers-guide-to-reading-lean-4-theorems"
 slug = "the-hitchhikers-guide-to-reading-lean-4-theorems"
 description = "Claude can generate Lean code all day long, but eventually you have to read the code and more importantly, the theorems verifying the software's correctness properties. Learn how to read Lean theorems in this short guide."
 

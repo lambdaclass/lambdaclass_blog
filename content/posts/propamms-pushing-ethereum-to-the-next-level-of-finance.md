@@ -1,6 +1,7 @@
 +++
 title = "PropAMMs: pushing Ethereum to the next level of finance"
 date = 2026-07-14
+path = "propamms-pushing-ethereum-to-the-next-level-of-finance"
 slug = "propamms-pushing-ethereum-to-the-next-level-of-finance"
 description = "At LambdaClass we're pushing Ethereum to become the world's financial hub, and we think PropAMMs are key to getting there. Titan Builder introduced the features that made PropAMMs possible on..."
 

@@ -1,6 +1,7 @@
 +++
 title = "Champagne SuperNova, incrementally verifiable computation"
 date = 2023-02-02
+path = "champagne-supernova-incrementally-verifiable-computation-2"
 slug = "champagne-supernova-incrementally-verifiable-computation-2"
 
 [extra]

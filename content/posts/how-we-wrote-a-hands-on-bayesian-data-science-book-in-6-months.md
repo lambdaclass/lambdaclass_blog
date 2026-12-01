@@ -1,6 +1,7 @@
 +++
 title = "We wrote a book! “Data Science in Julia for Hackers” beta is now live and free to read"
 date = 2021-03-19
+path = "how-we-wrote-a-hands-on-bayesian-data-science-book-in-6-months"
 slug = "how-we-wrote-a-hands-on-bayesian-data-science-book-in-6-months"
 description = "Learn about data science and Julia while solving real-life problems"
 

@@ -1,6 +1,7 @@
 +++
 title = "LambdaClass at NousCon 2026: Hermes Agent goes mobile"
 date = 2026-11-20
+path = "lambdaclass-at-nouscon-2026-hermes-agent-goes-mobile"
 slug = "lambdaclass-at-nouscon-2026-hermes-agent-goes-mobile"
 description = "Recap of our days in New York working with Nous Research, and what we saw at NousCon. The Nous neon sign at NousCon 2026. On October 30, Nous Research hosted NousCon 2026 in New York City. It was..."
 

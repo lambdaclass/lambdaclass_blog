@@ -1,6 +1,7 @@
 +++
 title = "Interview with Jay Kreps about Apache Kafka"
 date = 2016-02-22
+path = "interview-with-jay-kreps-about-apache-kafka"
 slug = "interview-with-jay-kreps-about-apache-kafka"
 description = "This time we interviewed Jay Kreps, one of the creators of Apache Kafka. Kafka is an open source messaging system with a few design choices…"
 

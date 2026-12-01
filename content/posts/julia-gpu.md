@@ -1,6 +1,7 @@
 +++
 title = "Julia GPU"
 date = 2020-10-20
+path = "julia-gpu"
 slug = "julia-gpu"
 description = "How the Julia language is making it easy for programmers to use GPU capabilities"
 

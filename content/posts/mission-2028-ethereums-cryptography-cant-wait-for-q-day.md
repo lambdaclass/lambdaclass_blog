@@ -1,6 +1,7 @@
 +++
 title = "Mission 2028: Ethereum's cryptography can't wait for Q-Day"
 date = 2026-11-16
+path = "mission-2028-ethereums-cryptography-cant-wait-for-q-day"
 slug = "mission-2028-ethereums-cryptography-cant-wait-for-q-day"
 description = "Our takeaways from Devcon 8 and the Ethereum L1 R&D workshop."
 

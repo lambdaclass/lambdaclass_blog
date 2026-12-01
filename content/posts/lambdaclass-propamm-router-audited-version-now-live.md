@@ -1,6 +1,7 @@
 +++
 title = "LambdaClass PropAMM Router: audited version now live"
 date = 2026-09-22
+path = "lambdaclass-propamm-router-audited-version-now-live"
 slug = "lambdaclass-propamm-router-audited-version-now-live"
 description = "The PropAMMRouter, our on-chain router for proprietary AMMs on Ethereum, has completed its first external security audit. Least Authority reviewed the contracts and reported three issues. We fixed..."
 

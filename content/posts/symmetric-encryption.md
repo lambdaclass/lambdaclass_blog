@@ -1,6 +1,7 @@
 +++
 title = "Symmetric encryption"
 date = 2023-01-17
+path = "symmetric-encryption"
 slug = "symmetric-encryption"
 
 [extra]

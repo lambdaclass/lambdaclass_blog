@@ -1,6 +1,7 @@
 +++
 title = "Ballista, a distributed compute platform made with Rust and Apache Arrow"
 date = 2021-01-28
+path = "ballista-a-distributed-compute-platform-made-with-rust-and-apache-arrow"
 slug = "ballista-a-distributed-compute-platform-made-with-rust-and-apache-arrow"
 description = "An interview with its creator, Andy Grove"
 

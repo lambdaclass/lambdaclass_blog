@@ -1,6 +1,7 @@
 +++
 title = "Implementing BabySNARK in lambdaworks in our internal bootcamp"
 date = 2024-02-28
+path = "implementing-babysnark-in-our-internal-bootcamp"
 slug = "implementing-babysnark-in-our-internal-bootcamp"
 
 [extra]

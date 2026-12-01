@@ -1,6 +1,7 @@
 +++
 title = "An overview of the Stone Cairo STARK Prover"
 date = 2023-09-28
+path = "overview-of-the-stone-prover"
 slug = "overview-of-the-stone-prover"
 
 [extra]

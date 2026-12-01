@@ -1,6 +1,7 @@
 +++
 title = "Weld: accelerating numpy, scikit and pandas as much as 100x with Rust and LLVM"
 date = 2019-09-21
+path = "weld-accelerating-numpy-scikit-and-pandas-as-much-as-100x-with-rust-and-llvm"
 slug = "weld-accelerating-numpy-scikit-and-pandas-as-much-as-100x-with-rust-and-llvm"
 description = "After working for weeks with Python’s data science stack and R I started to ask my self if there could not be a common intermediate…"
 

@@ -1,6 +1,7 @@
 +++
 title = "Exciting times at the intersection of Compilers and Applied Cryptography: Cairo and MLIR"
 date = 2023-05-03
+path = "cairo-and-mlir"
 slug = "cairo-and-mlir"
 
 [extra]

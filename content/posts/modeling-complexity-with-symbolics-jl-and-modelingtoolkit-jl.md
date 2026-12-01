@@ -1,6 +1,7 @@
 +++
 title = "Modeling complexity with Symbolics.jl and ModelingToolkit.jl"
 date = 2021-03-18
+path = "modeling-complexity-with-symbolics-jl-and-modelingtoolkit-jl"
 slug = "modeling-complexity-with-symbolics-jl-and-modelingtoolkit-jl"
 description = "An interview with Chris Rackauckas"
 

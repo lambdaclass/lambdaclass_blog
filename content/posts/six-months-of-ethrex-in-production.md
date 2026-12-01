@@ -1,6 +1,7 @@
 +++
 title = "Six months of ethrex in production"
 date = 2026-07-20
+path = "six-months-of-ethrex-in-production"
 slug = "six-months-of-ethrex-in-production"
 description = "Ethrex, our Ethereum execution client, has now spent six months running behind other people's mainnet validators. Staking operators put it in production, node-setup tools shipped it, and the..."
 

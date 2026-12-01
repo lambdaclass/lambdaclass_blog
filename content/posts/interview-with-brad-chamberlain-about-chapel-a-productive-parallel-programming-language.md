@@ -1,6 +1,7 @@
 +++
 title = "Interview with Brad Chamberlain about a productive parallel programming language called Chapel"
 date = 2018-02-12
+path = "interview-with-brad-chamberlain-about-chapel-a-productive-parallel-programming-language"
 slug = "interview-with-brad-chamberlain-about-chapel-a-productive-parallel-programming-language"
 description = "As you might know, I am a big fan of concurrency, parallelism and distribution but I know almost nothing about high performance computing…"
 

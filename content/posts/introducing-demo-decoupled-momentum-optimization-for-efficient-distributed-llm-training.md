@@ -1,6 +1,7 @@
 +++
 title = "Introducing DeMo: Decoupled Momentum Optimization for efficient distributed LLM training"
 date = 2024-12-06
+path = "introducing-demo-decoupled-momentum-optimization-for-efficient-distributed-llm-training"
 slug = "introducing-demo-decoupled-momentum-optimization-for-efficient-distributed-llm-training"
 
 [extra]

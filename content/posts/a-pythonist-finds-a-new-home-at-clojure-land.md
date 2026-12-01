@@ -1,6 +1,7 @@
 +++
 title = "A Pythonist finds a new home at Clojure land"
 date = 2017-04-14
+path = "a-pythonist-finds-a-new-home-at-clojure-land"
 slug = "a-pythonist-finds-a-new-home-at-clojure-land"
 description = "Welcome back to another interview of Not a Monad Tutorial. In this opportunity I decided to interview Facundo Olano, a friend, a teammate…"
 

@@ -1,6 +1,7 @@
 +++
 title = "Building a Minimalist Post-Quantum Ethereum Client: ethlambda's Architecture"
 date = 2026-02-12
+path = "building-a-minimalist-post-quantum-ethereum-client-ethlambdas-architecture"
 slug = "building-a-minimalist-post-quantum-ethereum-client-ethlambdas-architecture"
 description = "A deep dive into ethlambda's architecture: how our minimalist post-quantum Ethereum Lean Consensus client handles concurrency, cryptography, networking, and metrics."
 

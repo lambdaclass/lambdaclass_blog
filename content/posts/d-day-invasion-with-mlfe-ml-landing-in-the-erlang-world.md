@@ -1,6 +1,7 @@
 +++
 title = "MLFE: ML landing in the Erlang world"
 date = 2016-11-15
+path = "d-day-invasion-with-mlfe-ml-landing-in-the-erlang-world"
 slug = "d-day-invasion-with-mlfe-ml-landing-in-the-erlang-world"
 description = "Time has passed since our last interview for This is not a Monad Tutorial. OpenBSD released its 6.0 version after 20 years of continues…"
 

@@ -1,6 +1,7 @@
 +++
 title = "Additive FFT: background"
 date = 2025-06-17
+path = "additive-fft-background"
 slug = "additive-fft-background"
 
 [extra]

@@ -1,6 +1,7 @@
 +++
 title = "A brief introduction to the beauty of Information Theory"
 date = 2020-05-06
+path = "a-brief-introduction-to-the-beauty-of-information-theory"
 slug = "a-brief-introduction-to-the-beauty-of-information-theory"
 description = "Or how to be a hardcore Guess Who gamer"
 

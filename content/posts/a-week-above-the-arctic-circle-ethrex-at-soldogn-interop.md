@@ -1,6 +1,7 @@
 +++
 title = "A Week Above the Arctic Circle: ethrex at Soldøgn Interop"
 date = 2026-05-08
+path = "a-week-above-the-arctic-circle-ethrex-at-soldogn-interop"
 slug = "a-week-above-the-arctic-circle-ethrex-at-soldogn-interop"
 description = "Last week, just over a hundred Ethereum core contributors gathered in Longyearbyen, Svalbard, for the Soldøgn interop: a single-track week of focused, multi-client work on the Glamsterdam network..."
 

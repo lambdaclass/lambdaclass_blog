@@ -1,6 +1,7 @@
 +++
 title = "For the first time, enjoy all the talks of BuzzConf 2020 online and free of charge!"
 date = 2020-07-26
+path = "for-the-first-time-enjoy-all-the-talks-of-buzzconf-2020-online-and-free-of-charge"
 slug = "for-the-first-time-enjoy-all-the-talks-of-buzzconf-2020-online-and-free-of-charge"
 description = "Enjoy talks on functional programming, Julia, Python, data science, machine learning, observability, operating systems and more!"
 

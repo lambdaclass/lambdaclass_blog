@@ -1,6 +1,7 @@
 +++
 title = "Lasp: a little further down the Erlang rabbithole"
 date = 2017-05-09
+path = "lasp-a-little-further-down-the-erlang-rabbithole"
 slug = "lasp-a-little-further-down-the-erlang-rabbithole"
 description = "A few years ago I found Lasp: “a suite of libraries aimed at providing a comprehensive programming system for planetary scale Elixir and…"
 

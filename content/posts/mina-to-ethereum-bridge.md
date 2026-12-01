@@ -1,6 +1,7 @@
 +++
 title = "Mina to Ethereum ZK bridge"
 date = 2024-02-05
+path = "mina-to-ethereum-bridge"
 slug = "mina-to-ethereum-bridge"
 
 [extra]

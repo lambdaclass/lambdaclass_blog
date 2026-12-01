@@ -1,6 +1,7 @@
 +++
 title = "GKR protocol: a step-by-step example"
 date = 2025-03-05
+path = "gkr-protocol-a-step-by-step-example"
 slug = "gkr-protocol-a-step-by-step-example"
 
 [extra]

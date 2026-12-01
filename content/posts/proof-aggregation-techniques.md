@@ -1,6 +1,7 @@
 +++
 title = "Proof aggregation techniques"
 date = 2024-03-25
+path = "proof-aggregation-techniques"
 slug = "proof-aggregation-techniques"
 
 [extra]

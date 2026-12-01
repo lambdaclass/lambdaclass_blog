@@ -1,6 +1,7 @@
 +++
 title = "Better sane defaults in Zero Knowledge Proofs libraries or how to get the prover's private key"
 date = 2023-03-09
+path = "better-sane-defaults-in-zero-knowledge-proofs-libraries-or-how-to-get-the-prover-private-key"
 slug = "better-sane-defaults-in-zero-knowledge-proofs-libraries-or-how-to-get-the-prover-private-key"
 
 [extra]

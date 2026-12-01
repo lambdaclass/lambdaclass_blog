@@ -1,6 +1,7 @@
 +++
 title = "An introduction to circle STARKs"
 date = 2024-07-25
+path = "an-introduction-to-circle-starks"
 slug = "an-introduction-to-circle-starks"
 
 [extra]

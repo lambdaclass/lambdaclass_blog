@@ -1,6 +1,7 @@
 +++
 title = "Ethereum is the new financial backend of the world"
 date = 2025-12-11
+path = "ethereum-is-the-new-financial-backend-of-the-world"
 slug = "ethereum-is-the-new-financial-backend-of-the-world"
 
 [extra]

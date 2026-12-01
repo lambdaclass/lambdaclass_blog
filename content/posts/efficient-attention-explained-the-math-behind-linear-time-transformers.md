@@ -1,6 +1,7 @@
 +++
 title = "Efficient attention explained: the math behind linear-time transformers"
 date = 2025-10-13
+path = "efficient-attention-explained-the-math-behind-linear-time-transformers"
 slug = "efficient-attention-explained-the-math-behind-linear-time-transformers"
 
 [extra]

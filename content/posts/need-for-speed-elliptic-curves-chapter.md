@@ -1,6 +1,7 @@
 +++
 title = "Need for speed: Elliptic curves chapter"
 date = 2022-08-12
+path = "need-for-speed-elliptic-curves-chapter"
 slug = "need-for-speed-elliptic-curves-chapter"
 
 [extra]

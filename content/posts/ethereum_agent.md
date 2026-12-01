@@ -1,6 +1,7 @@
 +++
 title = "Ethereum Agent: a typescript SDK designed for agents to operate autonomously in Ethereum"
 date = 2026-01-23
+path = "ethereum-agent-a-typescript-sdk-designed-for-agents-to-operate-autonomously-in-ethereum"
 slug = "ethereum-agent-a-typescript-sdk-designed-for-agents-to-operate-autonomously-in-ethereum"
 description = "To address the architectural gaps in existing Ethereum libraries for autonomous AI agents, we built eth-agent, a typescript SDK designed from first principles for autonomous Ethereum interaction, with safety constraints that are fundamental to the execution model."
 

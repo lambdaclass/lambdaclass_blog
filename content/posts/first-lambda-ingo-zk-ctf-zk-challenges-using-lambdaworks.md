@@ -1,6 +1,7 @@
 +++
 title = "First Lambda-Ingo ZK CTF: ZK challenges using LambdaWorks"
 date = 2023-07-30
+path = "first-lambda-ingo-zk-ctf-zk-challenges-using-lambdaworks"
 slug = "first-lambda-ingo-zk-ctf-zk-challenges-using-lambdaworks"
 
 [extra]

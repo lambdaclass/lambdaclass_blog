@@ -1,6 +1,7 @@
 +++
 title = "EVM performance boosts with MLIR"
 date = 2024-06-14
+path = "evm-performance-boosts-with-mlir"
 slug = "evm-performance-boosts-with-mlir"
 
 [extra]

@@ -1,6 +1,7 @@
 +++
 title = "CUDA've been faster: learning CUDA from scratch"
 date = 2023-01-23
+path = "cuda-from-scratch"
 slug = "cuda-from-scratch"
 
 [extra]

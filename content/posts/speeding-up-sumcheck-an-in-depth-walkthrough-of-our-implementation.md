@@ -1,6 +1,7 @@
 +++
 title = "Speeding up sumcheck for Ethereum's Lean zkVM: an in-depth walkthrough of our implementation"
 date = 2025-11-28
+path = "speeding-up-sumcheck-an-in-depth-walkthrough-of-our-implementation"
 slug = "speeding-up-sumcheck-an-in-depth-walkthrough-of-our-implementation"
 
 [extra]

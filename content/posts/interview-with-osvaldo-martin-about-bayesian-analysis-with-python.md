@@ -1,6 +1,7 @@
 +++
 title = "Interview with Osvaldo Martin about Bayesian Analysis with Python"
 date = 2019-02-11
+path = "interview-with-osvaldo-martin-about-bayesian-analysis-with-python"
 slug = "interview-with-osvaldo-martin-about-bayesian-analysis-with-python"
 description = "Like our previous interviewee Osvaldo Martin is one of the developers of PyMC3 and ArviZ. He is a researcher specialized in Bayesian…"
 

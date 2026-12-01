@@ -1,6 +1,7 @@
 +++
 title = "Our highly subjective view on the history of Zero-Knowledge Proofs"
 date = 2024-02-17
+path = "our-highly-subjective-view-on-the-history-of-zero-knowledge-proofs"
 slug = "our-highly-subjective-view-on-the-history-of-zero-knowledge-proofs"
 
 [extra]

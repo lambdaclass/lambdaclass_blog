@@ -1,6 +1,7 @@
 +++
 title = "LambdaWorks or how we decided to create our zkSNARKs library and a STARK prover"
 date = 2023-03-01
+path = "lambdaworks-or-how-we-decided-to-created-our-zksnarks-library-and-a-stark-prover"
 slug = "lambdaworks-or-how-we-decided-to-created-our-zksnarks-library-and-a-stark-prover"
 
 [extra]

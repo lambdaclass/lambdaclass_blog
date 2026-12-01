@@ -1,6 +1,7 @@
 +++
 title = "How to pretend you have social skills"
 date = 2018-08-14
+path = "how-to-pretend-you-have-social-skills"
 slug = "how-to-pretend-you-have-social-skills"
 description = "This time I decided to do something uncommon. I have asked Martina Cantaro, a psychologist that works for our company Lambdaclass, to write…"
 

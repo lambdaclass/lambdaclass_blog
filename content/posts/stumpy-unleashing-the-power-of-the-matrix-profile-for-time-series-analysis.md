@@ -1,6 +1,7 @@
 +++
 title = "Stumpy: unleashing the power of the matrix profile for time series analysis"
 date = 2020-11-02
+path = "stumpy-unleashing-the-power-of-the-matrix-profile-for-time-series-analysis"
 slug = "stumpy-unleashing-the-power-of-the-matrix-profile-for-time-series-analysis"
 description = "An interview with Stumpy creator Sean Law"
 

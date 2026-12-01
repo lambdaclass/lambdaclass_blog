@@ -1,6 +1,7 @@
 +++
 title = "An interview with Drew Van der Werff, creator of the latest, most important public good of Ethereum"
 date = 2026-01-21
+path = "commit-boost"
 description = "We interviewed Drew Van der Werff on Commit Boost, a new Ethereum validator sidecar focused on standardizing the communication between validators and third-party protocols."
 
 [taxonomies]

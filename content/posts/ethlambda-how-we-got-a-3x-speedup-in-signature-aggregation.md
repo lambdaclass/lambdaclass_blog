@@ -1,6 +1,7 @@
 +++
 title = "ethlambda: how we got a 3x speedup in signature aggregation"
 date = 2026-04-30
+path = "ethlambda-how-we-got-a-3x-speedup-in-signature-aggregation"
 slug = "ethlambda-how-we-got-a-3x-speedup-in-signature-aggregation"
 description = "Devnet 4 of the post-quantum leanConsensus testnet introduced recursive signature aggregation through leanMultisig. The change is good for the network (fewer proofs to verify per block), but it..."
 

@@ -1,6 +1,7 @@
 +++
 title = "Pinocchio Virtual Machine: Nearly Practical Verifiable Computation"
 date = 2023-01-13
+path = "pinocchio-virtual-machine-nearly-practical-verifiable-computation"
 slug = "pinocchio-virtual-machine-nearly-practical-verifiable-computation"
 
 [extra]

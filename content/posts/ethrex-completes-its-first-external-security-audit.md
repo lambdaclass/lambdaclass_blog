@@ -1,6 +1,7 @@
 +++
 title = "ethrex completes its first external security audit"
 date = 2026-06-18
+path = "ethrex-completes-its-first-external-security-audit"
 slug = "ethrex-completes-its-first-external-security-audit"
 description = "ethrex, our Ethereum execution client, has completed its first external security audit. Least Authority reviewed the client between January and May 2026 and identified 20 issues and 8 suggestions..."
 

@@ -1,6 +1,7 @@
 +++
 title = "If you don't know, look it up or how to create lookup tables for zero knowledge proofs"
 date = 2023-11-02
+path = "lookups"
 slug = "lookups"
 
 [extra]

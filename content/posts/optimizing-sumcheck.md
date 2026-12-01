@@ -1,6 +1,7 @@
 +++
 title = "Optimizing Sumcheck"
 date = 2025-08-28
+path = "optimizing-sumcheck"
 slug = "optimizing-sumcheck"
 
 [extra]

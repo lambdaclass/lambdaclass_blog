@@ -1,6 +1,7 @@
 +++
 title = "A walkthrough on the open source Aleo VM implemented with Arkworks and blockchain implemented with Tendermint"
 date = 2023-02-03
+path = "open-source-aleo-vm-implemented-with-arkworks-and-blockchain-implemented-with-tendermint"
 slug = "open-source-aleo-vm-implemented-with-arkworks-and-blockchain-implemented-with-tendermint"
 
 [extra]

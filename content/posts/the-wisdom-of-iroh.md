@@ -1,6 +1,7 @@
 +++
 title = "The Wisdom of Iroh"
 date = 2025-04-09
+path = "the-wisdom-of-iroh"
 slug = "the-wisdom-of-iroh"
 description = "We interview the team developing Iroh, a Rust peer-to-peer library that just works. "
 

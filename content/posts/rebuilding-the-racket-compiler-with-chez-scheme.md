@@ -1,6 +1,7 @@
 +++
 title = "Rebuilding the Racket Compiler with Chez Scheme"
 date = 2020-11-26
+path = "rebuilding-the-racket-compiler-with-chez-scheme"
 slug = "rebuilding-the-racket-compiler-with-chez-scheme"
 description = "An interview on Racket CS with programmers Gustavo Massaccesi Matthew Flatt"
 

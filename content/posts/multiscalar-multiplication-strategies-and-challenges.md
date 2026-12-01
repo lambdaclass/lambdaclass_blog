@@ -1,6 +1,7 @@
 +++
 title = "Multiscalar Multiplication: Strategies and Challenges"
 date = 2023-01-09
+path = "multiscalar-multiplication-strategies-and-challenges"
 slug = "multiscalar-multiplication-strategies-and-challenges"
 
 [extra]

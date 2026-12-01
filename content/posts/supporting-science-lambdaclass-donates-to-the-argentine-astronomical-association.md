@@ -1,6 +1,7 @@
 +++
 title = "Supporting Science: LambdaClass Donates to the Argentine Astronomical Association"
 date = 2025-05-29
+path = "supporting-science-lambdaclass-donates-to-the-argentine-astronomical-association"
 slug = "supporting-science-lambdaclass-donates-to-the-argentine-astronomical-association"
 
 [extra]

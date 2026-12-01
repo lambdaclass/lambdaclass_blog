@@ -1,6 +1,7 @@
 +++
 title = "An interview with the creator of Gleam: an ML like language for the Erlang VM with a compiler…"
 date = 2019-04-01
+path = "an-interview-with-the-creator-of-gleam-an-ml-like-language-for-the-erlang-vm-with-a-compiler"
 slug = "an-interview-with-the-creator-of-gleam-an-ml-like-language-for-the-erlang-vm-with-a-compiler"
 description = "I have been writting soft real time systems with Erlang for almost a decade and for that task I think it is the best tool we have around…"
 

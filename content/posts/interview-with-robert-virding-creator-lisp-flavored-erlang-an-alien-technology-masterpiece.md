@@ -1,6 +1,7 @@
 +++
 title = "Interview with Robert Virding, creator of Lisp Flavored Erlang, an alien technology masterpiece"
 date = 2016-02-29
+path = "interview-with-robert-virding-creator-lisp-flavored-erlang-an-alien-technology-masterpiece"
 slug = "interview-with-robert-virding-creator-lisp-flavored-erlang-an-alien-technology-masterpiece"
 description = "This time I interviewed Robert Virding, co-creator of Erlang and creator of Lisp Flavored Erlang (LFE). I am an Erlang developer and Lisp…"
 

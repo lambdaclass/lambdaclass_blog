@@ -1,6 +1,7 @@
 +++
 title = "libssz: a blazing fast, zkVM-friendly SSZ Rust library"
 date = 2026-03-25
+path = "libssz-a-blazing-fast-zkvm-friendly-ssz-rust-library"
 slug = "libssz-a-blazing-fast-zkvm-friendly-ssz-rust-library"
 description = "SSZ (Simple Serialize) is the serialization and Merkleization format of Ethereum's consensus layer. We present a new implementation in Rust that fills a niche: fast and zkVM friendly."
 

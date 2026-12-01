@@ -1,6 +1,7 @@
 +++
 title = "The last mile: scaling post-quantum Ethereum"
 date = 2026-11-20
+path = "the-last-mile-scaling-post-quantum-ethereum"
 slug = "the-last-mile-scaling-post-quantum-ethereum"
 description = "We began this series with the need to accelerate Ethereum&#39;s transition to stronger cryptography, in response to quantum computing and the possibility of AI-assisted mathematical breakthroughs..."
 

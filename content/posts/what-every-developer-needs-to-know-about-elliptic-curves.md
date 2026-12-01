@@ -1,6 +1,7 @@
 +++
 title = "What every developer needs to know about elliptic curves"
 date = 2022-08-06
+path = "what-every-developer-needs-to-know-about-elliptic-curves"
 slug = "what-every-developer-needs-to-know-about-elliptic-curves"
 
 [extra]

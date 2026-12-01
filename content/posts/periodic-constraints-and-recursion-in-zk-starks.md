@@ -1,6 +1,7 @@
 +++
 title = "Everything you wanted to know about periodic constraints in STARKs but nobody told you"
 date = 2023-02-24
+path = "periodic-constraints-and-recursion-in-zk-starks"
 slug = "periodic-constraints-and-recursion-in-zk-starks"
 
 [extra]

@@ -1,6 +1,7 @@
 +++
 title = "Interview with Will Kurt on his latest book: Bayesian Statistics The Fun Way"
 date = 2019-06-04
+path = "interview-with-will-kurt-on-his-latest-book-bayesian-statistics-the-fun-way"
 slug = "interview-with-will-kurt-on-his-latest-book-bayesian-statistics-the-fun-way"
 description = "As most devs I have a diverse set of  interests: functional programming, operating systems, type systems, distributed systems, and data…"
 

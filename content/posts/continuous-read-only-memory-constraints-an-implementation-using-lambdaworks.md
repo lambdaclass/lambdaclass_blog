@@ -1,6 +1,7 @@
 +++
 title = "Continuous Read-Only Memory Constraints: An implementation using Lambdaworks"
 date = 2024-12-02
+path = "continuous-read-only-memory-constraints-an-implementation-using-lambdaworks"
 slug = "continuous-read-only-memory-constraints-an-implementation-using-lambdaworks"
 
 [extra]

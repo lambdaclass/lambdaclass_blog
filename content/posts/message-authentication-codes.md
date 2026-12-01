@@ -1,6 +1,7 @@
 +++
 title = "Message Authentication Codes"
 date = 2023-01-18
+path = "message-authentication-codes"
 slug = "message-authentication-codes"
 
 [extra]

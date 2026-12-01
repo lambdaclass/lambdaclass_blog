@@ -1,6 +1,7 @@
 +++
 title = "Sonic: a minimalist  alternative to Elasticsearch written in Rust"
 date = 2019-04-02
+path = "sonic-a-minimalist-alternative-to-elasticsearch-written-in-rust"
 slug = "sonic-a-minimalist-alternative-to-elasticsearch-written-in-rust"
 description = "Database implementation sits in a nice spot between computer science and software engineering. There are lot of tradeoffs to consider…"
 

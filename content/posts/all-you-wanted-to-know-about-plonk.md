@@ -1,6 +1,7 @@
 +++
 title = "All you wanted to know about Plonk"
 date = 2023-05-01
+path = "all-you-wanted-to-know-about-plonk"
 slug = "all-you-wanted-to-know-about-plonk"
 
 [extra]

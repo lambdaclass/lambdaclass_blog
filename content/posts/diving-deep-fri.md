@@ -1,6 +1,7 @@
 +++
 title = "Diving DEEP FRI in the STARK world: learning your daily moon math with a concrete example"
 date = 2023-03-06
+path = "diving-deep-fri"
 slug = "diving-deep-fri"
 
 [extra]

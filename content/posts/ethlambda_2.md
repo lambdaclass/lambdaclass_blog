@@ -1,6 +1,7 @@
 +++
 title = "Ethlambda: Building a post-quantum Ethereum client with the help of shared tooling"
 date = 2026-02-05
+path = "ethlambda-building-a-post-quantum-ethereum-client-with-the-help-of-shared-tooling"
 slug = "ethlambda-building-a-post-quantum-ethereum-client-with-the-help-of-shared-tooling"
 description = "This is a follow-up to our introduction of ethlambda, in which we cover what a Lean Consensus client consists of and what tooling facilitates its development."
 

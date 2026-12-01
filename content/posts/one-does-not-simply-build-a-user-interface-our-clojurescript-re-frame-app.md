@@ -1,6 +1,7 @@
 +++
 title = "One does not simply build a user interface: our ClojureScript/re-frame app"
 date = 2017-12-04
+path = "one-does-not-simply-build-a-user-interface-our-clojurescript-re-frame-app"
 slug = "one-does-not-simply-build-a-user-interface-our-clojurescript-re-frame-app"
 description = "Part I of this article discussed the motivation to build HolidayPing and the design and development process of the back end Erlang…"
 

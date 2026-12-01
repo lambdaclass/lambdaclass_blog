@@ -1,6 +1,7 @@
 +++
 title = "Giving Back: The Rust Foundation"
 date = 2024-07-31
+path = "giving-back-the-rust-foundation"
 slug = "giving-back-the-rust-foundation"
 
 [extra]

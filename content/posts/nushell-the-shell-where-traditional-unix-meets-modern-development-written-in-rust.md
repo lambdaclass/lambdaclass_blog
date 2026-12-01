@@ -1,6 +1,7 @@
 +++
 title = "NuShell: the shell where traditional Unix meets  modern development, written in Rust"
 date = 2020-05-14
+path = "nushell-the-shell-where-traditional-unix-meets-modern-development-written-in-rust"
 slug = "nushell-the-shell-where-traditional-unix-meets-modern-development-written-in-rust"
 description = "We interviewed its creators"
 

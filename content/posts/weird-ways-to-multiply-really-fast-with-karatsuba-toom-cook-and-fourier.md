@@ -1,6 +1,7 @@
 +++
 title = "Weird ways to multiply really fast with Karatsuba, Toom–Cook and Fourier"
 date = 2023-01-02
+path = "weird-ways-to-multiply-really-fast-with-karatsuba-toom-cook-and-fourier"
 slug = "weird-ways-to-multiply-really-fast-with-karatsuba-toom-cook-and-fourier"
 
 [extra]

@@ -1,6 +1,7 @@
 +++
 title = "How factoring equality polynomials optimizes sumcheck"
 date = 2025-09-25
+path = "how-factoring-equality-polynomials-optimizes-sumcheck"
 slug = "how-factoring-equality-polynomials-optimizes-sumcheck"
 
 [extra]

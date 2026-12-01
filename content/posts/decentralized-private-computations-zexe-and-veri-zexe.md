@@ -1,6 +1,7 @@
 +++
 title = "Decentralized private computation: ZEXE and VERI-ZEXE"
 date = 2023-01-13
+path = "decentralized-private-computations-zexe-and-veri-zexe"
 slug = "decentralized-private-computations-zexe-and-veri-zexe"
 
 [extra]

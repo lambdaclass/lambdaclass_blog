@@ -1,6 +1,7 @@
 +++
 title = "SNARKs on binary fields: Binius - Part 1"
 date = 2023-12-01
+path = "snarks-on-binary-fields-binius"
 slug = "snarks-on-binary-fields-binius"
 
 [extra]

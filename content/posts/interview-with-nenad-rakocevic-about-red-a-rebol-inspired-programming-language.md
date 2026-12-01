@@ -1,6 +1,7 @@
 +++
 title = "Interview with Nenad Rakocevic about Red, a Rebol inspired programming language"
 date = 2015-08-28
+path = "interview-with-nenad-rakocevic-about-red-a-rebol-inspired-programming-language"
 slug = "interview-with-nenad-rakocevic-about-red-a-rebol-inspired-programming-language"
 description = "After our last interview with Brian McKenna for This is not a Monad tutorial we interviewed Nenad Rakocevic, creator of the Red programming…"
 

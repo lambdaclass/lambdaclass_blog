@@ -1,6 +1,7 @@
 +++
 title = "The Road to Networking Stability"
 date = 2026-05-07
+path = "the-road-to-networking-stability"
 slug = "the-road-to-networking-stability"
 description = "Stakers told us they want to switch between execution clients without friction, sometimes leaving a node off for several days before switching back. Over the last month we shipped a series of..."
 

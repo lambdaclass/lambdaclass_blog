@@ -1,6 +1,7 @@
 +++
 title = "Interview with Brian McKenna about Roy, Purescript, Haskell, Idris and dependent types"
 date = 2015-08-26
+path = "interview-with-brian-mckenna-about-roy-purescript-haskell-idris-and-dependent-types"
 slug = "interview-with-brian-mckenna-about-roy-purescript-haskell-idris-and-dependent-types"
 description = "As promised in our last interview for This is not a Monad tutorial we interviewed Brian McKenna, creator of the Roy programming language…"
 

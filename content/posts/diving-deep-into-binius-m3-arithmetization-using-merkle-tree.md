@@ -1,6 +1,7 @@
 +++
 title = "Diving deep into Binius M3 arithmetization using Merkle tree inclusion as an example"
 date = 2025-06-23
+path = "diving-deep-into-binius-m3-arithmetization-using-merkle-tree"
 slug = "diving-deep-into-binius-m3-arithmetization-using-merkle-tree"
 
 [extra]

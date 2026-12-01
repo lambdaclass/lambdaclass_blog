@@ -1,6 +1,7 @@
 +++
 title = "Introducing Spawned: Erlang-Style Actors for Rust"
 date = 2026-03-31
+path = "introducing-spawned-erlang-style-actors-for-rust"
 slug = "introducing-spawned-erlang-style-actors-for-rust"
 description = "Check out Spawned, our take on a concurrency framework in Rust inspired by the battle-tested design of the actor model implemented in Erlang in which your business logic is plain Rust methods, no explicit channels, mutexes, or concurrency primitives."
 

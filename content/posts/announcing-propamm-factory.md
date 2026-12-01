@@ -1,6 +1,7 @@
 +++
 title = "Announcing PropAMM Factory"
 date = 2026-10-14
+path = "announcing-propamm-factory"
 slug = "announcing-propamm-factory"
 description = "PropAMMs are gaining traction across blockchains, including Ethereum. Instead of relying on a passive on-chain pricing curve, market makers stream signed price updates to block builders. Builders..."
 

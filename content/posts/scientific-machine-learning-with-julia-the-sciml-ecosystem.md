@@ -1,6 +1,7 @@
 +++
 title = "Scientific Machine Learning with Julia: the SciML ecosystem"
 date = 2020-11-13
+path = "scientific-machine-learning-with-julia-the-sciml-ecosystem"
 slug = "scientific-machine-learning-with-julia-the-sciml-ecosystem"
 description = "Interview with Chris Rackauckas"
 

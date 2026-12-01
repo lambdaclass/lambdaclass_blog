@@ -1,6 +1,7 @@
 +++
 title = "How to create your own crappy RSA as a software developer"
 date = 2022-08-26
+path = "how-to-create-your-own-crappy-rsa-as-a-software-developer"
 slug = "how-to-create-your-own-crappy-rsa-as-a-software-developer"
 
 [extra]

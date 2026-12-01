@@ -1,6 +1,7 @@
 +++
 title = "Fork Choice in leanConsensus: How ethlambda Implements LMD-GHOST"
 date = 2026-03-17
+path = "fork-choice-in-leanconsensus-how-ethlambda-implements-lmd-ghost"
 slug = "fork-choice-in-lean-consensus"
 description = "This is a follow-up to our posts on ethlambda's architecture. Here we explain the two core consensus mechanisms that ethlambda implements: LMD-GHOST for fork choice and 3SF-mini for finality."
 

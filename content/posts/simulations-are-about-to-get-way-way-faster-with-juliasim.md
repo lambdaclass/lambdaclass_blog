@@ -1,6 +1,7 @@
 +++
 title = "Simulations are about to get way, way faster with JuliaSim"
 date = 2021-09-02
+path = "simulations-are-about-to-get-way-way-faster-with-juliasim"
 slug = "simulations-are-about-to-get-way-way-faster-with-juliasim"
 description = "JuliaSim is a cloud-based simulation platform built on top of the Julia open source stack, including SciML and ModelingToolkit"
 

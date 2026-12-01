@@ -1,6 +1,7 @@
 +++
 title = "Arithmetization schemes for ZK-SNARKs"
 date = 2023-01-14
+path = "arithmetization-schemes-for-zk-snarks"
 slug = "arithmetization-schemes-for-zk-snarks"
 
 [extra]

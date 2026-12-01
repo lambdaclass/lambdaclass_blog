@@ -1,6 +1,7 @@
 +++
 title = "How to code FRI from scratch"
 date = 2023-08-18
+path = "how-to-code-fri-from-scratch"
 slug = "how-to-code-fri-from-scratch"
 
 [extra]

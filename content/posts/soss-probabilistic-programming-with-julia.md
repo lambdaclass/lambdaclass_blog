@@ -1,6 +1,7 @@
 +++
 title = "Soss: Probabilistic Programming with Julia"
 date = 2020-05-19
+path = "soss-probabilistic-programming-with-julia"
 slug = "soss-probabilistic-programming-with-julia"
 description = "An interview with its creator, Chad Scherrer"
 

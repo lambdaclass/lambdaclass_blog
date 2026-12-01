@@ -1,6 +1,7 @@
 +++
 title = "Updated roadmap and priorities for lambdaworks for 2026"
 date = 2026-02-03
+path = "updated-roadmap-and-priorities-for-lambdaworks-for-2026"
 slug = "updated-roadmap-and-priorities-for-lambdaworks-for-2026"
 description = "Nearly three years after launching our cryptographic library for zero-knowledge proofs, we outline our 2026 priorities, including new proof systems, GPU support, and performance improvements to support Ethereum's Lean Consensus roadmap."
 

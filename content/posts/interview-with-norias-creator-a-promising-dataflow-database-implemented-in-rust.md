@@ -1,6 +1,7 @@
 +++
 title = "Interview with Noria’s creator: a promising dataflow research database implemented in Rust"
 date = 2019-10-22
+path = "interview-with-norias-creator-a-promising-dataflow-database-implemented-in-rust"
 slug = "interview-with-norias-creator-a-promising-dataflow-database-implemented-in-rust"
 description = "After reading Tensorflow’s original paper I learnt that four of its authors were authors of Microsoft Naiad’s research paper too. Naiad…"
 

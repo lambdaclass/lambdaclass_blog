@@ -1,6 +1,7 @@
 +++
 title = "How LambdaClass is working in the Ethereum roadmap"
 date = 2026-08-14
+path = "how-lambdaclass-is-working-in-the-ethereum-roadmap"
 slug = "how-lambdaclass-is-working-in-the-ethereum-roadmap"
 description = "The internet made information almost free to move. It never answered who owns something online, who can transfer it, and who settles the disagreement, so the answer defaulted to whoever runs the..."
 

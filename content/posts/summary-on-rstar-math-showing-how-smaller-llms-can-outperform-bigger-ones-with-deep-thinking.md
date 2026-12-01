@@ -1,6 +1,7 @@
 +++
 title = "Summary on rStar-Math: showing how smaller LLMs can outperform bigger ones with deep thinking"
 date = 2025-01-28
+path = "summary-on-rstar-math-showing-how-smaller-llms-can-outperform-bigger-ones-with-deep-thinking"
 slug = "summary-on-rstar-math-showing-how-smaller-llms-can-outperform-bigger-ones-with-deep-thinking"
 
 [extra]

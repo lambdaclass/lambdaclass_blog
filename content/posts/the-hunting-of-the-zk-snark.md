@@ -1,6 +1,7 @@
 +++
 title = "The hunting of the (zk)-SNARK"
 date = 2023-01-11
+path = "the-hunting-of-the-zk-snark"
 slug = "the-hunting-of-the-zk-snark"
 
 [extra]

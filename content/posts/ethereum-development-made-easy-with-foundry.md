@@ -1,6 +1,7 @@
 +++
 title = "Ethereum development made easy with Foundry"
 date = 2022-08-01
+path = "ethereum-development-made-easy-with-foundry"
 slug = "ethereum-development-made-easy-with-foundry"
 
 [extra]

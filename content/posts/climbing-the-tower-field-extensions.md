@@ -1,6 +1,7 @@
 +++
 title = "Climbing the tower: field extensions"
 date = 2023-01-25
+path = "climbing-the-tower-field-extensions"
 slug = "climbing-the-tower-field-extensions"
 
 [extra]

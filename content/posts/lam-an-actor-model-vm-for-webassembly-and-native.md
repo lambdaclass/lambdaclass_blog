@@ -1,6 +1,7 @@
 +++
 title = "LAM: an actor-model VM for WebAssembly and native"
 date = 2021-02-26
+path = "lam-an-actor-model-vm-for-webassembly-and-native"
 slug = "lam-an-actor-model-vm-for-webassembly-and-native"
 description = "An interview with its creator, Leandro Ostera"
 

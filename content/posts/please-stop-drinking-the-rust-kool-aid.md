@@ -1,6 +1,7 @@
 +++
 title = "Please stop drinking the Rust Kool-Aid"
 date = 2023-05-24
+path = "please-stop-drinking-the-rust-kool-aid"
 slug = "please-stop-drinking-the-rust-kool-aid"
 
 [extra]

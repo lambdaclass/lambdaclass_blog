@@ -1,6 +1,7 @@
 +++
 title = "Erlang and distributed systems expert gives his views on BEAM languages, Hindley–Milner…"
 date = 2015-08-08
+path = "eric-merritt-erlang-and-distributed-systems-expert-gives-his-views-on-beam-languages-hindley"
 slug = "eric-merritt-erlang-and-distributed-systems-expert-gives-his-views-on-beam-languages-hindley"
 
 [extra]

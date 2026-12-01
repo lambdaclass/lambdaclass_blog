@@ -1,6 +1,7 @@
 +++
 title = "Our small contribution to Paradigm’s Reth to diversify Ethereum clients"
 date = 2023-03-06
+path = "our-small-contribution-to-paradigms-reth-to-diversify-ethereum-clients"
 slug = "our-small-contribution-to-paradigms-reth-to-diversify-ethereum-clients"
 
 [extra]

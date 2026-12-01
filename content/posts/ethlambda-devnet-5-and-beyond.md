@@ -1,6 +1,7 @@
 +++
 title = "ethlambda: devnet 5 and beyond"
 date = 2026-06-16
+path = "ethlambda-devnet-5-and-beyond"
 slug = "ethlambda-devnet-5-and-beyond"
 description = "We already introduced ethlambda, our Lean Consensus client. We also wrote a blog post about devnet 4, which introduced recursive aggregation. Now that devnet 5 is implemented and in interop..."
 

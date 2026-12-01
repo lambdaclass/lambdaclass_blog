@@ -1,6 +1,7 @@
 +++
 title = "Ethrex L2: A Different Approach to Building Rollups"
 date = 2026-01-22
+path = "ethrex-l2-a-different-approach-to-building-rollups"
 slug = "ethrex-l2-a-different-approach-to-building-rollups"
 description = "We present Ethrex L2, a rollup stack built with a different set of priorities: simplicity, minimalism, and modularity."
 

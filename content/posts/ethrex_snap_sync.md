@@ -1,6 +1,7 @@
 +++
 title = "How ethrex Heals State During Snap Sync"
 date = 2026-03-13
+path = "how-ethrex-heals-state-during-snap-sync"
 slug = "how-ethrex-heals-state-during-snap-sync"
 description = "How does snap sync ensure lower sync times for Ethereum nodes joining the network? We go into Ethrex's implementation in depth. "
 
