@@ -72,7 +72,7 @@
       "@id": {{ config.base_url ~ "/#organization" | json_encode | safe }},
       "name": "LambdaClass",
       "url": "https://lambdaclass.com",
-      "logo": {{ get_url(path="favicon-32x32.png") | json_encode | safe }},
+      "logo": {"@type": "ImageObject", "url": {{ get_url(path="images/logo.png") | json_encode | safe }}, "width": 940, "height": 310},
       "sameAs": ["https://github.com/lambdaclass", "https://x.com/class_lambda"]
     },
     {
@@ -122,6 +122,23 @@
     {% endif %}
 
     <div class="post-content prose">
+        {#- Long reads get a table of contents (headings come from Zola's page.toc). -#}
+        {% if page.reading_time and page.reading_time >= 12 and page.toc | length >= 3 %}
+        <nav class="post-toc" aria-label="Contents">
+            <details{% if page.toc | length <= 12 %} open{% endif %}>
+                <summary class="eyebrow">Contents</summary>
+                <ol>
+                    {% for h in page.toc %}
+                    <li><a href="#{{ h.id }}">{{ h.title }}</a>
+                        {% if h.children and page.toc | length < 8 %}
+                        <ol>{% for c in h.children %}<li><a href="#{{ c.id }}">{{ c.title }}</a></li>{% endfor %}</ol>
+                        {% endif %}
+                    </li>
+                    {% endfor %}
+                </ol>
+            </details>
+        </nav>
+        {% endif %}
         {{ page.content | safe }}
     </div>
 
@@ -133,6 +150,46 @@
             <a href="{{ get_taxonomy_url(kind="tag", name=tag) }}" class="tag">{{ tag }}</a>
             {% endfor %}
         </div>
+        {% endif %}
+
+        {#- Related reading: newest articles sharing a topic, in the order the topics are listed. -#}
+        {%- set_global related = [] -%}
+        {%- set_global seen = [page.permalink] -%}
+        {%- for t in page.taxonomies.tag | default(value=[]) -%}
+            {%- set term = get_taxonomy_term(kind="tag", term=t, required=false) -%}
+            {%- if term -%}{%- for p in term.pages -%}
+                {%- if related | length < 3 and p.permalink not in seen -%}
+                    {%- set_global related = related | concat(with=p) -%}
+                    {%- set_global seen = seen | concat(with=p.permalink) -%}
+                {%- endif -%}
+            {%- endfor -%}{%- endif -%}
+        {%- endfor %}
+        {#- Untagged posts (or tags with no other articles): fall back to the latest articles. -#}
+        {%- set_global related_label = "Related articles" -%}
+        {%- if related | length == 0 -%}
+            {%- set_global related_label = "Latest articles" -%}
+            {%- set posts = get_section(path="posts/_index.md") -%}
+            {%- for p in posts.pages -%}
+                {%- if related | length < 3 and p.permalink != page.permalink -%}{%- set_global related = related | concat(with=p) -%}{%- endif -%}
+            {%- endfor -%}
+        {%- endif %}
+        {% if related | length > 0 %}
+        <section class="related" aria-labelledby="related-heading">
+            <h2 id="related-heading" class="eyebrow">{{ related_label }}</h2>
+            <ul class="card-grid related-grid">
+                {% for p in related %}
+                <li>
+                    <article class="card">
+                        {% if p.extra.feature_image %}
+                        <a href="{{ p.permalink }}" class="card-media" tabindex="-1" aria-hidden="true">{{ img::thumb(path=p.extra.feature_image) }}</a>
+                        {% endif %}
+                        <h3 class="card-title"><a href="{{ p.permalink }}">{{ p.title }}</a></h3>
+                        <p class="meta"><time datetime="{{ p.date }}">{{ p.date | date(format="%b %-d, %Y") }}</time>{% if p.reading_time %}<span>{{ p.reading_time }} min read</span>{% endif %}</p>
+                    </article>
+                </li>
+                {% endfor %}
+            </ul>
+        </section>
         {% endif %}
 
         <form

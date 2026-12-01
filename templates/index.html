@@ -23,7 +23,7 @@
       "@id": {{ config.base_url ~ "/#organization" | json_encode | safe }},
       "name": "LambdaClass",
       "url": "https://lambdaclass.com",
-      "logo": {{ get_url(path="favicon-32x32.png") | json_encode | safe }},
+      "logo": {"@type": "ImageObject", "url": {{ get_url(path="images/logo.png") | json_encode | safe }}, "width": 940, "height": 310},
       "sameAs": ["https://github.com/lambdaclass", "https://x.com/class_lambda"]
     }
   ]
