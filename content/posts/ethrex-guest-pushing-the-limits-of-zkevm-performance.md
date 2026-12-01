@@ -10,6 +10,7 @@ tag = ["ethereum", "ethrex", "zero knowledge proofs"]
 
 [extra]
 authors = ["LambdaClass"]
+feature_image = "/images/2026/ethrex-guest-banner.png"
 math = false
 +++
 
