@@ -1707,11 +1707,14 @@ button {
   padding-top: 10vh;
   opacity: 0;
   visibility: hidden;
-  transition: all var(--transition-fast);
+  // Hide only after the fade-out finishes...
+  transition: opacity var(--transition-fast), visibility 0s linear 150ms;
 
   &.active {
     opacity: 1;
     visibility: visible;
+    // ...but show immediately, so the input is focusable when openSearch() runs
+    transition: opacity var(--transition-fast), visibility 0s;
   }
 }
 
