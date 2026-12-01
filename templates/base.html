@@ -14,6 +14,9 @@
     <meta property="og:title" content="{{ config.title }}">
     <meta property="og:description" content="{{ config.description }}">
     <meta property="og:url" content="{{ config.base_url }}">
+    <meta property="og:image" content="{{ get_url(path="images/og-default.jpg") }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     {% endblock og_tags %}
 
     <!-- Twitter Card -->
@@ -22,6 +25,7 @@
     {% block twitter_tags %}
     <meta name="twitter:title" content="{{ config.title }}">
     <meta name="twitter:description" content="{{ config.description }}">
+    <meta name="twitter:image" content="{{ get_url(path="images/og-default.jpg") }}">
     {% endblock twitter_tags %}
 
     <!-- Canonical URL -->
