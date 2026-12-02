@@ -37,10 +37,14 @@
           version = "1.0.0";
           src = ./.;
 
-          nativeBuildInputs = with pkgs; [ zola lightningcss nodePackages.terser findutils ];
+          nativeBuildInputs = with pkgs; [ zola lightningcss nodePackages.terser findutils libwebp python3 ];
 
           buildPhase = ''
             zola build
+            # Same post-build steps as the deploy workflow and `make build`
+            python3 scripts/webp_images.py public
+            python3 scripts/lazy_images.py public
+            python3 scripts/llms_txt.py public
             # Minify CSS
             find public -name "*.css" -exec lightningcss --minify {} -o {} \;
             # Minify JS (excluding already minified files)
