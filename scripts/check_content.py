@@ -42,6 +42,11 @@ for path in sorted(glob.glob("content/posts/*.md")):
         errors.append(f"{path}: contains LaTeX but [extra] has no `math = true` "
                       "(use `math = false` if the $ signs are prices)")
 
+    desc = fm.get("description", "")
+    if any(re.search(r"[\\^_{}]", m) for m in LATEX.findall(desc)):
+        errors.append(f"{path}: description contains LaTeX; it is shown as plain text "
+                      "(search results, cards, feeds), so write the math out in words")
+
     if re.search(r"^# \S", prose, re.M):
         errors.append(f"{path}: body uses a `# ` heading; start sections at `##`")
 

@@ -1,5 +1,6 @@
 +++
 title = "GKR protocol: a step-by-step example"
+description = "How GKR lets a verifier check an arithmetic circuit without re-running it, by applying sum-check layer by layer, worked through a full example."
 date = 2025-03-05
 path = "gkr-protocol-a-step-by-step-example"
 slug = "gkr-protocol-a-step-by-step-example"

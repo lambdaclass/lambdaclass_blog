@@ -1,5 +1,6 @@
 +++
 title = "Weird ways to multiply really fast with Karatsuba, Toom–Cook and Fourier"
+description = "Cryptography depends on multiplying huge numbers fast. How Karatsuba, Toom-Cook and the fast Fourier transform beat the schoolbook method."
 date = 2023-01-02
 path = "weird-ways-to-multiply-really-fast-with-karatsuba-toom-cook-and-fourier"
 slug = "weird-ways-to-multiply-really-fast-with-karatsuba-toom-cook-and-fourier"

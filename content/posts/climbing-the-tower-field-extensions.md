@@ -1,5 +1,6 @@
 +++
 title = "Climbing the tower: field extensions"
+description = "Extensions of finite fields, as used by pairing-friendly curves, explained as concrete objects you can build and compute with, without heavy algebra."
 date = 2023-01-25
 path = "climbing-the-tower-field-extensions"
 slug = "climbing-the-tower-field-extensions"
