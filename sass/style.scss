@@ -1104,6 +1104,12 @@ input {
     border-radius: 6px;
     font-size: 0.8125rem;
     line-height: 1.65;
+
+    // github-dark's comment grey (#6a737d) is 3:1 on the code background;
+    // #959da5 (the theme's own muted text) is 5.3:1 and passes WCAG AA.
+    span[style*="color:#6a737d"] {
+      color: #959da5 !important;
+    }
     tab-size: 4;
 
     code {
