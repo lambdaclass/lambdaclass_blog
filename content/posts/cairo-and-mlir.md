@@ -4,6 +4,9 @@ date = 2023-05-03
 path = "cairo-and-mlir"
 slug = "cairo-and-mlir"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Programming Languages"]
+
 [extra]
 feature_image = "/images/2025/12/The-mysterious-wedding-in-Pistoia--1894-.jpg"
 authors = ["LambdaClass"]

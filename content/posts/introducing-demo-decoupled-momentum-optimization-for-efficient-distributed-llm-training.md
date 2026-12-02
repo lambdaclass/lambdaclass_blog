@@ -4,6 +4,9 @@ date = 2024-12-06
 path = "introducing-demo-decoupled-momentum-optimization-for-efficient-distributed-llm-training"
 slug = "introducing-demo-decoupled-momentum-optimization-for-efficient-distributed-llm-training"
 
+[taxonomies]
+tag = ["Machine Learning", "Distributed Systems"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Horace_Vernet_-1789-1863-_-_Arabs_Travelling_in_the_Desert_-_P584_-_The_Wallace_Collection.jpg"

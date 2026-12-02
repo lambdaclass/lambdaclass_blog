@@ -4,6 +4,9 @@ date = 2024-07-31
 path = "giving-back-the-rust-foundation"
 slug = "giving-back-the-rust-foundation"
 
+[taxonomies]
+tag = ["Rust"]
+
 [extra]
 feature_image = "/images/2025/12/Jura_de_Santa_Gadea--1-.jpg"
 authors = ["LambdaClass"]

@@ -1,11 +1,18 @@
 {% import "macros/listing.html" as listing %}
+{% import "macros/seo.html" as seo %}
 {% extends "base.html" %}
 
-{% block title %}{{ term.name | title }}{% if paginator and paginator.current_index > 1 %} - Page {{ paginator.current_index }}{% endif %} - {{ config.title }}{% endblock %}
+{% block title %}{{ term.name }}{% if paginator and paginator.current_index > 1 %} - Page {{ paginator.current_index }}{% endif %} - {{ config.title }}{% endblock %}
 
-{% block description %}{%- set recent = term.pages | slice(end=2) | map(attribute="title") | join(sep="; ") -%}
-{%- set n = term.pages | length -%}{%- set d = n ~ " LambdaClass articles about " ~ term.name ~ ", including " ~ recent -%}
-{{ d | truncate(length=155) }}{% endblock %}
+{% block description %}{%- set n = term.pages | length -%}
+{%- set recent = term.pages | slice(end=2) | map(attribute="title") | join(sep="; ") -%}
+{%- set s = n | pluralize -%}
+{%- set d = n ~ " LambdaClass article" ~ s ~ " about " ~ term.name ~ ": " ~ recent -%}
+{{ d | truncate(length=150) }}{% if paginator and paginator.current_index > 1 %} Page {{ paginator.current_index }}.{% endif %}{% endblock %}
+
+{% block og_tags %}{%- set n = term.pages | length -%}{%- set s = n | pluralize -%}
+{{ seo::social(title=term.name ~ " - " ~ config.title, description=n ~ " LambdaClass article" ~ s ~ " about " ~ term.name ~ ".", url=current_url) }}{% endblock og_tags %}
+{% block twitter_tags %}{% endblock twitter_tags %}
 
 {#- Topics with only one or two articles are thin pages; keep them out of the index but let crawlers follow their links. -#}
 {% block robots %}{% if term.pages | length < 3 %}<meta name="robots" content="noindex, follow">{% endif %}{% endblock %}
@@ -13,8 +20,8 @@
 {% block content %}
 <section class="taxonomy-page wrap">
     <header class="listing-head">
-        <p class="eyebrow"><a href="{{ get_url(path="tag") }}">Topics</a></p>
-        <h1>{{ term.name | title }}</h1>
+        <p class="eyebrow"><a href="{{ get_url(path="tag") }}/">Topics</a></p>
+        <h1>{{ term.name }}</h1>
         <p class="listing-dek">{{ term.pages | length }} article{% if term.pages | length != 1 %}s{% endif %}</p>
     </header>
 

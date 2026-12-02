@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/Edmund_blair_leighton_accolade.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
 ## Introduction

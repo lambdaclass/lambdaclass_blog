@@ -5,11 +5,12 @@ path = "the-hunting-of-the-zk-snark"
 slug = "the-hunting-of-the-zk-snark"
 
 [extra]
+math = true
 feature_image = "/images/2025/12/An_Incident_in_the_story_of_Don_Quixote-_by_Robert_Hillingford.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
 ## Introduction

@@ -6,7 +6,7 @@ slug = "ethereum-signature-schemes-explained-ecdsa-bls-xmss-and-post-quantum-lea
 description = "A complete guide to the mathematics, code, attacks, and future of cryptographic signatures in Ethereum."
 
 [taxonomies]
-tag = ["ecdsa", "bls signature", "ethereum", "post-quantum", "signature aggregation", "starks"]
+tag = ["Cryptography", "Ethereum", "Post-Quantum", "Zero-Knowledge Proofs"]
 
 [extra]
 authors = ["LambdaClass"]
@@ -777,7 +777,7 @@ Lean Ethereum aims for 3-slot finality (finality in ~12 seconds instead of ~15 m
 
 [leanSig](https://github.com/leanEthereum/leanSig) is a hash-based signature scheme designed for Ethereum's consensus layer. It is based on XMSS/Winternitz signatures (hash-based, quantum-safe), optimized for SNARK verification, and supports a key lifetime of 8 years.
 
-**Performance targets (from [lean roadmap](leanroadmap.org)):**
+**Performance targets (from [lean roadmap](https://leanroadmap.org)):**
 
 | Metric | Target | Current (M4 Max) |
 | --- | --- | --- |

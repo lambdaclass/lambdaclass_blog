@@ -6,7 +6,7 @@ slug = "ethlambda-how-we-got-a-3x-speedup-in-signature-aggregation"
 description = "Devnet 4 of the post-quantum leanConsensus testnet introduced recursive signature aggregation through leanMultisig. The change is good for the network (fewer proofs to verify per block), but it..."
 
 [taxonomies]
-tag = ["ethereum", "ethlambda", "post-quantum", "performance"]
+tag = ["Ethereum", "ethlambda", "Post-Quantum", "Performance"]
 
 [extra]
 authors = ["LambdaClass"]

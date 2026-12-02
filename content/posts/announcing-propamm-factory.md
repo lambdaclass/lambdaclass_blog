@@ -6,7 +6,7 @@ slug = "announcing-propamm-factory"
 description = "PropAMMs are gaining traction across blockchains, including Ethereum. Instead of relying on a passive on-chain pricing curve, market makers stream signed price updates to block builders. Builders..."
 
 [taxonomies]
-tag = ["ethereum", "propamm"]
+tag = ["Ethereum", "PropAMM"]
 
 [extra]
 authors = ["LambdaClass"]

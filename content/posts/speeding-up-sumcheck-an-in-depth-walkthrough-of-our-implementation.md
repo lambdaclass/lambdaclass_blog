@@ -4,6 +4,9 @@ date = 2025-11-28
 path = "speeding-up-sumcheck-an-in-depth-walkthrough-of-our-implementation"
 slug = "speeding-up-sumcheck-an-in-depth-walkthrough-of-our-implementation"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Ethereum", "Performance"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/The-age-of-augustus---Jeon-Leon-Gerome.jpg"

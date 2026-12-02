@@ -4,6 +4,9 @@ date = 2023-09-28
 path = "overview-of-the-stone-prover"
 slug = "overview-of-the-stone-prover"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Napoleon-Ge--rome.jpg"

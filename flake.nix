@@ -25,7 +25,7 @@
             echo ""
             echo "Available commands:"
             echo "  make build  - Build the site"
-            echo "  make serve  - Start development server"
+            echo "  make dev    - Start development server"
             echo "  make clean  - Remove build artifacts"
           '';
         };

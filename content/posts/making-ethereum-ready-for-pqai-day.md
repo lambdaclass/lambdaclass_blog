@@ -6,9 +6,12 @@ slug = "making-ethereum-ready-for-pqai-day"
 description = "In Mission 2028 , we argued that Ethereum needs to accelerate its transition to stronger cryptography. In our second post , we examined what could break across accounts, applications, consensus..."
 
 [taxonomies]
-tag = ["ethereum", "ethlambda", "ethrex", "lean ethereum"]
+tag = ["Ethereum", "ethlambda", "ethrex"]
 
 [extra]
+# Inline charts and scripts inflate Zola's word count; these are the prose figures.
+reading_time = 13
+word_count = 2582
 authors = ["LambdaClass"]
 feature_image = "/images/2026/making-ethereum-ready-for-pqai-day/Memberger-_Kaspar_-_Noah-s_Ark_Cycle_-_2._Entering_the_Ark.jpeg"
 math = false

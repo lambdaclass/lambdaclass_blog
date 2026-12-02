@@ -4,6 +4,9 @@ date = 2023-01-27
 path = "proof-aggregation-schemes"
 slug = "proof-aggregation-schemes"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs"]
+
 [extra]
 feature_image = "/images/2025/12/A-Roman-Feast.jpg"
 authors = ["LambdaClass"]

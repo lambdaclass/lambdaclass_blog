@@ -10,14 +10,14 @@ feature_image = "/images/2025/12/Angelica_Kauffmann_-_Virgil_reading_the_---Aene
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
-# Introduction
+## Introduction
 
 This post contains a summary of different approaches to optimize multiscalar multiplication with CUDA, as presented for [ZPrize](https://www.zprize.io/blog/announcing-zprize-results). This is an important calculation in certain [proving systems](/the-hunting-of-the-zk-snark/) (zk-SNARKs), where it is necessary to add lots of points over an [elliptic curve](/multiscalar-multiplication-strategies-and-challenges/). These large sums can be broken down into smaller ones, each of which can be calculated in parallel by a processor, making the use of CUDA ideal to speed it up considerably. A short introduction to CUDA can be found [here](/cuda-from-scratch/). The results of the ZPrize are promising, leading to more than 2x speed up; and the good news does not stop there, since each solution introduces different tricks and strategies. Below you will find an overview of some solutions and the links to each repo.
 
-## Table of Contents
+### Table of Contents
 
         * Goal
         * Pippenger's algorithm
@@ -28,7 +28,7 @@ This post contains a summary of different approaches to optimize multiscalar mul
         * MatterLabs's submission
         * Yrrid's submission
 
-## Goal
+### Goal
 
 Given $n\in\mathbb{N}$, elliptic curve points $P_1, \dots, P_n$ and scalars $k_1, \dots, k_n$ in a finite field, compute $$P=\sum_{i=1}^nk_iP_i$$
 
@@ -36,7 +36,7 @@ where the summation is understood in terms of ordinary [elliptic curve addition]
 
 The number of points is related to the number of constraints needed to represent the computation (which can be larger than 100,000,000). This calculation appears, for example, when we want to compute the commitment of a polynomial \\( a_0+a_1x+a_2x^2+...a_dx^d \\) using the Kate-Zaverucha-Goldberg (KZG) commitment scheme.
 
-## Pippenger algorithm
+### Pippenger algorithm
 
 Let $\lambda$ be the number of bits needed to store the scalars, and let $s$ be an integer between $1$ and $\lambda$. Denote by $\lceil \lambda/s \rceil$ the ceiling of $\lambda/s$, that is the least integer number greater than or equal to $\lambda/s$.
 
@@ -70,7 +70,7 @@ In pseudocode (extracted from [this paper](https://eprint.iacr.org/2022/1321.pdf
 
 ![](/images/external/vXGaugg.png)
 
-## Base algorithm
+### Base algorithm
 
 The implementation is in `algorithms/src/msm/variable_base/`. It is specific to the BLS12-377 curve. For this curve, we have $\lambda=253$.
 
@@ -79,7 +79,7 @@ $$\sum_{i=1}^nk_iP_i = \sum_{j=0}^{\lambda - 1}2^{j}\sum_{i:, 1=m_{i,j}}P_i,$$
 where $m_{i,j}$ are defined as before, but in this particular case $m_{i,j}$ coincides with the $j$-th bit of $k_i$.  
 Step 1 of Pippenger's algorithm is trivial for this particular choice of $s$ and we get $G_j = B_{j,1}.$
 
-#### Parallelization strategy
+##### Parallelization strategy
 
 CUDA parallelization is only used to modify step 2 as follows.
 
@@ -95,11 +95,11 @@ for all $0 \leq a < \lceil n/128 \rceil$ and all $j$ in parallel. That is done u
 
 Once all the $G_j$ are computed the rest of the Pippenger algorithm is executed in the CPU as in the previous section.
 
-## [Speakspeak](https://github.com/z-prize/2022-entries/tree/main/open-division/prize1-msm/prize1a-msm-gpu/speakspeak)
+### [Speakspeak](https://github.com/z-prize/2022-entries/tree/main/open-division/prize1-msm/prize1a-msm-gpu/speakspeak)
 
 The article is "cuZK: Accelerating Zero-Knowledge Proof with A Faster Parallel Multi-Scalar Multiplication Algorithm on GPUs" and can be found [here](https://eprint.iacr.org/2022/1321.pdf). There are differences between what the paper describes and the actual implementation in the ZPrize submission.
 
-#### Parallelization strategy described in the paper
+##### Parallelization strategy described in the paper
 
 The strategy here is to change steps 1 and 2 of Pippenger's algorithm to leverage GPU parallelization.
 
@@ -133,7 +133,7 @@ In pseudocode:
 
 ![](/images/external/meWCE2d.png)![](/images/external/TdZi4gO.png)
 
-### Parallelization strategy from the implementation
+#### Parallelization strategy from the implementation
 
 The parallelization strategy in the actual code of the submission is quite simpler. There is no optimization with sparse matrix multiplications. However, there are several interesting things to note.
 
@@ -170,7 +170,7 @@ For step (2) of Pippenger.
 
 Then step (3) of Pippenger is performed in the CPU.
 
-## [6block submission](https://github.com/z-prize/2022-entries/tree/main/open-division/prize1-msm/prize1a-msm-gpu/6block)
+### [6block submission](https://github.com/z-prize/2022-entries/tree/main/open-division/prize1-msm/prize1a-msm-gpu/6block)
 
 The main contribution of this solution is a different approach to steps (1) and (2). If we forget about GPU parallelization for a moment, both steps are performed in a single step as follows.
 
@@ -180,7 +180,7 @@ $$\begin{aligned} t_{i-1} &:= t_{i} + P_{i}' \\\ s_{i-1} &:= (m_{i, j}' - m_{i-1
 
 with $t_n = P_n'$ and $s_n = \mathcal O$. Then $G_j$ is equal to $m_{0,j}'t_0 + s_0$. The rest of the approach is the same as in Pippenger.
 
-### Parallelization strategy.
+#### Parallelization strategy.
 
 Let $n$ be the number of base points $2^{26}$. The window size used is $21$. The $253$ bits are grouped in $11$ windows of size $21$ and an additional window of size $22$.
 
@@ -201,7 +201,7 @@ A few interesting things to note about this solution.
         * The code is very clear. It uses OOP and many c++11 features and standard libraries.
         * A naive implementation of the kernel launched in step (1'c) could severely suffer from warp divergence. This is because there is a lot of branching in the construction of $t_i$ and $s_i$. For example, if one $m_{i, j}'$ is equal to $m_{i-1,j}'$ then nothing has to be done to compute $s_i$. To overcome this issue, each thread fills up a buffer of max size $10$ with the non-zero differences $m_{i, j} - $m_{i-1, j}$ it encounters. All the elliptic curve operations are postponed until one of the threads in the warp fills out its buffer. At this point, all the threads in the warp flush their pending elliptic curve operations. To do this the warp vote function `__any_sync` is used (see [here](https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#warp-vote-functions)).
 
-## [Mike Voronov and Alex Kolganov](https://github.com/z-prize/2022-entries/tree/main/open-division/prize1-msm/prize1a-msm-gpu/mikevoronov)
+### [Mike Voronov and Alex Kolganov](https://github.com/z-prize/2022-entries/tree/main/open-division/prize1-msm/prize1a-msm-gpu/mikevoronov)
 
 Mainly, this submission improves over the baseline using signed scalars to reduce the number of buckets in step (1) of Pippenger (more details below). Although it also claims to use a careful tiling of threads to compute the partial sums in step (2) in Pippenger's algorithm in parallel, there is little documentation about it.
 
@@ -232,7 +232,7 @@ Tested ideas that didn't work. From the README of the submission:
         * Karatsuba multiplication + Barrett reduction - turned out that the CIOS baseline Montgomery is better
         * Affine summation + the Montgomery trick - turned out to be slower than the baseline summation
 
-## [MatterLabs](https://github.com/z-prize/2022-entries/tree/main/open-division/prize1-msm/prize1a-msm-gpu/matter-labs)
+### [MatterLabs](https://github.com/z-prize/2022-entries/tree/main/open-division/prize1-msm/prize1a-msm-gpu/matter-labs)
 
 This solution precomputes $2^{69j}P_i$ for each input point (this is different from what is stated in the documentation), $P_i$, and $j=0, 1, 2, 3$. These are all points in the EC. We can rewrite the first sum in this way:
 
@@ -267,7 +267,7 @@ The FF and EC routines have been optimized:
         * Use of XYZZ representation for the EC point accumulators
         * Use of fast squaring
 
-### Streams and memory management
+#### Streams and memory management
 
 The following streams are created:
 
@@ -297,11 +297,11 @@ On the last loop of window chunk processing, `stream_copy_finished` waits for `e
 
 Memory es freed and the streams (except `stream` that handles the bucket reduction and window splitting kernels) are destroyed.
 
-### Bucket aggregation algorithm
+#### Bucket aggregation algorithm
 
 This algorithm is used after having every bucket computed, and is the basis for a parallelization strategy to aggregate buckets. It is an alternative to the classic sum of partial sums trick in Pippenger's. In what follows we assume every bucket has already been computed and the remaining problem is to add up all the points in every window.
 
-### Notation
+#### Notation
 
 Let us fix some notation. Let $W=(B_0, \dots, B_{2^{b}-1})$ be a tuple of $2^b$ elliptic curve points. Let us call such a tuple a **$b$-bit window**. To every window $W$ we associate an elliptic curve point $P_W$ defined as
 
@@ -313,11 +313,11 @@ $$P_C := P_{W_0} + 2^{b}P_{W_1} + 2^{2b}P_{W_2} + \cdots + 2^{(m-1)b}P_{W_{m-1}}
 
 In the context of MSM, each $B_i$ is a bucket and $P_C$ is the desired final result.
 
-### Reduction process
+#### Reduction process
 
 Let us assume every bucket has already been computed and let $C$ be the corresponding window configuration. MatterLabs' solution implements an algorithm to obtain $P_C$ by iteratively reducing a window configuration $C_i$ of shape $(m, b)$ to another window configuration $C_{i+1}$ of shape $(2m, \lceil b/2 \rceil)$. At every step, the point $P_{C_{i}}$ is not necessarily equal to $P_{C_{i+1}}$, but it can be obtained from $C_{i+1}$ by shifting some scalars. See below for the details. The process starts with a configuration $C$ of shape $(3, 23)$ and ends with a configuration $D$ of shape $(96, 1)$. At this point, $P_C$ is computed from $D$.
 
-### Window splitting
+#### Window splitting
 
 The reduction consists of splitting every window of a configuration. Let us describe this splitting process for a single $b$-bit window $W$. We construct from it two new $\lceil b/2\rceil$-bit windows $\hat W_0$ and $\hat W_1$ such that
 
@@ -325,7 +325,7 @@ $$P_W = P_{\hat W_0} + 2^{\lceil b/2 \rceil}P_{\hat W_1}.$$
 
 The idea behind this construction is the following. Every component of $W$ is of the form $B_r$, where $0\leq r < 2^b$. We can write $r = a + b2^{k}$ where $0\leq a,b < 2^k$. Then $B_r$ is put into two new buckets, namely the $a$-th component of window $\hat W_0$ and the $b$-th component of window $\hat W_1$.
 
-#### Case $b$ even:
+##### Case $b$ even:
 
 Write $b=2k$. Let $W$ be a $b$-bit window. Define the new $k$-bit windows $\hat W_0$ and $\hat W_{1}$ as follows.
 
@@ -338,7 +338,7 @@ $$
 \end{aligned}  
 $$
 
-#### Case $b$ odd:
+##### Case $b$ odd:
 
 Let us write $b = 2k-1$. This case is similar to the above. As before, let $W$ be a $b$-bit window. The definition of $\hat W_0$ and $\hat W_1$ follows the same logic as before.  
 But there is a catch. If $r$ is such that $0\leq r < 2^b$ and we write $r= a + b2^k$ with $0\leq a,b < 2^k$, then $b$ is necessarily at most $2^{k-1}$. And so the second half of the coordinates of $\hat W_{1}$ will be empty. This is because none of the buckets $B_r$ of $W_n$ will be assigned to those coordinates. And so we obtain
@@ -352,7 +352,7 @@ $$
 
 In the above definition, there are $2^{k-1}$ coordinates with entry $\mathcal O$, the point at infinity.
 
-### Reduction of window configurations and coefficient shifts
+#### Reduction of window configurations and coefficient shifts
 
 Performing the above process on every window of a configuration $C$ we obtain a new configuration $D$ of the desired shape. We will not always have $P_C = P_D$.
 
@@ -369,20 +369,20 @@ where $f_i = \lfloor i/2\rfloor$. We call these the coefficient shifts.
 
 In general, we can define $f_i$ to be $0$ for all $i$ if $b$ is even and $f_i = \lfloor i/2 \rfloor$ for all $i$ if $b$ is odd.
 
-### Algorithm
+#### Algorithm
 
 We start with a window configuration $C_0$ of shape $(m, b) = (3, 23)$. Inductively for every $i$ perform the reduction step on $C_i$ to obtain a new window configuration $C_{i+1}$ and also accumulate the coefficient shifts. After $4$ steps we obtain $C_5$ of shape $(96, 1)$ and the accumulated coefficient shifts $f_i$.
 
 From $C_5$ and and the $f_i$ we can compute $P_{C_0}$.
 
-### Parallelization strategy
+#### Parallelization strategy
 
 When splitting a window configuration of shape $(m, b)$ into one of shape $(2m, k)$, where $k=\lceil b/2\rceil$, each new bucket is a sum of $2^k$ elements (or $2^{k-1}$ in some cases when $b$ is odd). To compute these, the following kernels are launched.
 
         1. First a kernel with $2m2^{k+l}$ threads for some $l \leq \lfloor b/2 \rfloor$ is launched. The $2^k$ terms of the sum of each new bucket are split into $2^{l}$ even groups. Each thread then computes the sum of the terms in a group. These partial sums are computed sequentially.
         2. A second kernel with $2m2^{k}$ threads is launched. Each thread is in charge of a bucket. It uses a binary reduction algorithm to compute it by adding the $2^l$ partial sums obtained by the previous kernel.
 
-## [Yrrid](https://github.com/z-prize/2022-entries/tree/main/open-division/prize1-msm/prize1a-msm-gpu/yrrid)
+### [Yrrid](https://github.com/z-prize/2022-entries/tree/main/open-division/prize1-msm/prize1a-msm-gpu/yrrid)
 
 This solution precomputes $2^{2\cdot23j}P_i$ for each input point, $P_i$ and $j=1,...,6$. These are all points in the EC. We can rewrite the first sum in this way:
 
@@ -406,6 +406,6 @@ The FF and EC routines have been optimized:
         * Use an XYZZ representation for the EC point accumulators
         * Use fast squaring
 
-## Summary
+### Summary
 
 Multiscalar multiplication (MSM) is one of the key operations in many proving systems, such as Marlin or Plonk with Kate polynomial commitment schemes. Owing to the nature of the operation, we can leverage GPUs to reduce its calculation time. The ZPrize competition sought to improve the current baseline of 5.86 seconds for an MSM with \\( 2^{26} \\) points for the BLS12-377 curve. There were 6 different proposals, each with its unique features, based on Pippenger's algorithm: optimizing window size, precomputation of some points (trading memory for speed), different coordinate systems for elliptic curve addition, endomorphisms, parallel reduction algorithms, point negation, non-adjacent form for integers, better finite field arithmetic. The best solutions achieved 2.52 seconds (2.3x speedup), but we think there is still more room for further optimization. Will we get below 1 second? Maybe you have the answer...

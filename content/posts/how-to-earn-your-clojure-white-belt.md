@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Louis_XIV_of_France.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Programming", "Clojure"]
+tag = ["Programming", "Functional Programming"]
 +++
 
 ![](/images/max/2000/1-uFlthCHz1YbmOvzhdVBrFw.jpeg)
@@ -72,7 +72,7 @@ Other two good tutorials worth mentioning are [Clojure from the ground up](https
 
 Clojure is not Java, neither Common Lisp or Scheme. You should learn to write idiomatic Clojure. The Joy of Clojure is your best friend to become a native Clojure speaker:
 
-[About The Joy of ClojureWhen this book was conceived, our first instinct was to create a comprehensive com- parison between Clojure and its…www.joyofclojure.com![](https://cdn-images-1.medium.com/fit/c/160/160/0*B4upiW5LhjZYt_TK.)](http://www.joyofclojure.com/the-book/)
+[About The Joy of ClojureWhen this book was conceived, our first instinct was to create a comprehensive com- parison between Clojure and its…www.joyofclojure.com![](/images/external/medium-B4upiW5LhjZYt_TK.jpg)](http://www.joyofclojure.com/the-book/)
 
 It is also important to follow table manners or the [Clojure style guide](https://github.com/bbatsov/clojure-style-guide).
 

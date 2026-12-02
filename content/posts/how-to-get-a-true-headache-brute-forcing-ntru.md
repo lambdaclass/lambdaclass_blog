@@ -4,6 +4,9 @@ date = 2023-04-24
 path = "how-to-get-a-true-headache-brute-forcing-ntru"
 slug = "how-to-get-a-true-headache-brute-forcing-ntru"
 
+[taxonomies]
+tag = ["Cryptography", "Post-Quantum"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Alma-Tadema_The_Education_of_the_Children_of_Clovis.jpg"

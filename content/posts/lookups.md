@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Hubert_Robert_-French_-_A_Hermit_Praying_in_the
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["cryptography"]
+tag = ["Cryptography"]
 +++
 
 ## Introduction

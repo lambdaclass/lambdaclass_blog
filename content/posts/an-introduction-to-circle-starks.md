@@ -4,7 +4,11 @@ date = 2024-07-25
 path = "an-introduction-to-circle-starks"
 slug = "an-introduction-to-circle-starks"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Math"]
+
 [extra]
+math = true
 feature_image = "/images/2025/12/Raphae--l_au_Vatican_-Louvre_INV_8365-.jpg"
 authors = ["LambdaClass"]
 +++

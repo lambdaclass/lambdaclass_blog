@@ -4,6 +4,9 @@ date = 2025-08-29
 path = "whirlaway-multilinear-starks-using-whir-as-polynomial-commitment-scheme"
 slug = "whirlaway-multilinear-starks-using-whir-as-polynomial-commitment-scheme"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Ethereum"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Reception-of-le-gran-conde.jpg"

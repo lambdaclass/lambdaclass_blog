@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+{#- Leave out what we ask search engines not to index: topic pages with fewer than
+    three articles (noindex, see taxonomy_single.html) and /page/1/ aliases, which
+    only redirect to the listing itself. -#}
+{%- set_global thin = [] -%}
+{%- set tags = get_taxonomy(kind="tag") -%}
+{%- for item in tags.items -%}
+{%- if item.pages | length < 3 -%}{%- set_global thin = thin | concat(with=item.permalink) -%}{%- endif -%}
+{%- endfor %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for entry in entries %}
+{%- if entry.permalink is ending_with("/page/1/") or entry.permalink in thin %}{% continue %}{% endif %}
+    <url>
+        <loc>{{ entry.permalink | escape_xml | safe }}</loc>
+        {%- if entry.updated %}
+        <lastmod>{{ entry.updated }}</lastmod>
+        {%- endif %}
+    </url>
+{%- endfor %}
+</urlset>

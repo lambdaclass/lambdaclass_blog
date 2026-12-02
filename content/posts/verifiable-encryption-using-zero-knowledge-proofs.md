@@ -11,7 +11,7 @@ feature_image = "/images/2025/12/Zonaro_GatesofConst.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs", "Computer Science"]
+tag = ["Zero-Knowledge Proofs", "Math"]
 +++
 
 ![download-1](/images/2023/01/download-1.jpeg)

@@ -4,6 +4,9 @@ date = 2023-08-18
 path = "how-to-code-fri-from-scratch"
 slug = "how-to-code-fri-from-scratch"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Cryptography"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Aeneas-Crowning-Cloanthus.jpg"

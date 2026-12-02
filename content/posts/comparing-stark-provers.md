@@ -4,7 +4,11 @@ date = 2024-01-12
 path = "comparing-stark-provers"
 slug = "comparing-stark-provers"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Performance"]
+
 [extra]
+math = true
 feature_image = "/images/2025/12/Hubert_Robert_-_1773_-_Finding_of_the_Laocoon.jpg"
 authors = ["LambdaClass"]
 +++

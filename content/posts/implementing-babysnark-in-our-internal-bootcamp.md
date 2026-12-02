@@ -4,6 +4,9 @@ date = 2024-02-28
 path = "implementing-babysnark-in-our-internal-bootcamp"
 slug = "implementing-babysnark-in-our-internal-bootcamp"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Cryptography"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Scheffer_henry_joan_arc.jpeg"

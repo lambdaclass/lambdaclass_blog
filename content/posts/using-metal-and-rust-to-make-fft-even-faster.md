@@ -4,7 +4,11 @@ date = 2023-03-17
 path = "using-metal-and-rust-to-make-fft-even-faster"
 slug = "using-metal-and-rust-to-make-fft-even-faster"
 
+[taxonomies]
+tag = ["Performance", "Rust"]
+
 [extra]
+math = true
 feature_image = "/images/2025/12/David_Teniers_the_Younger_-_Archduke_Leopold_William_in_his_Gallery_at_Brussels_-_Google_Art_Project.jpg"
 authors = ["LambdaClass"]
 +++

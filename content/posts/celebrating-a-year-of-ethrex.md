@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Jean-Le--on_Ge--ro--me_-_Louis_XIV_and_Moliere.
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["ethereum", "ethrex"]
+tag = ["Ethereum", "ethrex"]
 +++
 
 We have been working at LambdaClass on an Ethereum L1 Execution and L2 client called ethrex since June 2024. Now that it's maturing and[ _recently added to Hive_](https://github.com/ethereum/hive/pull/1286), we think it's time to talk about it a bit and highlight what sets it apart from others. 
@@ -31,9 +31,7 @@ We track lines of code for the project, ensuring we never go over a limit. The e
 
 We have daily automated slack messages to be vigilant about lines of code on our project, and regularly look for dead or unnecessary code and refactor opportunities to trim them down.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdcALtGQVAcNJIEOOLkG6-jxrPB_TceM-wGY_XHqMNqk7mA0-e5ybIXqr0avzaihCNCcjfkKC-Kyved58JHcVGJ0fBgBMs1JBAOpfhUwm-v9V3DTQ0JwQZHRpbayXHK3aF-YodyWQ?key=QZhQagxqvNX4hb2HYsJWkA)Lines of code report
-
-As the image above shows, the ethrex repo consists only of six self-explanatory main crates:
+The ethrex repo consists only of six self-explanatory main crates:
 
         * blockchain
         * common

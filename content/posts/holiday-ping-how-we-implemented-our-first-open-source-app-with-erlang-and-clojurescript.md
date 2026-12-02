@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/After_the_Battle_of_Grunwald_-_Alfons_Mucha.jpg
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["API", "Erlang", "Clojure", "Postgresql"]
+tag = ["Programming", "Erlang", "Functional Programming", "Distributed Systems"]
 +++
 
 After almost ten years of working as a developer for different companies, two years ago I started my own company [LambdaClass](https://github.com/lambdaclass/). I did so because I wanted to have more freedom in choosing the type of projects and team I work with.

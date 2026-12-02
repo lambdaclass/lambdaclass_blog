@@ -4,6 +4,9 @@ date = 2025-06-26
 path = "bitvm-enabling-efficient-verifiable-computation-in-bitcoin"
 slug = "bitvm-enabling-efficient-verifiable-computation-in-bitcoin"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Cryptography"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/John_Martin_-_Ruins_of_an_Ancient_City_-_Cleveland_Art_Museum.jpg"

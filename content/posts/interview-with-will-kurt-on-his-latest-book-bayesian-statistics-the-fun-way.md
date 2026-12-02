@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Parisian_Cafe_by_Repin.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Machine Learning", "Statistics", "Books"]
+tag = ["Machine Learning", "Data Science", "Programming"]
 +++
 
 ![](/images/max/2000/1-LDJcJQMeyOPU9lqAs98JBQ.jpeg)

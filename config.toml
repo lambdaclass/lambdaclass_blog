@@ -5,10 +5,15 @@ base_url = "https://blog.lambdaclass.com"
 title = "LambdaClass Blog"
 description = "Deep technical insights on cryptography, distributed systems, zero-knowledge proofs, and cutting-edge software engineering from the LambdaClass team."
 
+# Default author for RSS/Atom entries (posts credit authors under [extra])
+author = "LambdaClass"
+
 # Compilation settings
 compile_sass = true
 build_search_index = true
 generate_feeds = true
+# Keep feeds small for readers (they were 5.7 MB with every post)
+feed_limit = 30
 feed_filenames = ["rss.xml", "atom.xml"]
 minify_html = true
 
@@ -37,33 +42,3 @@ include_description = true
 include_content = true
 include_path = false
 truncate_content_length = 300
-
-# Extra configuration
-[extra]
-# Site information
-author = "LambdaClass"
-github_url = "https://github.com/lambdaclass"
-
-# Social links
-[extra.social]
-github = "lambdaclass"
-x = "class_lambda"
-
-# Navigation menu
-[[extra.menu]]
-name = "Home"
-url = "/"
-
-[[extra.menu]]
-name = "Topics"
-url = "/tag"
-
-[[extra.menu]]
-name = "GitHub"
-url = "https://github.com/lambdaclass"
-external = true
-
-[[extra.menu]]
-name = "X"
-url = "https://x.com/class_lambda"
-external = true

@@ -4,6 +4,9 @@ date = 2024-06-14
 path = "evm-performance-boosts-with-mlir"
 slug = "evm-performance-boosts-with-mlir"
 
+[taxonomies]
+tag = ["Ethereum", "Performance", "Programming Languages"]
+
 [extra]
 feature_image = "/images/2025/12/GericaultHorseman.jpg"
 authors = ["LambdaClass"]

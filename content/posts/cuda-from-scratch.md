@@ -9,10 +9,10 @@ feature_image = "/images/2025/12/Antoine_Caron_-_Augustus_and_the_Sibyl_-_WGA427
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Cuda"]
+tag = ["Performance"]
 +++
 
-# Practical CUDA
+## Practical CUDA
 
 CUDA is a parallel computing platform and programming model developed by NVIDIA for general computing on graphical processing units. We can use it to accelerate expensive computations, distributing the load over several processors. For example, in some [zk-SNARKs](/the-hunting-of-the-zk-snark/), we have to calculate a [multiscalar multiplication](/multiscalar-multiplication-strategies-and-challenges/), which involves summing lots of points on an [elliptic curve](/what-every-developer-needs-to-know-about-elliptic-curves/) (for example, 100,000,000), \\( \sum a_k P_k\\), where \\( P_k \\) are points on the curve and \\( a_k \\) are positive integers. We can also use CUDA for other problems where the task is highly parallelizable, such as solving differential equations, performing fast Fourier transforms, sorting elements, etc.
 
@@ -24,11 +24,11 @@ An excellent introduction to the CUDA programming model can be found [here](http
 
 In this post, we will focus on CUDA code, using google colab to show and run examples. But before we start with the code, we need to have an overview of some building blocks.
 
-## Building blocks
+### Building blocks
 
 With CUDA, we can run multiple threads in parallel to process data. These threads are grouped in different processing units with their data-sharing and synchronization primitives.
 
-### Logical processing units
+#### Logical processing units
 
 The most fundamental building block of our application is the thread. Threads are then grouped into **Warps** , which are grouped into **Blocks** which are finally contained in a **Grid**.
 
@@ -38,7 +38,7 @@ At the moment of this post, each warp has 32 threads, and each block has 1024 th
 
 ![](/images/external/1dc0TeK.png)
 
-### Physical processing units and memory
+#### Physical processing units and memory
 
 Blocks are run in **Streaming Multiprocessors**. Each streaming multi-processor has 8 **CUDA Cores** *. These cores can also be called Shaders or Streaming Processors.
 
@@ -61,9 +61,9 @@ _image from[Cuda Refresher - Nvidia blog](https://developer.nvidia.com/blog/cuda
 
 *_Nvidia has also released a new kind of cores, called Tensor Cores, for their Tensor Cores GPUs. These cores can run a small matrix multiplication of floating points in mixed precision as a native operation to further optimize machine learning algorithms_
 
-## Programming in CUDA
+### Programming in CUDA
 
-### Starting - Simple array addition
+#### Starting - Simple array addition
 
 We will start by parallelizing some elementary operations and using only global memory. Let's start making a program that adds two arrays.
 
@@ -155,7 +155,7 @@ Finally, to call this function from the host, we use the following:
 
 The complete code can be read and run by copying the following [google colab](https://colab.research.google.com/drive/1SXZjOpb7t352VctCQ6xLhYZJCi2zCB_A?usp=sharing). We have also added some examples of a matrix addition to show how the indexing works with more dimensions.
 
-### Host - Device parallelism
+#### Host - Device parallelism
 
 Let's keep using the same sum_arrays() functions differently and check another scenario.
 
@@ -182,7 +182,7 @@ With this function, all the time is spent waiting for the device, and both memcp
 
 And knowing we can run code both in the GPU and the CPU simultaneously, we can further optimize our intensive application.
 
-### Multi-stream code
+#### Multi-stream code
 
 Knowing what happens when we launch a kernel and try to run code locally, we could ask the following question: What happens if we launch multiple kernels simultaneously? Can they run in parallel too? What about memory transfers?
 
@@ -217,9 +217,9 @@ Suppose the computation spends a lot of time transferring data between the devic
 
 If you want more examples of this, we have written a complete example in the [colab](https://colab.research.google.com/drive/1SXZjOpb7t352VctCQ6xLhYZJCi2zCB_A?authuser=3#scrollTo=CA0_yYSxNB7p&line=5&uniqifier=1)
 
-### Synchronization and Events
+#### Synchronization and Events
 
-#### How do we synchronize work?
+##### How do we synchronize work?
 
 Within the host code, we can use different levels of synchronization. From more to less synchronization, some API calls we can use are:
 
@@ -227,13 +227,13 @@ Within the host code, we can use different levels of synchronization. From more 
         * we can synchronize concerning a specific stream using `cudaStreamSynchronize(stream)`, which blocks the host until all issued CUDA calls in `stream` are complete;
         * Or we can synchronize hosts or devices more selectively using **events**.
 
-#### Events
+##### Events
 
 CUDA events provide a mechanism to signal when operations have occurred in a stream. They are helpful for profiling and synchronization.
 
 Events have a boolean state: "Occurred" (which is the default state) or "Not Occurred".
 
-#### Managing events and synchronizing streams
+##### Managing events and synchronizing streams
 
 The most common way to create, delete and enqueue events are:
 
@@ -252,6 +252,6 @@ How can we make sure that certain events have occurred before continuing executi
           * blocks all launches on `stream` after this call until `event` occurs
           * does not block the host.
 
-## Summary
+### Summary
 
 CUDA allows us to speed up expensive calculations by distributing the load among GPUs. To make the best use of these capabilities, we need to rethink how we carry out our calculations, looking for algorithms that can be easily parallelized (such as the fast Fourier transform). In this post, we reviewed the basics of CUDA, what are the threads, and warps and how to manage and synchronize events. GPUs can offer tools to improve proving and verification times in zk-SNARKs, opening the door to many exciting applications. In future posts, we will cover more advanced topics of CUDA.

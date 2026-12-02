@@ -5,6 +5,9 @@ path = "indie-languages-interview-pixie-and-timothy-baldridge"
 slug = "indie-languages-interview-pixie-and-timothy-baldridge"
 description = "We interviewed Timothy Baldridge, creator of Pixie, a small fast, native lisp with magical powers. We hope you try it out!"
 
+[taxonomies]
+tag = ["Programming Languages", "Functional Programming"]
+
 [extra]
 feature_image = "/images/2025/12/Nicolas_Poussin_-_The_Victory_of_Joshua_over_Amorites_-_Pushkin_museum.jpg"
 authors = ["LambdaClass"]

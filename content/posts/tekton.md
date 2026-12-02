@@ -10,7 +10,7 @@ feature_image = "/images/2026/tekton/Vela--zquez_-_La_Fragua_de_Vulcano_-Museo_d
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Software", "Agents", "Tekton"]
+tag = ["Programming", "Machine Learning"]
 +++
 
 We have been following closely the advancements in AI at LambdaClass. In the past few months, the jump in quality for coding agents has been impressive, and this requires a fundamental rethinking of how software is developed. Developers increasingly lean into agents like Claude code, Codex or Kimi for their everyday work; what was once used for menial tasks like adding tests and reviewing code is now being used for entire features or even entire projects.

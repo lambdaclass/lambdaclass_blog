@@ -6,7 +6,7 @@ slug = "lambdaclass-propamm-router-audited-version-now-live"
 description = "The PropAMMRouter, our on-chain router for proprietary AMMs on Ethereum, has completed its first external security audit. Least Authority reviewed the contracts and reported three issues. We fixed..."
 
 [taxonomies]
-tag = ["ethereum", "propamm", "security"]
+tag = ["Ethereum", "PropAMM", "Security"]
 
 [extra]
 authors = ["LambdaClass"]

@@ -1,8 +1,12 @@
+{% import "macros/seo.html" as seo %}
 {% extends "base.html" %}
 
 {% block title %}Topics - {{ config.title }}{% endblock %}
 
 {% block description %}Browse LambdaClass Blog articles by topic: {{ terms | sort(attribute="page_count") | reverse | slice(end=8) | map(attribute="name") | join(sep=", ") }} and more.{% endblock %}
+
+{% block og_tags %}{{ seo::social(title="Topics - " ~ config.title, description="Browse LambdaClass Blog articles by topic.", url=current_url) }}{% endblock og_tags %}
+{% block twitter_tags %}{% endblock twitter_tags %}
 
 {% block content %}
 <section class="taxonomy-list-page wrap">
@@ -15,7 +19,7 @@
         {% for term in terms %}
         <li>
             <a href="{{ term.permalink }}" class="topic-link">
-                <span class="topic-name">{{ term.name | title }}</span>
+                <span class="topic-name">{{ term.name }}</span>
                 <span class="topic-count">{{ term.pages | length }}</span>
             </a>
         </li>

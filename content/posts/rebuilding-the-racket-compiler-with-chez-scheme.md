@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.51.21---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Chez Scheme", "Lisp", "Racket", "Racket Cs", "C"]
+tag = ["Functional Programming", "Programming Languages"]
 +++
 
 #### An interview on Racket CS with programmers Gustavo Massaccesi Matthew Flatt

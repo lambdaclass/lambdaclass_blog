@@ -4,6 +4,9 @@ date = 2025-09-25
 path = "how-factoring-equality-polynomials-optimizes-sumcheck"
 slug = "how-factoring-equality-polynomials-optimizes-sumcheck"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Math"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Jean-Leon_Gerome_Pollice_Verso.jpg"

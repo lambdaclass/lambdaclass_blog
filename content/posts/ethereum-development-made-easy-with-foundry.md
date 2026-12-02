@@ -4,6 +4,9 @@ date = 2022-08-01
 path = "ethereum-development-made-easy-with-foundry"
 slug = "ethereum-development-made-easy-with-foundry"
 
+[taxonomies]
+tag = ["Ethereum", "Security"]
+
 [extra]
 feature_image = "/images/2025/12/Jason_and_Medea_-_John_William_Waterhouse.jpg"
 authors = ["LambdaClass"]
@@ -15,7 +18,7 @@ This prompted us to write some [basic REPL-style tool to develop, deploy and int
 
 Enter [Foundry](https://github.com/foundry-rs/foundry), an Ethereum toolkit written in Rust. Inspired by [Dapp Tools](https://github.com/dapphub/dapptools), it lets you write, run, test and deploy smart contracts, all in Solidity.
 
-# Ethereum
+## Ethereum
 
 Before diving into Foundry, a quick recap on Ethereum. As the leading example of blockchain's second generation, Ethereum distinguishes itself most prominently from Bitcoin by running a full [Virtual Machine](https://en.wikipedia.org/wiki/Virtual_machine) capable of (at least in theory) running any computation. This means that it is not just a public ledger for a virtual currency where users can pay each other, but also a global public computer, capable of trustlessly executing any code.
 
@@ -25,7 +28,7 @@ For our purposes, you will need to setup an ethereum account, which you can do b
 
 NOTE: Treat this account you just created as a throwaway to play around. In a real scenario, you should never be copy pasting your private key around, as it is what makes your wallet yours.
 
-# Foundry
+## Foundry
 
 Let's now dive into Foundry by going through an example. First, install it with
     
@@ -34,11 +37,11 @@ Let's now dive into Foundry by going through an example. First, install it with
     foundryup
     
 
-## Forge and Cast
+### Forge and Cast
 
 Foundry's first and most important tool is `Forge`, a complete testing framework. Let's write a very simple smart contract (taken from [here](https://docs.soliditylang.org/en/v0.8.13/introduction-to-smart-contracts.html)) to see it in action.
 
-## Creating a project
+### Creating a project
 
 Create a new project with
     
@@ -74,7 +77,7 @@ The contract is self-explanatory: it stores a certain number with the `store(num
 
 should tell you compilation was successful. We now have our contract compiled, but how do we run it? This is code that's meant to be deployed on the ethereum blockchain, to be interacted with by users who send transactions. Ideally, the tests we perform should be as close as possible to this environment. One thing we can do is deploy it to a Testnet and call it from there.
 
-## Deploying
+### Deploying
 
 To deploy a contract to an ethereum network, we can use the `forge create` command. In our case, the easiest way to to interact with a testnet is (unfortunately) to use a provider like [Infura](https://infura.io/) or [Alchemy](https://www.alchemy.com/). Just register with a free account and create a `Goerli` testnet application, which should give you an RPC URL to interact with said testnet that looks something like this
     
@@ -98,7 +101,7 @@ If everything goes well, you should see something like
     Transaction hash: <transaction_hash>
     
 
-## Calling our contract
+### Calling our contract
 
 To interact with our deployed contract, Foundry has a tool called `Cast`; it is a more mature CLI version of the elixir code we wrote mentioned at the beginning.
 
@@ -136,7 +139,7 @@ which, after a while, should return a transacion receipt with all the info about
     5
     
 
-## Writing tests
+### Writing tests
 
 We just verified that our contract worked as expected, though it was a bit cumbersome; the problem with trying out smart contracts, as opposed to more traditional development environments, is that most of the code that matters has to go through a transaction on the blockchain. This is a very slow process, so while the above works, it quickly becomes annoying as the code becomes more complex code and starts interacting with other contracts.
 
@@ -175,7 +178,7 @@ Running `forge test` should print the following
     Test result: ok. 1 passed; 0 failed; finished in 323.17µs
     
 
-## Printing and events
+### Printing and events
 
 A very common problem developers new to Ethereum run into is printing variables for debugging. Again, because our code is meant to be run on the Ethereum virtual machine on-chain, printing to standard output isn't something baked into the language. Some people get around it by manually emitting [Events](https://ethereum.org/es/developers/tutorials/logging-events-smart-contracts/), but this is very cumbersome.
 
@@ -204,7 +207,7 @@ and our variable gets printed. Under the hood, what's happening here is `console
 
 Note that we could have added calls to `console.log` to our regular non-test code, and we would have seen those logs when running tests as well.
 
-## Traces and gas estimation
+### Traces and gas estimation
 
 In the last section we used the `-vv` flag when running tests to show logs, but the verbosity level can go up to five. Running `forge test -vvvvv` should return something like this:
     
@@ -231,6 +234,6 @@ This shows the stack trace of every test, each function call also showing its as
 
 In this case we can see that a call to `store` is an order of magnitude more expensive than `retrieve`, i.e., storing data is much more expensive than just reading it. Additionally, the second call to `retrieve` was 10x cheaper than the first one. This is no bug, the EVM reduces the cost of a storage read if the variable in question has already been read from (i.e. if the variable is `hot`).
 
-## Closing thoughts
+### Closing thoughts
 
 Foundry has a lot more features including fuzz testing, forking from live networks, an array of cheatcodes, and the list goes on. For a deeper dive we highly recommend going directly to the [Foundry book](https://book.getfoundry.sh/), it is very easy to follow and has some thorough tutorials.

@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.43.57---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Actor Model", "Vm", "Webassembly", "Erlang", "Beam"]
+tag = ["Erlang", "Programming Languages"]
 +++
 
 An interview with its creator, Leandro Ostera.

@@ -4,6 +4,9 @@ date = 2023-12-12
 path = "binius-moving-zk-forward"
 slug = "binius-moving-zk-forward"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs"]
+
 [extra]
 feature_image = "/images/2025/12/Hubert_Robert_-_The_Old_Bridge_-_1957.34.1_-_Yale_University_Art_Gallery.jpg"
 authors = ["LambdaClass"]

@@ -4,6 +4,9 @@ date = 2025-05-06
 path = "lambdas-new-strategic-partnership-with-nous-research-decentralized-artificial-intelligence"
 slug = "lambdas-new-strategic-partnership-with-nous-research-decentralized-artificial-intelligence"
 
+[taxonomies]
+tag = ["Machine Learning", "Distributed Systems"]
+
 [extra]
 feature_image = "/images/2025/12/Psyche-Waterhouse.jpg"
 authors = ["LambdaClass"]

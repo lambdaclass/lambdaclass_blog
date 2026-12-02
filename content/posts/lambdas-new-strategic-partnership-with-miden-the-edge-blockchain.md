@@ -4,6 +4,9 @@ date = 2025-05-05
 path = "lambdas-new-strategic-partnership-with-miden-the-edge-blockchain"
 slug = "lambdas-new-strategic-partnership-with-miden-the-edge-blockchain"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs"]
+
 [extra]
 feature_image = "/images/2025/12/La_Bataille_du_Pont_d-Arcole.jpg"
 authors = ["LambdaClass"]

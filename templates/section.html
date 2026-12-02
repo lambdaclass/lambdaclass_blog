@@ -1,9 +1,13 @@
 {% import "macros/listing.html" as listing %}
+{% import "macros/seo.html" as seo %}
 {% extends "base.html" %}
 
 {% block title %}{% if section.title == "Posts" %}All articles{% else %}{{ section.title }}{% endif %}{% if paginator and paginator.current_index > 1 %} - Page {{ paginator.current_index }}{% endif %} - {{ config.title }}{% endblock %}
 
 {% block description %}{% if section.description %}{{ section.description }}{% else %}Every article on the LambdaClass Blog, newest first: distributed systems, cryptography, zero-knowledge proofs, compilers and more.{% endif %}{% if paginator and paginator.current_index > 1 %} Page {{ paginator.current_index }}.{% endif %}{% endblock %}
+
+{% block og_tags %}{{ seo::social(title="All articles - " ~ config.title, description="Every article on the LambdaClass Blog, newest first.", url=current_url) }}{% endblock og_tags %}
+{% block twitter_tags %}{% endblock twitter_tags %}
 
 {% block content %}
 <section class="section-page wrap">
@@ -25,7 +29,7 @@
         <li class="river-year"><h2 class="eyebrow">{{ y }}</h2></li>
         {%- set_global prev_year = y -%}
         {%- endif %}
-        {{ listing::river_item(page=page) }}
+        {{ listing::river_item(page=page, h="h3") }}
         {%- endfor %}
     </ul>
 

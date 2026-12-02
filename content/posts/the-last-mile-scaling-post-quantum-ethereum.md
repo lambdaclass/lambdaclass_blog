@@ -6,9 +6,12 @@ slug = "the-last-mile-scaling-post-quantum-ethereum"
 description = "We began this series with the need to accelerate Ethereum's transition to stronger cryptography, in response to quantum computing and the possibility of AI-assisted mathematical breakthroughs..."
 
 [taxonomies]
-tag = ["ethereum", "lean ethereum", "ethrex", "ethlambda"]
+tag = ["Ethereum", "ethrex", "ethlambda"]
 
 [extra]
+# Inline charts and scripts inflate Zola's word count; these are the prose figures.
+reading_time = 55
+word_count = 11073
 authors = ["LambdaClass"]
 feature_image = "/images/2026/the-last-mile-scaling-post-quantum-ethereum/the_maas_at_dordrecht_1940.2.1.jpg"
 math = false

@@ -6,7 +6,7 @@ slug = "ethrex-guest-pushing-the-limits-of-zkevm-performance"
 description = "Designing Ethereum execution from the ground up for provable computation. Introducing ethrex-guest, LambdaClass's standalone stateless validation guest."
 
 [taxonomies]
-tag = ["ethereum", "ethrex", "zero knowledge proofs"]
+tag = ["Ethereum", "ethrex", "Zero-Knowledge Proofs"]
 
 [extra]
 authors = ["LambdaClass"]

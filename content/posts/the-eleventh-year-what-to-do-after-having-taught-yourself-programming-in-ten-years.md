@@ -5,6 +5,9 @@ path = "the-eleventh-year-what-to-do-after-having-taught-yourself-programming-in
 slug = "the-eleventh-year-what-to-do-after-having-taught-yourself-programming-in-ten-years"
 description = "You have followed the “Teach Yourself Programming in Ten Years” advice. Now what?"
 
+[taxonomies]
+tag = ["Programming"]
+
 [extra]
 feature_image = "/images/2025/12/Poussin_-_Paysage_avec_saint_Jean_a--_Patmos_-_Chicago_Art_Institute.jpg"
 authors = ["LambdaClass"]
@@ -74,7 +77,7 @@ Next I want to implement Plan9 [venti](https://medium.com/@jlouis666/eventi-ffd4
 
 I hope I will have some spare time to play with the following list of interesting Erlang libraries: [fuse](https://github.com/jlouis/fuse), [safetyvalve](https://github.com/jlouis/safetyvalve), [dispcount](https://github.com/ferd/dispcount), [worker_pool](https://github.com/inaka/worker_pool), [epocxy](https://github.com/duomark/epocxy), [pobox](https://github.com/ferd/pobox), and to read the latest book from [Fred Hébert](http://ferd.ca/):
 
-[Stuff Goes Bad: Erlang in AngerThis book intends to be a little guide about how to be the Erlang medic in a time of war. It is first and foremost a…www.erlang-in-anger.com![](https://cdn-images-1.medium.com/fit/c/160/160/0*nevqmTdZyE2QPpJN.)](http://www.erlang-in-anger.com/)
+[Stuff Goes Bad: Erlang in AngerThis book intends to be a little guide about how to be the Erlang medic in a time of war. It is first and foremost a…www.erlang-in-anger.com![](/images/external/medium-nevqmTdZyE2QPpJN.png)](http://www.erlang-in-anger.com/)
 
 ### Programming Languages
 

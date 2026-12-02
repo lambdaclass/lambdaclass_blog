@@ -4,6 +4,9 @@ date = 2023-08-25
 path = "ipa-and-a-polynomial-commitment-scheme"
 slug = "ipa-and-a-polynomial-commitment-scheme"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Cryptography"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Robert_Arch_of_Titus.jpg"
@@ -14,13 +17,13 @@ In this blogpost, we'll take a closer look at the Inner Product Argument. We'll 
 
 Let's first fix some notation that will be used throughout the text.
 
-## Notation
+### Notation
 
 The symbol $\mathbb{F}$ always denotes a prime field of order $p$. Given two vectors $A=(a_1,\dots,a_n)$ and $B=(b_1,\dots,b_n)$ of elements of $\mathbb{F}$ of the same length, the inner product between $A$ and $B$ is the element $a_1b_1 + \cdots + a_nb_n \in \mathbb{F}$. It is denoted by $\langle A, B\rangle$.
 
 The symbol $\mathbb{G}$ denotes a commutative group of order $p$. We always use additive notation. If $A=(a_1,\dots,a_n)$ is a vector of elements of $\mathbb{F}$ and $G=(G_1, \dots, G_n)$ is a sequence of elements of $\mathbb{G}$, then $\langle A, G\rangle$ denotes the element $a_1G_1 + \cdots + a_nG_n \in\mathbb{G}$.
 
-# The inner product argument
+## The inner product argument
 
 To understand what this is all about, let's go straight to its description. This is a sort of commitment scheme and there will be a prover and a verifier. The argument has two parts.
 
@@ -31,13 +34,13 @@ To understand what this is all about, let's go straight to its description. This
         * $P$ is a valid commitment of two vectors $A$ and $B$, both of length $n$.
         * The value $c$ is the inner product of $A$ and $B$.
 
-### Ok, but why?
+#### Ok, but why?
 
 This scheme itself might not seem particularly valuable, as $A$ and $B$ can be anything. However, its significance lies in its role as a building block for other proving systems. Within these contexts, additional checks are applied to enforce specific structures upon $A$, $B$, and $c$, all dependent on public parameters. Instead of sending $P$, the prover sends other commitments that make possible the structure checks on $A$ and $B$. From those commitments, the verifier can efficiently reconstruct $P$. This approach imbues the vectors with certain contextual meanings regarding the statement being proven. The requirement that their inner product equals a predetermined value functions as evidence of the prover's knowledge regarding this fact.
 
 The version we'll describe next was introduced in the [Bulletproofs paper](https://eprint.iacr.org/2017/1066). To gain further insight into its application within a zero-knowledge proof of arithmetic circuits, refer to Section 5 of that paper.
 
-### Setup
+#### Setup
 
 Both the Commit and Open protocols depend on a few precomputed values. The needed ingredients are:
 
@@ -46,17 +49,17 @@ Both the Commit and Open protocols depend on a few precomputed values. The neede
 
 Here $n$ is the length of the vectors to be committed. We will always assume it is a power of two. If this is not the case, vectors can be padded with zeroes until the next power of two.
 
-### Commit
+#### Commit
 
 Given vectors $A = (a_1,\dots, a_n)$ and $B=(b_1,\dots, b_n)$, the commitment of the pair $(A, B)$ is:
 
 $$P := \sum_{i=1}^n a_i G_i + \sum_{i=1}^n b_i H_i.$$
 
-### Open
+#### Open
 
 The Open protocol has $\log_2(n)$ rounds. Let's start with the easiest example.
 
-#### Case $n=2$.
+##### Case $n=2$.
 
 In this case $A = (a_1, a_2)$ and $B = (b_1, b_2)$.
 
@@ -82,7 +85,7 @@ $$
 
 The verifier accepts if and only if the above equality holds.
 
-#### Completeness idea
+##### Completeness idea
 
 To see why this equality holds, one can expand both sides and check that they have the same terms. Let's examine for example the first term on the right-hand side:
 
@@ -96,12 +99,12 @@ $$
 
 Notice how this matches part of $P = \color{blue}{a_1G_1} + a_2G_2 + b_1H_1 + b_2H_2$. The other term appears in $x^{-2}R = \color{red}{x^{-2}a_2G_1} + x^{-2} b_1 H_2 + x^{-2}a_2b_1U$. The rest of the terms behave similarly.
 
-#### Soundness idea
+##### Soundness idea
 
 In the Bulletproofs paper, the authors prove that, under the discrete log assumption, if the prover could successfully respond with $a',b'$ for at least $4$ different values of $x$, then two vectors $A$ and $B$ can be extracted from them such that $\langle A, B\rangle = c$ and $P$ is the commitment of the pair $(A, B)$.  
 So if such $A$ and $B$ don't exist, there are at most $3$ values of $x$ for which the prover knows $a'$ and $b'$ that make the verifier's check pass. But the chances that the verifier happens to choose a random $x$ that's one of those $3$ options, is negligible.
 
-#### General case for $n = 2^k$
+##### General case for $n = 2^k$
 
 It is an iterative application of a process in that in each step the prover takes two vectors $A$ and $B$ of size $2^k$ and produces two more vectors $A'$ and $B'$ each of size $2^{k-1}$. In the subsequent step $A'$ and $B'$ take the role of $A$ and $B$ and repeat until $k=0$. In each intermediate step, the bases $G$ and $H$ are updated to halve their length too.  
 In the first iteration, $A$ and $B$ are the original vectors and the final step is exactly the base case already described for $n=2$. At the end, $A'$ and $B'$ would be of length $1$, so they are just elements of $\mathbb{F}$. They are the elements we denoted by $a'$ and $b'$ above.
@@ -132,7 +135,7 @@ These will take the roles of $A$ and $B$. The bases are updated similarly to $A$
 
 Finally, the verifier accepts if and only if the check at the last step ($n$=2) succeeds.
 
-# Polynomial commitment scheme
+## Polynomial commitment scheme
 
 There is a polynomial commitment scheme inspired by the IPA protocol. This is used in the [Halo2](https://zcash.github.io/halo2/index.html) proving system.
 
@@ -152,14 +155,14 @@ where $A = (a_0, \dots, a_n)$ and $B = (1, z, z^2, \dots, z^n)$.
 As we'll see shortly, the commitment of the polynomial $p$ is very similar to the commitment $P$ of $(A, B)$ in IPA. The open protocol is very similar too. And it proves that a value $c$ is actually $c = \langle A, B\rangle$, which is $p(z)$ by the way $B$ is defined.  
 A major difference with IPA is that, in this case, the vector $B$ is always known to the verifier. So the terms that correspond to $B$ in the commitment are unnecessary. This makes the sequence $H_1,\dots, H_n$ unnecessary too. Instead of completely removing those terms, a random value is added by the prover, but with another purpose. It is called the _blinding factor_ and it's there to add zero knowledge to the protocols.
 
-### Setup
+#### Setup
 
 As with IPA, there is a setup phase where the needed ingredients are produced:
 
         * A commutative group $\mathbb{G}$ with $p$ elements. As before, we'll use additive notation.
         * A sequences of elements $G_0,\dots, G_{n-1} \in \mathbb{G}$ and a single element $H\in\mathbb{G}$.
 
-### Commit
+#### Commit
 
 Given a polynomial $p = \sum_{i=0}^{n-1} a_i X^i$, to produce the commitment $[p]$ of it, the prover chooses a random value $r\in\mathbb{F}$ and computes
 
@@ -167,11 +170,11 @@ $$[p] := a_0G_0 + \cdots + a_{n-1}G_{n-1} + rH.$$
 
 The value $r$ is called the _blinding factor_. The prover always keeps track of which values $r$ were used for each of the produced commitments $[p]$. This is because he'll need them later on for the Open protocol. Formally, what we described is a commitment to the pair $(p, r)$ and we should write it as $[(p,r)]$. But to ease notation we drop the explicit mention to the blinding factor $r$.
 
-### Open
+#### Open
 
 Recall we are assuming here that the verifier already holds a commitment $[p]$ to a polynomial $p$, known to the prover. The prover also knows the value $r$ he used to produce the commitment $[p]$. Also, the verifier has already sent an element $z$ in $\mathbb{F}$ at which he wants to know the value of $p(z)$. The prover responded with a purpoted value $c$. What follows is the Open protocol in which they engage to convince the verifier that $c = p(z)$.
 
-#### Case $n=2$
+##### Case $n=2$
 
 Let's begin with the base case. As with IPA, this will be the base case to which all the other cases reduce to.
 
@@ -199,7 +202,7 @@ $$
 
 The verifier accepts if and only if the above equality holds.
 
-#### General case $n=2^k$
+##### General case $n=2^k$
 
 The idea is the same as in IPA. It is a recursive argument.
 
@@ -226,6 +229,6 @@ These will take the roles of $A$ and $B$. The following basis is used in the nex
 
 The verifier accepts if and only if the check at the last step ($n$=2) succeeds.
 
-# To be continued
+## To be continued
 
 In a follow-up blogpost we'll discuss the complexity of these protocols and we'll see how they can be optimized and used in recursive arguments of knowledge.

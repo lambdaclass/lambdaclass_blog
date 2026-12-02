@@ -5,11 +5,12 @@ path = "math-survival-kit-for-developers"
 slug = "math-survival-kit-for-developers"
 
 [extra]
+math = true
 feature_image = "/images/2025/12/Gallen_Kallela_The_Forging_of_the_Sampo.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Math", "cryptography"]
+tag = ["Math", "Cryptography"]
 +++
 
 ## Introduction

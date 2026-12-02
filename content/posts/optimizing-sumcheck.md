@@ -4,6 +4,9 @@ date = 2025-08-28
 path = "optimizing-sumcheck"
 slug = "optimizing-sumcheck"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Performance"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Prayer-in-the-Mosque---The-Metropolitan-Museum-of-Art.jpg"

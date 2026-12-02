@@ -4,6 +4,9 @@ date = 2024-03-22
 path = "beyond-single-core-enhancing-vm-efficiency-in-parallel-environments"
 slug = "beyond-single-core-enhancing-vm-efficiency-in-parallel-environments"
 
+[taxonomies]
+tag = ["Performance", "Zero-Knowledge Proofs"]
+
 [extra]
 feature_image = "/images/2025/12/Entre--e_de_HENRI_IV_dans_Paris_le_22_mars_1594.jpg"
 authors = ["LambdaClass"]

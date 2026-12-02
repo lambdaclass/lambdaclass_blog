@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.52.03---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Stumpy", "Time Series", "Data Science", "Python", "Data Mining"]
+tag = ["Data Science", "Programming Languages"]
 +++
 
 #### An interview with Stumpy creator Sean Law

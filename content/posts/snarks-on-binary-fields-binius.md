@@ -4,7 +4,11 @@ date = 2023-12-01
 path = "snarks-on-binary-fields-binius"
 slug = "snarks-on-binary-fields-binius"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Math"]
+
 [extra]
+math = true
 feature_image = "/images/2025/12/Hubert_Robert_-_The_Fire_of_Rome_-_Google_Art_Project.jpg"
 authors = ["LambdaClass"]
 +++

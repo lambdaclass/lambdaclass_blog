@@ -10,12 +10,12 @@ feature_image = "/images/2025/12/Peter_Paul_Rubens_-_The_Fall_of_Phaeton_-Nation
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs", "lambdaworks"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
 ## Introduction
 
-At LambdaClass, we are building [Lambdaworks](https://github.com/lambdaclass/lambdaworks), a library for developing zero-knowledge stuff. One important proof system is [STARKs](https://eprint.iacr.org/2018/046.pdf) (Scalable, transparent arguments of knowledge). STARKs are a powerful tool that allows us to prove the integrity of a given computation. For an overview of STARKs, you can look at our [previous post](/lambdaworks-or-how-we-decided-to-created-our-zksnarks-library-and-a-stark-prover/t) or the excellent tutorials by Starkware, such as [STARK-101](https://starkware.co/stark-101/) (for the rust version, you can follow [this link](https://github.com/lambdaclass/STARK101-rs/)) and the posts on [arithmetization I](https://medium.com/starkware/arithmetization-i-15c046390862) and [II](https://medium.com/starkware/arithmetization-ii-403c3b3f4355), and [Anatomy of a STARK](https://aszepieniec.github.io/stark-anatomy/overview).
+At LambdaClass, we are building [Lambdaworks](https://github.com/lambdaclass/lambdaworks), a library for developing zero-knowledge stuff. One important proof system is [STARKs](https://eprint.iacr.org/2018/046.pdf) (Scalable, transparent arguments of knowledge). STARKs are a powerful tool that allows us to prove the integrity of a given computation. For an overview of STARKs, you can look at our [previous post](/lambdaworks-or-how-we-decided-to-created-our-zksnarks-library-and-a-stark-prover/) or the excellent tutorials by Starkware, such as [STARK-101](https://starkware.co/stark-101/) (for the rust version, you can follow [this link](https://github.com/lambdaclass/STARK101-rs/)) and the posts on [arithmetization I](https://medium.com/starkware/arithmetization-i-15c046390862) and [II](https://medium.com/starkware/arithmetization-ii-403c3b3f4355), and [Anatomy of a STARK](https://aszepieniec.github.io/stark-anatomy/overview).
 
 In this post, we will do a pen-and-paper example of STARKs, so we can follow all the steps needed to generate and validate a proof (we will skip the hashing part, though). One important aspect to point out is that, in this case, we are not interested in the security properties of what we do (but it should really matter in real life). Let's jump into the problem...
 

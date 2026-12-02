@@ -1,9 +1,10 @@
 {% import "macros/img.html" as img %}
+{% import "macros/seo.html" as seo %}
 {% extends "base.html" %}
 
 {% block title %}{{ page.title }} - {{ config.title }}{% endblock %}
 
-{% block description %}{% if page.description %}{{ page.description | truncate(length=160) }}{% elif page.summary %}{{ page.summary | striptags | truncate(length=160) }}{% else %}{{ config.description }}{% endif %}{% endblock %}
+{% block description %}{{ seo::describe(page=page) }}{% endblock %}
 
 {% block canonical %}{{ page.permalink }}{% endblock %}
 
@@ -27,7 +28,7 @@
 {% block og_tags %}
 <meta property="og:type" content="article">
 <meta property="og:title" content="{{ page.title }}">
-<meta property="og:description" content="{% if page.description %}{{ page.description | truncate(length=160) }}{% elif page.summary %}{{ page.summary | striptags | truncate(length=160) }}{% else %}{{ config.description }}{% endif %}">
+<meta property="og:description" content="{{ seo::describe(page=page) }}">
 <meta property="og:url" content="{{ page.permalink }}">
 <meta property="og:image" content="{% if page.extra.feature_image %}{{ img::og_url(path=page.extra.feature_image) }}{% else %}{{ get_url(path="images/og-default.jpg") }}{% endif %}">
 <meta property="og:image:width" content="1200">
@@ -41,12 +42,12 @@
 
 {% block twitter_tags %}
 <meta name="twitter:title" content="{{ page.title }}">
-<meta name="twitter:description" content="{% if page.description %}{{ page.description | truncate(length=160) }}{% elif page.summary %}{{ page.summary | striptags | truncate(length=160) }}{% else %}{{ config.description }}{% endif %}">
+<meta name="twitter:description" content="{{ seo::describe(page=page) }}">
 <meta name="twitter:image" content="{% if page.extra.feature_image %}{{ img::og_url(path=page.extra.feature_image) }}{% else %}{{ get_url(path="images/og-default.jpg") }}{% endif %}">
 {% endblock twitter_tags %}
 
 {% block head_extra %}
-{%- set desc = page.description | default(value=page.summary | default(value="") | striptags) | truncate(length=300) -%}
+{%- set desc = seo::describe(page=page, length=300) -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -60,10 +61,10 @@
       "datePublished": {{ page.date | json_encode | safe }},
       "dateModified": {{ page.updated | default(value=page.date) | json_encode | safe }},
       {% if page.extra.feature_image %}"image": {{ img::og_url(path=page.extra.feature_image) | json_encode | safe }},{% endif %}
-      "author": [{% for a in page.extra.authors | default(value=[]) %}{"@type": "Person", "name": {{ a | json_encode | safe }}}{% if not loop.last %}, {% endif %}{% endfor %}],
+      "author": [{% for a in page.extra.authors | default(value=["LambdaClass"]) %}{% if a == "LambdaClass" %}{"@id": {{ config.base_url ~ "/#organization" | json_encode | safe }}}{% else %}{"@type": "Person", "name": {{ a | json_encode | safe }}}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}],
       "publisher": {"@id": {{ config.base_url ~ "/#organization" | json_encode | safe }}},
       "keywords": {{ page.taxonomies.tag | default(value=[]) | join(sep=", ") | json_encode | safe }},
-      "wordCount": {{ page.word_count }},
+      "wordCount": {{ page.extra.word_count | default(value=page.word_count) }},
       "inLanguage": "en"
     },
     {
@@ -71,15 +72,19 @@
       "@id": {{ config.base_url ~ "/#organization" | json_encode | safe }},
       "name": "LambdaClass",
       "url": "https://lambdaclass.com",
-      "logo": {{ get_url(path="favicon-32x32.png") | json_encode | safe }},
+      "logo": {"@type": "ImageObject", "url": {{ get_url(path="images/logo.png") | json_encode | safe }}, "width": 940, "height": 310},
       "sameAs": ["https://github.com/lambdaclass", "https://x.com/class_lambda"]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Blog", "item": {{ config.base_url ~ "/" | json_encode | safe }}}{% if page.taxonomies.tag %},
-        {"@type": "ListItem", "position": 2, "name": {{ page.taxonomies.tag | first | title | json_encode | safe }}, "item": {{ get_taxonomy_url(kind="tag", name=page.taxonomies.tag | first) | json_encode | safe }}}{% endif %},
-        {"@type": "ListItem", "position": {% if page.taxonomies.tag %}3{% else %}2{% endif %}, "name": {{ page.title | json_encode | safe }}}
+        {%- set_global crumb = "" -%}
+        {%- for t in page.taxonomies.tag | default(value=[]) -%}
+        {%- if crumb == "" -%}{%- set term = get_taxonomy_term(kind="tag", term=t, required=false) -%}{%- if term and term.pages | length >= 3 -%}{%- set_global crumb = t -%}{%- endif -%}{%- endif -%}
+        {%- endfor %}
+        {"@type": "ListItem", "position": 1, "name": "Blog", "item": {{ config.base_url ~ "/" | json_encode | safe }}}{% if crumb != "" %},
+        {"@type": "ListItem", "position": 2, "name": {{ crumb | json_encode | safe }}, "item": {{ get_taxonomy_url(kind="tag", name=crumb) | json_encode | safe }}}{% endif %},
+        {"@type": "ListItem", "position": {% if crumb != "" %}3{% else %}2{% endif %}, "name": {{ page.title | json_encode | safe }}}
       ]
     }
   ]
@@ -105,7 +110,7 @@
             {% endif %}
             <time datetime="{{ page.date }}">{{ page.date | date(format="%B %-d, %Y") }}</time>
             {% if page.reading_time %}
-            <span class="reading-time">{{ page.reading_time }} min read</span>
+            <span class="reading-time">{{ page.extra.reading_time | default(value=page.reading_time) }} min read</span>
             {% endif %}
         </p>
     </header>
@@ -117,6 +122,24 @@
     {% endif %}
 
     <div class="post-content prose">
+        {#- Long reads get a table of contents (headings come from Zola's page.toc). -#}
+        {% set minutes = page.extra.reading_time | default(value=page.reading_time) %}
+        {% if minutes and minutes >= 12 and page.toc | length >= 3 %}
+        <nav class="post-toc" aria-label="Contents">
+            <details{% if page.toc | length <= 12 %} open{% endif %}>
+                <summary class="eyebrow">Contents</summary>
+                <ol>
+                    {% for h in page.toc %}
+                    <li><a href="#{{ h.id }}">{{ h.title }}</a>
+                        {% if h.children and page.toc | length < 8 %}
+                        <ol>{% for c in h.children %}<li><a href="#{{ c.id }}">{{ c.title }}</a></li>{% endfor %}</ol>
+                        {% endif %}
+                    </li>
+                    {% endfor %}
+                </ol>
+            </details>
+        </nav>
+        {% endif %}
         {{ page.content | safe }}
     </div>
 
@@ -128,6 +151,46 @@
             <a href="{{ get_taxonomy_url(kind="tag", name=tag) }}" class="tag">{{ tag }}</a>
             {% endfor %}
         </div>
+        {% endif %}
+
+        {#- Related reading: newest articles sharing a topic, in the order the topics are listed. -#}
+        {%- set_global related = [] -%}
+        {%- set_global seen = [page.permalink] -%}
+        {%- for t in page.taxonomies.tag | default(value=[]) -%}
+            {%- set term = get_taxonomy_term(kind="tag", term=t, required=false) -%}
+            {%- if term -%}{%- for p in term.pages -%}
+                {%- if related | length < 3 and p.permalink not in seen -%}
+                    {%- set_global related = related | concat(with=p) -%}
+                    {%- set_global seen = seen | concat(with=p.permalink) -%}
+                {%- endif -%}
+            {%- endfor -%}{%- endif -%}
+        {%- endfor %}
+        {#- Untagged posts (or tags with no other articles): fall back to the latest articles. -#}
+        {%- set_global related_label = "Related articles" -%}
+        {%- if related | length == 0 -%}
+            {%- set_global related_label = "Latest articles" -%}
+            {%- set posts = get_section(path="posts/_index.md") -%}
+            {%- for p in posts.pages -%}
+                {%- if related | length < 3 and p.permalink != page.permalink -%}{%- set_global related = related | concat(with=p) -%}{%- endif -%}
+            {%- endfor -%}
+        {%- endif %}
+        {% if related | length > 0 %}
+        <section class="related" aria-labelledby="related-heading">
+            <h2 id="related-heading" class="eyebrow">{{ related_label }}</h2>
+            <ul class="card-grid related-grid">
+                {% for p in related %}
+                <li>
+                    <article class="card">
+                        {% if p.extra.feature_image %}
+                        <a href="{{ p.permalink }}" class="card-media" tabindex="-1" aria-hidden="true">{{ img::thumb(path=p.extra.feature_image) }}</a>
+                        {% endif %}
+                        <h3 class="card-title"><a href="{{ p.permalink }}">{{ p.title }}</a></h3>
+                        <p class="meta"><time datetime="{{ p.date }}">{{ p.date | date(format="%b %-d, %Y") }}</time>{% if p.reading_time %}<span>{{ p.extra.reading_time | default(value=p.reading_time) }} min read</span>{% endif %}</p>
+                    </article>
+                </li>
+                {% endfor %}
+            </ul>
+        </section>
         {% endif %}
 
         <form

@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Wilhelm_von_Kobell_-_Cattle_Market_before_a_Lar
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
 At [LambdaClass](https://lambdaclass.com/) we set up a small research team to work on Zero Knowledge Proofs and Fully Homomorphic Encryption, who in the past few weeks implemented a virtual machine implementing the Pinocchio protocol in Rust.

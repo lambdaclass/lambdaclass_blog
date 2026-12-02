@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.54.04---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Julia", "Gpu", "Cuda", "Data Science", "Machine Learning"]
+tag = ["Julia", "Performance", "Data Science", "Machine Learning"]
 +++
 
 ### How the Julia language is making it easy for programmers to use GPU capabilities with JuliaGPU

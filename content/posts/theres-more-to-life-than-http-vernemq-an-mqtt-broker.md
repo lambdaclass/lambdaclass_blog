@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Joan_of_arc_interrogation.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Programming", "Mqtt", "Protocol"]
+tag = ["Programming", "Distributed Systems", "Ethereum"]
 +++
 
 ![](/images/max/2000/1-vHHvudyYcHEpI5d52doOcQ.png)

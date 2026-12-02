@@ -4,6 +4,9 @@ date = 2025-12-11
 path = "ethereum-is-the-new-financial-backend-of-the-world"
 slug = "ethereum-is-the-new-financial-backend-of-the-world"
 
+[taxonomies]
+tag = ["Ethereum", "Finance"]
+
 [extra]
 feature_image = "/images/2025/12/G7tLE9GXUAArZD0.jpeg"
 authors = ["LambdaClass"]

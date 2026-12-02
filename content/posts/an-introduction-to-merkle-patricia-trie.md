@@ -4,7 +4,11 @@ date = 2025-06-09
 path = "an-introduction-to-merkle-patricia-trie"
 slug = "an-introduction-to-merkle-patricia-trie"
 
+[taxonomies]
+tag = ["Ethereum", "Cryptography"]
+
 [extra]
+math = true
 feature_image = "/images/2025/12/Pallas_Athena_by_Rembrandt_Museu_Calouste_Gulbenkian_1488.jpg"
 authors = ["LambdaClass"]
 +++

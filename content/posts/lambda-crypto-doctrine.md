@@ -4,6 +4,9 @@ date = 2023-08-23
 path = "lambda-crypto-doctrine"
 slug = "lambda-crypto-doctrine"
 
+[taxonomies]
+tag = ["Ethereum", "Finance"]
+
 [extra]
 feature_image = "/images/2025/12/Allegory-on-the-Abdication-of-Emperor-Charles-v-in-Brussels.jpg"
 authors = ["LambdaClass"]

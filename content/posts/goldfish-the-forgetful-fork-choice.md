@@ -6,7 +6,7 @@ slug = "goldfish-the-forgetful-fork-choice"
 description = "In a previous post, we explained how LMD-GHOST worked. This post is about its problems, and how Goldfish fixes them. Latest Message Driven GHOST (LMD-GHOST) is the fork-choice rule of Ethereum's..."
 
 [taxonomies]
-tag = ["ethereum", "ethlambda", "lean consensus"]
+tag = ["Ethereum", "ethlambda"]
 
 [extra]
 authors = ["LambdaClass"]

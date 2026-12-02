@@ -4,6 +4,9 @@ date = 2024-12-27
 path = "logup-lookup-argument-and-its-implementation-using-lambdaworks-for-continuous-read-only-memory"
 slug = "logup-lookup-argument-and-its-implementation-using-lambdaworks-for-continuous-read-only-memory"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Carl_Blechen_007.jpg"

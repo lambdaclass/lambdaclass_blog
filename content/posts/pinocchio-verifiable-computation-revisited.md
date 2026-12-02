@@ -4,6 +4,9 @@ date = 2024-07-31
 path = "pinocchio-verifiable-computation-revisited"
 slug = "pinocchio-verifiable-computation-revisited"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Cryptography"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Massacre_of_the_Mamelukes_at_Cairo_-jpg_version_and_without_frame-.jpg"
@@ -84,7 +87,7 @@ Understanding Pinocchio's protocol requires familiarity with key mathematical co
 
 ### 3.4 The protocol
 
-In the following section we present the protocol with some code snipets from the [implementation](link-here) we made using the Lambdaworks library.
+In the following section we present the protocol with some code snipets from the [implementation](https://github.com/lambdaclass/lambdaworks/tree/main/examples/pinocchio) we made using the Lambdaworks library.
 
 #### Setup
 

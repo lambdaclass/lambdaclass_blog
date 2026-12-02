@@ -4,6 +4,9 @@ date = 2025-06-17
 path = "additive-fft-background"
 slug = "additive-fft-background"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Math"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Jacques-Louis_David_-_The_Coronation_of_Napoleon_-1805-1807-.jpg"

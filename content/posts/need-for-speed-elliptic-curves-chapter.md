@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Foundation_of_the_Ottoman_Empire.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["elliptic curves"]
+tag = ["Cryptography"]
 +++
 
 ## Introduction

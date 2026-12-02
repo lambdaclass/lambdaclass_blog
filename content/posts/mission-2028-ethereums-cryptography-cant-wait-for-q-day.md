@@ -6,7 +6,7 @@ slug = "mission-2028-ethereums-cryptography-cant-wait-for-q-day"
 description = "Our takeaways from Devcon 8 and the Ethereum L1 R&D workshop."
 
 [taxonomies]
-tag = ["ethereum", "lean ethereum", "ethrex", "ethlambda", "formal methods"]
+tag = ["Ethereum", "ethrex", "ethlambda", "Formal Verification"]
 
 [extra]
 authors = ["LambdaClass"]

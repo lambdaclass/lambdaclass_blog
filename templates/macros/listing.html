@@ -1,20 +1,17 @@
 {% import "macros/img.html" as img %}
+{% import "macros/seo.html" as seo %}
 {#- One row in a listing (all articles, a topic): text on the left, cover on the right. -#}
-{% macro river_item(page) %}
+{% macro river_item(page, h="h2") %}
 <li class="river-item{% if not page.extra.feature_image %} no-media{% endif %}">
     <div class="river-body">
         {% if page.taxonomies.tag %}
         <p class="eyebrow post-topics">{% for tag in page.taxonomies.tag | slice(end=2) %}<a href="{{ get_taxonomy_url(kind="tag", name=tag) }}">{{ tag }}</a>{% endfor %}</p>
         {% endif %}
-        <h2 class="river-title"><a href="{{ page.permalink }}">{{ page.title }}</a></h2>
-        {% if page.description %}
-        <p class="river-dek">{{ page.description | truncate(length=200) }}</p>
-        {% elif page.summary %}
-        <p class="river-dek">{{ page.summary | striptags | truncate(length=200) }}</p>
-        {% endif %}
+        <{{ h }} class="river-title"><a href="{{ page.permalink }}">{{ page.title }}</a></{{ h }}>
+        <p class="river-dek">{{ seo::describe(page=page, length=200) }}</p>
         <p class="meta">
             <time datetime="{{ page.date }}">{{ page.date | date(format="%B %-d, %Y") }}</time>
-            {% if page.reading_time %}<span>{{ page.reading_time }} min read</span>{% endif %}
+            {% if page.reading_time %}<span>{{ page.extra.reading_time | default(value=page.reading_time) }} min read</span>{% endif %}
         </p>
     </div>
     {% if page.extra.feature_image %}

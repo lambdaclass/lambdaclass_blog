@@ -6,7 +6,7 @@ slug = "ethrex-l2-a-different-approach-to-building-rollups"
 description = "We present Ethrex L2, a rollup stack built with a different set of priorities: simplicity, minimalism, and modularity."
 
 [taxonomies]
-tag = ["ethereum", "ethrex"]
+tag = ["Ethereum", "ethrex"]
 
 [extra]
 authors = ["LambdaClass"]

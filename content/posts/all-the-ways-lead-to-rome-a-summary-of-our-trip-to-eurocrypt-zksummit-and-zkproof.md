@@ -6,7 +6,7 @@ slug = "all-the-ways-lead-to-rome-a-summary-of-our-trip-to-eurocrypt-zksummit-an
 description = "During the last two weeks, cryptographic research moved to Rome with a host of events: May 7th featured the return of zkSummit 14, May 9th-10th had zkProof 8 and several Eurocrypt side-events and..."
 
 [taxonomies]
-tag = ["cryptography", "zero knowledge proofs"]
+tag = ["Cryptography", "Zero-Knowledge Proofs"]
 
 [extra]
 authors = ["LambdaClass"]
