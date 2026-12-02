@@ -1,0 +1,21 @@
+{#- Buttondown signup form. `id` keeps the input id unique if a page ever has two. -#}
+{% macro form(id="bd-email", dek="") %}
+<form
+  action="https://buttondown.com/api/emails/embed-subscribe/lambdaclass"
+  method="post"
+  class="embeddable-buttondown-form"
+  id="newsletter"
+>
+  <label for="{{ id }}">Get new posts by email</label>
+  {% if dek %}<p class="subscribe-dek">{{ dek }}</p>{% endif %}
+  <div class="subscribe-row">
+    <input type="email" name="email" id="{{ id }}" placeholder="you@example.com" autocomplete="email" required />
+    <input type="submit" value="Subscribe" />
+  </div>
+  <p>
+    <a href="https://buttondown.com/refer/lambdaclass" target="_blank" rel="noopener noreferrer">
+      Powered by Buttondown.
+    </a>
+  </p>
+</form>
+{% endmacro form %}

@@ -1,4 +1,5 @@
 {% import "macros/seo.html" as seo %}
+{% import "macros/newsletter.html" as newsletter %}
 {% extends "base.html" %}
 
 {% block title %}{{ page.title }} - {{ config.title }}{% endblock %}
@@ -35,6 +36,8 @@
         </li>
         {% endfor %}
     </ol>
+
+    {{ newsletter::form(dek="One email when a new article is out. Nothing else.") }}
 
     <p class="start-more">Or browse <a href="{{ get_url(path="tag") }}/">all topics</a> and <a href="{{ get_url(path="posts") }}/">every article</a>.</p>
 </section>

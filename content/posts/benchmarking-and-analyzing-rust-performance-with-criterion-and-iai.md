@@ -90,8 +90,6 @@ FlameGraph in specific looks a little bit like this:
 
 I know, right?
 
-![](/images/external/calculating-meme-template-047hp.jpg)
-
 ## Analyzing flamegraph results
 
 Each box represents a function in the stack. The x-axis spans the sample population, **it does not show the passing of time from left to right**. The width of the box shows a proportion of the total of time it was on-CPU or part of ancestry that was on-CPU (wider rectangles mean more time spent). And if you are wondering if the colors have some meaning the answer is no, only to give the flame aspect to the graphic.  

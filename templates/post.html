@@ -1,5 +1,6 @@
 {% import "macros/img.html" as img %}
 {% import "macros/seo.html" as seo %}
+{% import "macros/newsletter.html" as newsletter %}
 {% extends "base.html" %}
 
 {% block title %}{{ page.title }} - {{ config.title }}{% endblock %}
@@ -246,22 +247,7 @@
         </section>
         {% endif %}
 
-        <form
-          action="https://buttondown.com/api/emails/embed-subscribe/lambdaclass"
-          method="post"
-          class="embeddable-buttondown-form"
-        >
-          <label for="bd-email">Get new posts by email</label>
-          <div class="subscribe-row">
-            <input type="email" name="email" id="bd-email" placeholder="you@example.com" autocomplete="email" required />
-            <input type="submit" value="Subscribe" />
-          </div>
-          <p>
-            <a href="https://buttondown.com/refer/lambdaclass" target="_blank" rel="noopener noreferrer">
-              Powered by Buttondown.
-            </a>
-          </p>
-        </form>
+        {{ newsletter::form() }}
 
         {#- Posts are sorted by date, newest first: `higher` is the older
             neighbour, `lower` the newer one. -#}

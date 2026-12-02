@@ -1964,6 +1964,12 @@ input {
   line-height: 1.45;
 }
 
+.start-page .embeddable-buttondown-form {
+  max-width: 46rem;
+  margin-top: 3rem;
+  scroll-margin-top: 2rem;
+}
+
 .start-more {
   padding-block: 1.5rem 3rem;
   color: var(--lc-ink-soft);
