@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/Blake_Dante_Hell_V.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
 ## Introduction

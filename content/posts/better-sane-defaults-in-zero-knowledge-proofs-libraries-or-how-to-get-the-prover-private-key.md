@@ -4,6 +4,9 @@ date = 2023-03-09
 path = "better-sane-defaults-in-zero-knowledge-proofs-libraries-or-how-to-get-the-prover-private-key"
 slug = "better-sane-defaults-in-zero-knowledge-proofs-libraries-or-how-to-get-the-prover-private-key"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Security"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Old_Amsterdam_-_Barend_Cornelis_Koekkoek.png"

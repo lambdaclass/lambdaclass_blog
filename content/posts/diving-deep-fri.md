@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Peter_Paul_Rubens_-_The_Fall_of_Phaeton_-Nation
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs", "lambdaworks"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
 ## Introduction

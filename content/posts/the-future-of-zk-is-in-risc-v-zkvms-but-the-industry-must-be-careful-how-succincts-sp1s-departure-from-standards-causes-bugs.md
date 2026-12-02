@@ -4,6 +4,9 @@ date = 2024-12-21
 path = "the-future-of-zk-is-in-risc-v-zkvms-but-the-industry-must-be-careful-how-succincts-sp1s-departure-from-standards-causes-bugs"
 slug = "the-future-of-zk-is-in-risc-v-zkvms-but-the-industry-must-be-careful-how-succincts-sp1s-departure-from-standards-causes-bugs"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Security"]
+
 [extra]
 feature_image = "/images/2025/12/Horace_Vernet_-_Italian_Brigands_Surprised_by_Papal_Troops_-_Walters_3754.jpg"
 authors = ["LambdaClass"]

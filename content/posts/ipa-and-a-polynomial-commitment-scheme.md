@@ -4,6 +4,9 @@ date = 2023-08-25
 path = "ipa-and-a-polynomial-commitment-scheme"
 slug = "ipa-and-a-polynomial-commitment-scheme"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Cryptography"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Robert_Arch_of_Titus.jpg"

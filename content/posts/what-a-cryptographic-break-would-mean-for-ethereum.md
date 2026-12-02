@@ -6,7 +6,7 @@ slug = "what-a-cryptographic-break-would-mean-for-ethereum"
 description = "In our previous post , we shared our takeaways from Devcon 8 and the Ethereum L1 R&D workshop, and why we believe Ethereum should aim for post-quantum readiness by the end of 2028. This post..."
 
 [taxonomies]
-tag = ["ethereum", "lean ethereum", "ethrex", "ethlambda"]
+tag = ["Ethereum", "ethrex", "ethlambda"]
 
 [extra]
 authors = ["LambdaClass"]

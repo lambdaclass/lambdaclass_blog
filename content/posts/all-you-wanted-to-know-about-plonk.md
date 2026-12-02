@@ -4,6 +4,9 @@ date = 2023-05-01
 path = "all-you-wanted-to-know-about-plonk"
 slug = "all-you-wanted-to-know-about-plonk"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Cryptography"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Pieter_Janszoon_Saenredam_Interior_of_the_Church_of_St_Bavo_in_Haarlem.jpg"

@@ -4,6 +4,9 @@ date = 2025-10-13
 path = "efficient-attention-explained-the-math-behind-linear-time-transformers"
 slug = "efficient-attention-explained-the-math-behind-linear-time-transformers"
 
+[taxonomies]
+tag = ["Machine Learning", "Math"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/the-astronomer.jpg"

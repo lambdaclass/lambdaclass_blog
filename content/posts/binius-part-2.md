@@ -4,6 +4,9 @@ date = 2024-01-05
 path = "binius-part-2"
 slug = "binius-part-2"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Math"]
+
 [extra]
 feature_image = "/images/2025/12/Hubert_Robert_-_L-E--cole_de_chirurgie_en_construction_-cropped-.jpg"
 authors = ["LambdaClass"]

@@ -4,6 +4,9 @@ date = 2024-01-11
 path = "sparkling-water-bootcamp"
 slug = "sparkling-water-bootcamp"
 
+[taxonomies]
+tag = ["Cryptography", "Zero-Knowledge Proofs"]
+
 [extra]
 feature_image = "/images/2025/12/The-Trojan-Women-Setting-Fire-to-Their-Fleet-Claude-Lorrain--Claude-Gelle--e-.jpg"
 authors = ["LambdaClass"]

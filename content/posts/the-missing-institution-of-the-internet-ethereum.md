@@ -4,6 +4,9 @@ date = 2025-12-02
 path = "the-missing-institution-of-the-internet-ethereum"
 slug = "the-missing-institution-of-the-internet-ethereum"
 
+[taxonomies]
+tag = ["Ethereum", "Finance"]
+
 [extra]
 feature_image = "/images/2025/12/152f1c30-8926-43b9-b5aa-6d4017aa3178.jpeg"
 authors = ["LambdaClass"]

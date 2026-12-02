@@ -4,6 +4,9 @@ date = 2025-08-26
 path = "multilinear-polynomials-survival-kit"
 slug = "multilinear-polynomials-survival-kit"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Math"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Muse--e_du_Louvre_Peintures_INV_3692_-_MR_1432.jpg"

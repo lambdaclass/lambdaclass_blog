@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.39.00---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Clojure", "Erlang", "Elixir", "Beam", "ClojErl"]
+tag = ["Functional Programming", "Erlang"]
 +++
 
 #### **An interview with its creator, Juan Facorro.**

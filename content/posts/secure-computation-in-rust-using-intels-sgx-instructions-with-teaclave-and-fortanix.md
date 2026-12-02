@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Queen_Victoria_at_the_Tomb_of_Napoleon-_24_Augu
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Rust", "security", "assembly", "cryptography", "sgx"]
+tag = ["Rust", "Security", "Programming Languages", "Cryptography"]
 +++
 
 If you have been following this blog you should already know that I am a distributed system and Rust zealot.   

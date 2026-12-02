@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Vaclav_Brozik_-_Volba.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Clojure", "Clojurescript", "React", "Holidayping"]
+tag = ["Functional Programming", "Programming Languages", "Erlang"]
 +++
 
 [Part I of this article](https://notamonadtutorial.com/holiday-ping-how-we-implemented-our-first-open-source-app-with-erlang-and-clojurescript-fad5b66fc325) discussed the motivation to build [HolidayPing](http://holidayping.lambdaclass.com) and the design and development process of the back end Erlang application. In this follow-up Facundo (the main dev) focuses on the user interface and what we learnt building it.

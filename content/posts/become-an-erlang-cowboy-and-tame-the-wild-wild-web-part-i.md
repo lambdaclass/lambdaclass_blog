@@ -5,6 +5,9 @@ path = "become-an-erlang-cowboy-and-tame-the-wild-wild-web-part-i"
 slug = "become-an-erlang-cowboy-and-tame-the-wild-wild-web-part-i"
 description = "Erlang: From zero to coding a commenting system"
 
+[taxonomies]
+tag = ["Erlang"]
+
 [extra]
 feature_image = "/images/2025/12/Alexander_cuts_the_Gordian_Knot.jpg"
 authors = ["LambdaClass"]

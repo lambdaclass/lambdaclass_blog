@@ -4,6 +4,9 @@ date = 2025-01-28
 path = "summary-on-rstar-math-showing-how-smaller-llms-can-outperform-bigger-ones-with-deep-thinking"
 slug = "summary-on-rstar-math-showing-how-smaller-llms-can-outperform-bigger-ones-with-deep-thinking"
 
+[taxonomies]
+tag = ["Machine Learning"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Saint_Jerome_Writing-Caravaggio_-1605-6-.jpg"

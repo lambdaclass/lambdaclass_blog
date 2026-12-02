@@ -4,6 +4,9 @@ date = 2024-03-25
 path = "proof-aggregation-techniques"
 slug = "proof-aggregation-techniques"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs"]
+
 [extra]
 feature_image = "/images/2025/12/Charlemagne-_empereur_d-Occident-_rec--oit_la_soumission_de_Wittekind-_785-_por_Ary_Scheffer.jpg"
 authors = ["LambdaClass"]

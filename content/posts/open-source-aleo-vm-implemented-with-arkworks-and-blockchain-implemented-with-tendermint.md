@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/Ani--bal_vencedor_que_por_primera_vez_mira_Ital
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Vm", "Distributed Systems"]
+tag = ["Programming Languages", "Distributed Systems"]
 +++
 
 ## Introduction

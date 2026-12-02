@@ -4,6 +4,9 @@ date = 2023-10-26
 path = "have-you-checked-your-sums"
 slug = "have-you-checked-your-sums"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Math"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Hubert_Robert_-_View_of_Ripetta_-_WGA19603.jpg"

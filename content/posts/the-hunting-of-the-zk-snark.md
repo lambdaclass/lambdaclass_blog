@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/An_Incident_in_the_story_of_Don_Quixote-_by_Rob
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
 ## Introduction

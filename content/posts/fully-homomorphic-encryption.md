@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Weeks_Edwin_Lord_A_Court_in_The_Alhambra_in_the
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Fully Homomorphic Encryption"]
+tag = ["Cryptography"]
 +++
 
 ## Introduction

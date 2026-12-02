@@ -4,6 +4,9 @@ date = 2025-05-29
 path = "supporting-science-lambdaclass-donates-to-the-argentine-astronomical-association"
 slug = "supporting-science-lambdaclass-donates-to-the-argentine-astronomical-association"
 
+[taxonomies]
+tag = ["Programming"]
+
 [extra]
 feature_image = "/images/2025/12/An_Algerian_Lady_Hawking.jpg"
 authors = ["LambdaClass"]

@@ -6,7 +6,7 @@ slug = "engineering-ethereums-speed-how-we-made-ethrex-20x-faster"
 description = "Over the past months, the ethrex team has been relentlessly focused on performance optimization. Through systematic profiling, targeted improvements, and architectural changes, we've achieved a 20x improvement in block execution throughput."
 
 [taxonomies]
-tag = ["ethereum", "ethrex", "performance"]
+tag = ["Ethereum", "ethrex", "Performance"]
 
 [extra]
 authors = ["LambdaClass"]

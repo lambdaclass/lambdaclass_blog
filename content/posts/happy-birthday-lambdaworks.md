@@ -4,6 +4,9 @@ date = 2024-01-30
 path = "happy-birthday-lambdaworks"
 slug = "happy-birthday-lambdaworks"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Cryptography"]
+
 [extra]
 feature_image = "/images/2025/12/Retour_de_Napoleon_d-_Isle_d-Elbe-_by_Charles_de_Steuben.jpg"
 authors = ["LambdaClass"]

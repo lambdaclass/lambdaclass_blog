@@ -4,6 +4,9 @@ date = 2024-09-24
 path = "lambdaworks-recap-and-updated-roadmap"
 slug = "lambdaworks-recap-and-updated-roadmap"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Cryptography"]
+
 [extra]
 feature_image = "/images/2025/12/Steuben_-_Bataille_de_Poitiers.png"
 authors = ["LambdaClass"]

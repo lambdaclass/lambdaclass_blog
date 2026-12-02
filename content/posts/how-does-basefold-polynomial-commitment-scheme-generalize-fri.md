@@ -4,6 +4,9 @@ date = 2024-02-09
 path = "how-does-basefold-polynomial-commitment-scheme-generalize-fri"
 slug = "how-does-basefold-polynomial-commitment-scheme-generalize-fri"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Math"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Psyche_aux_enfers.jpg"

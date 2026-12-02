@@ -4,6 +4,9 @@ date = 2023-09-27
 path = "lambdas-engineering-philosophy"
 slug = "lambdas-engineering-philosophy"
 
+[taxonomies]
+tag = ["Programming"]
+
 [extra]
 feature_image = "/images/2025/12/Last_Judgement_by_Michelangelo.jpg"
 authors = ["LambdaClass"]

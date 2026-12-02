@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/WATERHOUSE_-_Ulises_y_las_Sirenas_-National_Gal
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
 ## Introduction

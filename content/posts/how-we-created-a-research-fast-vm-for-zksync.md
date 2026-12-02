@@ -4,6 +4,9 @@ date = 2024-08-05
 path = "how-we-created-a-research-fast-vm-for-zksync"
 slug = "how-we-created-a-research-fast-vm-for-zksync"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Performance"]
+
 [extra]
 feature_image = "/images/2025/12/Horace_Vernet_-_The_Vesuvius_Erupting-_the_Artist_and_His_Father-_Carle_Vernet-_in_the_Foreground_-_2014.254_-_Museum_of_Fine_Arts.jpg"
 authors = ["LambdaClass"]

@@ -4,6 +4,9 @@ date = 2023-05-24
 path = "please-stop-drinking-the-rust-kool-aid"
 slug = "please-stop-drinking-the-rust-kool-aid"
 
+[taxonomies]
+tag = ["Rust", "Programming Languages"]
+
 [extra]
 feature_image = "/images/2025/12/The-Marriage-of-Alexander-the-Great-and-Roxane-of-Bactria.jpg"
 authors = ["LambdaClass"]

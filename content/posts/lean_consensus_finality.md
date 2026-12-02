@@ -10,7 +10,7 @@ feature_image = "/images/2026/lean_consensus_finality/_The_School_of_Athens__by_
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["lean ethereum", "ethlambda"]
+tag = ["Ethereum", "ethlambda"]
 +++
 
 In our [previous post](@/posts/ethlambda_fork_choice.md), we covered how ethlambda uses LMD-GHOST to answer the question *"which chain tip should I follow?"* We ended with an open question: how does the protocol decide when a tip reorg is no longer possible? Fork choice tells you where the chain is going, but it doesn't tell you when a block is **permanent**. 

@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/Sandys-_Frederick_-_Morgan_le_Fay.jpeg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["cryptography"]
+tag = ["Cryptography"]
 +++
 
 ## Introduction

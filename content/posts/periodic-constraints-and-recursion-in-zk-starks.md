@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Rudolf_Ritter_von_Alt_001.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
 As you might have already guessed we are studying all the literature and code available to become one of big players in the industry. We want to thank [Eli Ben-Sasson](https://twitter.com/EliBenSasson) and [Starkware](https://twitter.com/StarkWareLtd) for the amazing work they've been doing in the space and for helping us to learn all this. We also want to thank [Max Gillett](https://twitter.com/maxgillett) for the time he has invested in talking with us about all these things. They have been amazing with us and we hope we can continue learning a lot from them.

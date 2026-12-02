@@ -5,6 +5,9 @@ path = "languages-i-want-to-learn-and-use-this-2014"
 slug = "languages-i-want-to-learn-and-use-this-2014"
 description = "Take aim much higher than the mark"
 
+[taxonomies]
+tag = ["Programming Languages"]
+
 [extra]
 feature_image = "/images/2025/12/Edward_Burne-Jones.The_last_sleep_of_Arthur.jpg"
 authors = ["LambdaClass"]

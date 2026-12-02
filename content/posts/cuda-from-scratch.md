@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/Antoine_Caron_-_Augustus_and_the_Sibyl_-_WGA427
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Cuda"]
+tag = ["Performance"]
 +++
 
 # Practical CUDA

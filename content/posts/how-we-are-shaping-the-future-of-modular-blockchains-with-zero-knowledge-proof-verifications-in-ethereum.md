@@ -4,6 +4,9 @@ date = 2023-03-07
 path = "how-we-are-shaping-the-future-of-modular-blockchains-with-zero-knowledge-proof-verifications-in-ethereum"
 slug = "how-we-are-shaping-the-future-of-modular-blockchains-with-zero-knowledge-proof-verifications-in-ethereum"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Ethereum"]
+
 [extra]
 feature_image = "/images/2025/12/Peter_Paul_Rubens_-_Battle_of_the_Amazons.jpg"
 authors = ["LambdaClass"]

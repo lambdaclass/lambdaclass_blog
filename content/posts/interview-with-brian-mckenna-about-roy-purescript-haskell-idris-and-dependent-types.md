@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Discovery_of_Achilles_on_Skyros_by_Nicholas_Pou
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Functional Programming", "Programming", "JavaScript"]
+tag = ["Functional Programming", "Programming", "Programming Languages"]
 +++
 
 As promised in our [last interview](https://medium.com/this-is-not-a-monad-tutorial/eric-merritt-erlang-and-distributed-systems-expert-gives-his-views-on-beam-languages-hindley-a09b15f53a2f) for [This is not a Monad tutorial](https://medium.com/this-is-not-a-monad-tutorial) we interviewed [Brian McKenna](https://github.com/puffnfresh), creator of the [Roy](http://roy.brianmckenna.org/) programming language. In this interview Brian talks about Roy, its implementation, how it compares with Purescript, and also about dependent types and other interesting technologies like Morte and Unison. I highly recommend that you check [Brian’s blog](http://brianmckenna.org/blog/) after you finish reading this interview.

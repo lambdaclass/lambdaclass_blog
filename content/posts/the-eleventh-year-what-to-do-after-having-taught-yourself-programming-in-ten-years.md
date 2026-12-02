@@ -5,6 +5,9 @@ path = "the-eleventh-year-what-to-do-after-having-taught-yourself-programming-in
 slug = "the-eleventh-year-what-to-do-after-having-taught-yourself-programming-in-ten-years"
 description = "You have followed the “Teach Yourself Programming in Ten Years” advice. Now what?"
 
+[taxonomies]
+tag = ["Programming"]
+
 [extra]
 feature_image = "/images/2025/12/Poussin_-_Paysage_avec_saint_Jean_a--_Patmos_-_Chicago_Art_Institute.jpg"
 authors = ["LambdaClass"]

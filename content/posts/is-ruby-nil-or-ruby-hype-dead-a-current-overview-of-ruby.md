@@ -5,6 +5,9 @@ path = "is-ruby-nil-or-ruby-hype-dead-a-current-overview-of-ruby"
 slug = "is-ruby-nil-or-ruby-hype-dead-a-current-overview-of-ruby"
 description = "The main languages I’ve used this year"
 
+[taxonomies]
+tag = ["Programming Languages"]
+
 [extra]
 feature_image = "/images/2025/12/Sir_Horatio_Nelson_when_wounded_at_Teneriffe.jpg"
 authors = ["LambdaClass"]

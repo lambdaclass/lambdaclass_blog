@@ -4,6 +4,9 @@ date = 2025-06-12
 path = "the-fields-powering-binius"
 slug = "the-fields-powering-binius"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Math"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg"

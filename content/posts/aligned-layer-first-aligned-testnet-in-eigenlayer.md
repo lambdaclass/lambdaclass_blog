@@ -4,6 +4,9 @@ date = 2024-05-03
 path = "aligned-layer-first-aligned-testnet-in-eigenlayer"
 slug = "aligned-layer-first-aligned-testnet-in-eigenlayer"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Ethereum"]
+
 [extra]
 feature_image = "/images/2025/12/Baron_Franc--ois_Pascal_Simon_Ge--rard_-_Marius_Returning_to_Rome_-_Google_Art_Project.jpg"
 authors = ["LambdaClass"]

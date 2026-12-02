@@ -11,7 +11,7 @@ authors = ["LambdaClass"]
 math = true
 
 [taxonomies]
-tag = ["lean", "zero knowledge proofs"]
+tag = ["Formal Verification", "Zero-Knowledge Proofs"]
 +++
 
 Our experiments with Lean and formal verification continue to bear fruit. 

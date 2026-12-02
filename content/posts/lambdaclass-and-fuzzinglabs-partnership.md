@@ -4,6 +4,9 @@ date = 2023-01-04
 path = "lambdaclass-and-fuzzinglabs-partnership"
 slug = "lambdaclass-and-fuzzinglabs-partnership"
 
+[taxonomies]
+tag = ["Security"]
+
 [extra]
 feature_image = "/images/2025/12/AtaculdeNoapte.jpg"
 authors = ["LambdaClass"]

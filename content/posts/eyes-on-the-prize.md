@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Angelica_Kauffmann_-_Virgil_reading_the_---Aene
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
 # Introduction

@@ -4,6 +4,9 @@ date = 2023-09-02
 path = "dont-trust-verify-or-why-you-should-you-care-about-benchmarks"
 slug = "dont-trust-verify-or-why-you-should-you-care-about-benchmarks"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Performance"]
+
 [extra]
 feature_image = "/images/2025/12/The-Idolatry-of-King-Solomon.jpg"
 authors = ["LambdaClass"]

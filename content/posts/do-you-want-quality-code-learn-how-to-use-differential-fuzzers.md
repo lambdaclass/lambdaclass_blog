@@ -4,6 +4,9 @@ date = 2023-04-14
 path = "do-you-want-quality-code-learn-how-to-use-differential-fuzzers"
 slug = "do-you-want-quality-code-learn-how-to-use-differential-fuzzers"
 
+[taxonomies]
+tag = ["Security", "Programming"]
+
 [extra]
 feature_image = "/images/2025/12/-Hercules_and_Achelous-_by_Cornelis_Cornelisz._van_Haarlem-_1590.jpg"
 authors = ["LambdaClass"]

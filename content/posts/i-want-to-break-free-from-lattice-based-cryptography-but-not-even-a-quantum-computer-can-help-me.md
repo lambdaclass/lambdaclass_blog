@@ -4,6 +4,9 @@ date = 2023-04-18
 path = "i-want-to-break-free-from-lattice-based-cryptography-but-not-even-a-quantum-computer-can-help-me"
 slug = "i-want-to-break-free-from-lattice-based-cryptography-but-not-even-a-quantum-computer-can-help-me"
 
+[taxonomies]
+tag = ["Cryptography", "Post-Quantum"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Flinck-_Govert_-_Salomon_bidt_om_wijsheid_-_Paleis_op_de_Dam-_Amsterdam.jpg"

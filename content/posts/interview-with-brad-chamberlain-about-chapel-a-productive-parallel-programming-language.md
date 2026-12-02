@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Va--clav_Broz--i--k_-_Tu_felix_Austria_nube_-_2
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Programming", "Parallel Computing", "Programming Languages"]
+tag = ["Programming", "Performance", "Programming Languages"]
 +++
 
 As you might know, I am a big fan of concurrency, parallelism and distribution but I know almost nothing about high performance computing (HPC) so I decided to get out from my comfort area. This time I’ve interviewed Brad Chamberlain about [Chapel](https://github.com/chapel-lang/chapel), a productive parallel programming language.

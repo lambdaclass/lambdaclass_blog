@@ -6,7 +6,7 @@ slug = "ethereum-signature-schemes-explained-ecdsa-bls-xmss-and-post-quantum-lea
 description = "A complete guide to the mathematics, code, attacks, and future of cryptographic signatures in Ethereum."
 
 [taxonomies]
-tag = ["ecdsa", "bls signature", "ethereum", "post-quantum", "signature aggregation", "starks"]
+tag = ["Cryptography", "Ethereum", "Post-Quantum", "Zero-Knowledge Proofs"]
 
 [extra]
 authors = ["LambdaClass"]

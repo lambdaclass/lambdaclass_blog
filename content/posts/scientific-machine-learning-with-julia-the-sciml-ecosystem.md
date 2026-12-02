@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.41.30---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Julia", "Machine Learning", "Scientific Computing", "Programming", "Sciml"]
+tag = ["Julia", "Machine Learning", "Programming"]
 +++
 
 #### Interview with Chris Rackauckas

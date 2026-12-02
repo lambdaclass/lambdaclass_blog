@@ -6,7 +6,7 @@ slug = "the-last-mile-scaling-post-quantum-ethereum"
 description = "We began this series with the need to accelerate Ethereum's transition to stronger cryptography, in response to quantum computing and the possibility of AI-assisted mathematical breakthroughs..."
 
 [taxonomies]
-tag = ["ethereum", "lean ethereum", "ethrex", "ethlambda"]
+tag = ["Ethereum", "ethrex", "ethlambda"]
 
 [extra]
 authors = ["LambdaClass"]

@@ -4,6 +4,9 @@ date = 2025-06-06
 path = "our-succinct-explanation-of-jagged-polynomial-commitments"
 slug = "our-succinct-explanation-of-jagged-polynomial-commitments"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Math"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/La_ronda_de_noche-_por_Rembrandt_van_Rijn.jpg"

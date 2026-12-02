@@ -4,6 +4,9 @@ date = 2024-01-25
 path = "deep-dive-into-cairos-air-and-the-changes-we-had-to-do-in-lambdaworks-to-be-compatible-with-starknet-stone-prover"
 slug = "deep-dive-into-cairos-air-and-the-changes-we-had-to-do-in-lambdaworks-to-be-compatible-with-starknet-stone-prover"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Bonaparte_ante_la_Esfinge-_por_Jean-Le--on_Ge--ro--me.jpg"

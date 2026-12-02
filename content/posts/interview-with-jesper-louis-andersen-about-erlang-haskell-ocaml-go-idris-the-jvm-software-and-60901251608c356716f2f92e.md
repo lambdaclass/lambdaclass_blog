@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Anton_van_Dyck_-_Samson_and_Delilah_-_Google_Ar
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Functional Programming", "Erlang", "Java"]
+tag = ["Functional Programming", "Erlang", "Programming Languages"]
 +++
 
 ### Interview with Jesper Louis Andersen about Erlang, Haskell, OCaml, Go, Idris, the JVM, software and protocol design — PART II

@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Belisarius_by_Francois-Andre_Vincent.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
 ## Introduction

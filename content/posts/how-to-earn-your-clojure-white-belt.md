@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Louis_XIV_of_France.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Programming", "Clojure"]
+tag = ["Programming", "Functional Programming"]
 +++
 
 ![](/images/max/2000/1-uFlthCHz1YbmOvzhdVBrFw.jpeg)

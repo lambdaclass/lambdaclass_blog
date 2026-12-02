@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/Charles_Le_Brun_-_Entry_of_Alexander_into_Babyl
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
 ## Introduction

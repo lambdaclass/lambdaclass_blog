@@ -4,6 +4,9 @@ date = 2023-12-27
 path = "lambdaworks-as-a-drop-in-replacement-for-winterfell"
 slug = "lambdaworks-as-a-drop-in-replacement-for-winterfell"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Rust"]
+
 [extra]
 feature_image = "/images/2025/12/Hubert_Robert_-_The_Landing_Place_-_Art_Institute_of_Chicago_-_1787-88.jpg"
 authors = ["LambdaClass"]

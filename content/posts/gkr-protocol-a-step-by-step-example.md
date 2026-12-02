@@ -4,6 +4,9 @@ date = 2025-03-05
 path = "gkr-protocol-a-step-by-step-example"
 slug = "gkr-protocol-a-step-by-step-example"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Math"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/Battle_poitiers.jpg"

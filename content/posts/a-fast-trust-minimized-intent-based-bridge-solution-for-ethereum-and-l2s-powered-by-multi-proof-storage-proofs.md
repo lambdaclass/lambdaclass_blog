@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/F0087_Louvre_Gellee_port_au_soleil_couchant-_IN
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["ethereum", "zero knowledge proofs"]
+tag = ["Ethereum", "Zero-Knowledge Proofs"]
 +++
 
 **Authors:**[Roberto Catalan](https://twitter.com/thisisrj) and [Federico Carrone](https://twitter.com/federicocarrone)

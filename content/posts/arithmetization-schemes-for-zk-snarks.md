@@ -9,7 +9,7 @@ feature_image = "/images/2025/12/Siege-alesia-vercingetorix-jules-cesar.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["zero knowledge proofs"]
+tag = ["Zero-Knowledge Proofs"]
 +++
 
 ## Introduction

@@ -4,6 +4,9 @@ date = 2022-08-01
 path = "ethereum-development-made-easy-with-foundry"
 slug = "ethereum-development-made-easy-with-foundry"
 
+[taxonomies]
+tag = ["Ethereum", "Security"]
+
 [extra]
 feature_image = "/images/2025/12/Jason_and_Medea_-_John_William_Waterhouse.jpg"
 authors = ["LambdaClass"]

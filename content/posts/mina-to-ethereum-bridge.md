@@ -4,6 +4,9 @@ date = 2024-02-05
 path = "mina-to-ethereum-bridge"
 slug = "mina-to-ethereum-bridge"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Ethereum"]
+
 [extra]
 feature_image = "/images/2025/12/The-Death-of-Socrates-Jacques-Louis-David-.jpg"
 authors = ["LambdaClass"]

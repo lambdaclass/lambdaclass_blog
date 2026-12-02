@@ -4,6 +4,9 @@ date = 2023-07-30
 path = "first-lambda-ingo-zk-ctf-zk-challenges-using-lambdaworks"
 slug = "first-lambda-ingo-zk-ctf-zk-challenges-using-lambdaworks"
 
+[taxonomies]
+tag = ["Zero-Knowledge Proofs", "Security"]
+
 [extra]
 math = true
 feature_image = "/images/2025/12/The-Sculpture-Gallery-of-the-Felix-Meritis-Society.jpg"

@@ -6,7 +6,7 @@ slug = "introducing-ethlambda-a-lean-consensus-client-for-ethereums-next-era"
 description = "At LambdaClass we have been working on an Ethereum Lean Consensus client called ethlambda. As Ethereum prepares for its most ambitious consensus layer redesign since the Merge, client diversity will be more important than ever."
 
 [taxonomies]
-tag = ["ethereum", "ethlambda", "lean ethereum"]
+tag = ["Ethereum", "ethlambda"]
 
 [extra]
 authors = ["LambdaClass"]

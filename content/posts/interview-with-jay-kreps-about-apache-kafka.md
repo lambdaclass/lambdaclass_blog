@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/William_Bouguereau_-_Dante_and_Virgile_-_Google
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Development", "Big Data", "Analytics"]
+tag = ["Programming", "Distributed Systems", "Data Science"]
 +++
 
 ![](/images/max/2000/1-lRRJqrarJFi5TPtnBm_8hA.jpeg)

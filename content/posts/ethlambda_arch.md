@@ -6,7 +6,7 @@ slug = "building-a-minimalist-post-quantum-ethereum-client-ethlambdas-architectu
 description = "A deep dive into ethlambda's architecture: how our minimalist post-quantum Ethereum Lean Consensus client handles concurrency, cryptography, networking, and metrics."
 
 [taxonomies]
-tag = ["ethereum", "ethlambda", "lean ethereum", "post-quantum", "consensus", "quic", "xmss signature"]
+tag = ["Ethereum", "ethlambda", "Post-Quantum", "Distributed Systems", "Cryptography"]
 
 [extra]
 authors = ["LambdaClass"]

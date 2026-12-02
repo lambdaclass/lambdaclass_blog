@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Va--clavBROZ--I--K-Defenestrace.jpg"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Programming", "Soft Skills"]
+tag = ["Programming"]
 +++
 
 ![](/images/max/2000/1-Zn-cHY_cpFVxmhkIAwhYzw.png)A software company from another dimension
