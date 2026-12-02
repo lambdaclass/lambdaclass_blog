@@ -123,7 +123,8 @@
 
     <div class="post-content prose">
         {#- Long reads get a table of contents (headings come from Zola's page.toc). -#}
-        {% if page.reading_time and page.reading_time >= 12 and page.toc | length >= 3 %}
+        {% set minutes = page.extra.reading_time | default(value=page.reading_time) %}
+        {% if minutes and minutes >= 12 and page.toc | length >= 3 %}
         <nav class="post-toc" aria-label="Contents">
             <details{% if page.toc | length <= 12 %} open{% endif %}>
                 <summary class="eyebrow">Contents</summary>

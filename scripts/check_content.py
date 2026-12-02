@@ -5,7 +5,7 @@ be checked against the generated site:
     python3 scripts/check_content.py [public_dir]
 
 Fails (exit 1) on:
-  - LaTeX in a post that does not set `math = true` under [extra]
+  - LaTeX (a $...$ with a backslash, ^, _ or braces) in a post that does not set `math = true`
     (set `math = false` explicitly if the `$` signs are dollar amounts)
   - a `# ` heading in the post body (the template already renders the title as <h1>)
   - a post without tags
@@ -37,7 +37,8 @@ for path in sorted(glob.glob("content/posts/*.md")):
     prose = CODE.sub("", body)
 
     extra = fm.get("extra", {})
-    if "math" not in extra and len(LATEX.findall(prose)) >= 3:
+    tex = [m for m in LATEX.findall(prose) if re.search(r"[\\^_{}]", m)]
+    if "math" not in extra and tex:
         errors.append(f"{path}: contains LaTeX but [extra] has no `math = true` "
                       "(use `math = false` if the $ signs are prices)")
 
@@ -58,6 +59,11 @@ for path in sorted(glob.glob("content/posts/*.md")):
             target = os.path.join(PUBLIC, url.strip("/"))
             if not (os.path.isfile(target) or os.path.isfile(os.path.join(target, "index.html"))):
                 errors.append(f"{path}: broken internal link {url}")
+
+for scss in glob.glob("sass/**/*.scss", recursive=True):
+    for n, line in enumerate(open(scss, encoding="utf-8"), 1):
+        if any(ord(c) > 127 for c in line):
+            errors.append(f"{scss}:{n}: non-ASCII character (Sass then emits a BOM that breaks minification); Sass turns escapes back into the raw character, so use ASCII")
 
 for e in errors:
     print(f"::error::{e}")

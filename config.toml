@@ -24,8 +24,6 @@ external_links_target_blank = true
 external_links_no_follow = false
 external_links_no_referrer = false
 bottom_footnotes = true
-# Images in posts get loading="lazy" decoding="async"
-lazy_async_image = true
 
 [markdown.highlighting]
 enabled = true

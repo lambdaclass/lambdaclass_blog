@@ -8,8 +8,8 @@ dev:
 	nix develop --command zola serve
 
 minify:
-	nix develop --command sh -c 'find public -name "*.css" -exec lightningcss --minify {} -o {} \;'
-	nix develop --command sh -c 'find public -name "*.js" ! -name "*.min.js" -exec terser {} -o {} -c -m \;'
+	nix develop --command sh -c 'find public -name "*.css" -print0 | xargs -0 -I{} lightningcss --minify {} -o {}'
+	nix develop --command sh -c 'find public -name "*.js" ! -name "*.min.js" -print0 | xargs -0 -I{} terser {} -o {} -c -m'
 
 clean:
 	rm -rf public/

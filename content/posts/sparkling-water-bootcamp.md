@@ -8,6 +8,7 @@ slug = "sparkling-water-bootcamp"
 tag = ["Cryptography", "Zero-Knowledge Proofs"]
 
 [extra]
+math = true
 feature_image = "/images/2025/12/The-Trojan-Women-Setting-Fire-to-Their-Fleet-Claude-Lorrain--Claude-Gelle--e-.jpg"
 authors = ["LambdaClass"]
 +++
