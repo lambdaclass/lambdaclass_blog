@@ -14,7 +14,9 @@
 {{ d | truncate(length=150) }}{% if paginator and paginator.current_index > 1 %} Page {{ paginator.current_index }}.{% endif %}{%- endif -%}{% endblock %}
 
 {% block og_tags %}{%- set n = term.pages | length -%}{%- set s = n | pluralize -%}
-{{ seo::social(title=term.name ~ " - " ~ config.title, description=n ~ " LambdaClass article" ~ s ~ " about " ~ term.name ~ ".", url=current_url) }}{% endblock og_tags %}
+{%- set ed = load_data(path="data/editorial.toml") -%}{%- set hub = ed.topics | get(key=term.slug, default="") -%}
+{%- if hub -%}{%- set social_desc = hub.intro | truncate(length=200) -%}{%- else -%}{%- set social_desc = n ~ " LambdaClass article" ~ s ~ " about " ~ term.name ~ "." -%}{%- endif -%}
+{{ seo::social(title=term.name ~ " - " ~ config.title, description=social_desc, url=current_url) }}{% endblock og_tags %}
 {% block twitter_tags %}{% endblock twitter_tags %}
 
 {#- Topics with only one or two articles are thin pages; keep them out of the index but let crawlers follow their links. -#}
