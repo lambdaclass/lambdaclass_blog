@@ -35,3 +35,4 @@ static/processed_images/
 
 # Encoded WebP copies (scripts/webp_images.py)
 .cache/
+__pycache__/
