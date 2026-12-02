@@ -10,12 +10,13 @@
 
 {% block katex %}
 {% if page.extra.math %}
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-{#- KaTeX renders math from a deferred script, so its CSS need not block the first paint. -#}
-<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/katex@0.16.27/dist/katex.min.css" integrity="sha384-Pu5+C18nP5dwykLJOhd2U4Xen7rjScHN/qusop27hdd2drI+lL5KvX7YntvT8yew" crossorigin="anonymous">
-<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.27/dist/katex.min.css" integrity="sha384-Pu5+C18nP5dwykLJOhd2U4Xen7rjScHN/qusop27hdd2drI+lL5KvX7YntvT8yew" crossorigin="anonymous"></noscript>
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.27/dist/katex.min.js" integrity="sha384-2B8pfmZZ6JlVoScJm/5hQfNS2TI/6hPqDZInzzPc8oHpN5SgeNOf4LzREO6p5YtZ" crossorigin="anonymous"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.27/dist/contrib/auto-render.min.js" integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" crossorigin="anonymous"
+{#- KaTeX 0.16.27, self-hosted from static/katex (woff2 fonts only). Its CSS is only
+    needed once the deferred script renders math, so it does not block the first paint. -#}
+{% set katex_css = get_url(path="katex/katex.min.css", cachebust=true) %}
+<link rel="stylesheet" media="print" onload="this.media='all'" href="{{ katex_css }}">
+<noscript><link rel="stylesheet" href="{{ katex_css }}"></noscript>
+<script defer src="{{ get_url(path="katex/katex.min.js", cachebust=true) }}"></script>
+<script defer src="{{ get_url(path="katex/contrib/auto-render.min.js", cachebust=true) }}"
     onload="renderMathInElement(document.body, {
         delimiters: [
             {left: '$$', right: '$$', display: true},
