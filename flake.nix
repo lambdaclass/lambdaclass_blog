@@ -46,9 +46,9 @@
             python3 scripts/lazy_images.py public
             python3 scripts/llms_txt.py public
             # Minify CSS
-            find public -name "*.css" -exec lightningcss --minify {} -o {} \;
+            find public -name "*.css" -print0 | xargs -0 -I{} lightningcss --minify {} -o {}
             # Minify JS (excluding already minified files)
-            find public -name "*.js" ! -name "*.min.js" -exec terser {} -o {} -c -m \;
+            find public -name "*.js" ! -name "*.min.js" -print0 | xargs -0 -I{} terser {} -o {} -c -m
           '';
 
           installPhase = ''
