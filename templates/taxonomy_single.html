@@ -4,11 +4,14 @@
 
 {% block title %}{{ term.name }}{% if paginator and paginator.current_index > 1 %} - Page {{ paginator.current_index }}{% endif %} - {{ config.title }}{% endblock %}
 
-{% block description %}{%- set n = term.pages | length -%}
+{% block description %}{%- set ed = load_data(path="data/editorial.toml") -%}
+{%- set hub = ed.topics | get(key=term.slug, default="") -%}
+{%- if hub -%}{{ hub.intro | truncate(length=155) }}{% if paginator and paginator.current_index > 1 %} Page {{ paginator.current_index }}.{% endif %}{%- else -%}
+{%- set n = term.pages | length -%}
 {%- set recent = term.pages | slice(end=2) | map(attribute="title") | join(sep="; ") -%}
 {%- set s = n | pluralize -%}
 {%- set d = n ~ " LambdaClass article" ~ s ~ " about " ~ term.name ~ ": " ~ recent -%}
-{{ d | truncate(length=150) }}{% if paginator and paginator.current_index > 1 %} Page {{ paginator.current_index }}.{% endif %}{% endblock %}
+{{ d | truncate(length=150) }}{% if paginator and paginator.current_index > 1 %} Page {{ paginator.current_index }}.{% endif %}{%- endif -%}{% endblock %}
 
 {% block og_tags %}{%- set n = term.pages | length -%}{%- set s = n | pluralize -%}
 {{ seo::social(title=term.name ~ " - " ~ config.title, description=n ~ " LambdaClass article" ~ s ~ " about " ~ term.name ~ ".", url=current_url) }}{% endblock og_tags %}
@@ -22,8 +25,24 @@
     <header class="listing-head">
         <p class="eyebrow"><a href="{{ get_url(path="tag") }}/">Topics</a></p>
         <h1>{{ term.name }}</h1>
-        <p class="listing-dek">{{ term.pages | length }} article{% if term.pages | length != 1 %}s{% endif %}</p>
+        {%- set ed = load_data(path="data/editorial.toml") -%}
+        {%- set hub = ed.topics | get(key=term.slug, default="") -%}
+        {%- set first_page = not paginator or paginator.current_index == 1 -%}
+        {% if hub and first_page %}<p class="listing-dek hub-intro">{{ hub.intro }}</p>{% endif %}
+        <p class="meta">{{ term.pages | length }} article{% if term.pages | length != 1 %}s{% endif %}{% if hub %} &middot; <a href="{{ get_url(path="start-here") }}/">Reading paths</a>{% endif %}</p>
     </header>
+
+    {#- Flagship topics: a short "start with these" shelf, on page 1 only so pagination doesn't repeat it. -#}
+    {% if hub and first_page %}
+    <section class="hub-start" aria-labelledby="hub-start-heading">
+        <h2 id="hub-start-heading" class="eyebrow">Start with these</h2>
+        <ol class="hub-start-list">
+            {% for f in hub.start %}{% set p = get_page(path=f) %}
+            <li><a href="{{ p.permalink }}"><span class="hub-start-title">{{ p.title }}</span><span class="meta">{{ p.extra.reading_time | default(value=p.reading_time) }} min read</span></a></li>
+            {% endfor %}
+        </ol>
+    </section>
+    {% endif %}
 
     {% if paginator %}{% set pages = paginator.pages %}{% else %}{% set pages = term.pages %}{% endif %}
     <ul class="river">

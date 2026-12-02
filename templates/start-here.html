@@ -1,0 +1,41 @@
+{% import "macros/seo.html" as seo %}
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} - {{ config.title }}{% endblock %}
+{% block description %}{{ page.description }}{% endblock %}
+{% block canonical %}{{ page.permalink }}{% endblock %}
+{% block og_tags %}{{ seo::social(title=page.title ~ " - " ~ config.title, description=page.description, url=page.permalink) }}{% endblock og_tags %}
+{% block twitter_tags %}{% endblock twitter_tags %}
+
+{% block content %}
+{%- set ed = load_data(path="data/editorial.toml") -%}
+{%- set posts = get_section(path="posts/_index.md") -%}
+<section class="start-page wrap">
+    <header class="listing-head">
+        <h1>Start here</h1>
+        <p class="listing-dek">Over a decade of writing, {{ posts.pages | length }} articles. If you are new, these reading paths are the best way in: each one goes in order, from the foundations to our latest work.</p>
+    </header>
+
+    <ol class="paths">
+        {% for path in ed.paths %}
+        <li class="path">
+            <h2 class="path-title">{{ path.title }}</h2>
+            <p class="path-blurb">{{ path.blurb }}</p>
+            <ol class="path-posts">
+                {% for f in path.posts %}{% set p = get_page(path=f) %}
+                <li>
+                    <a href="{{ p.permalink }}" class="path-post">
+                        <span class="path-post-title">{{ p.title }}</span>
+                        <span class="path-post-dek">{{ seo::describe(page=p, length=150) }}</span>
+                        <span class="meta">{{ p.extra.reading_time | default(value=p.reading_time) }} min read</span>
+                    </a>
+                </li>
+                {% endfor %}
+            </ol>
+        </li>
+        {% endfor %}
+    </ol>
+
+    <p class="start-more">Or browse <a href="{{ get_url(path="tag") }}/">all topics</a> and <a href="{{ get_url(path="posts") }}/">every article</a>.</p>
+</section>
+{% endblock %}

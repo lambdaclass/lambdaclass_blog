@@ -1,0 +1,123 @@
+# Editorial data for the templates: topic hubs (taxonomy_single.html), reading paths
+# (start-here.html), series navigation and project cards (post.html).
+# Posts are referenced by their file under content/ so templates can use get_page.
+
+[topics."zero-knowledge-proofs"]
+intro = "Zero-knowledge proofs let anyone check that a computation was done correctly without redoing it. We build them in lambdaworks, our Rust library for SNARKs and STARKs, and write about the whole stack: from arithmetization and polynomial commitments to the research we implement, like Binius, circle STARKs and faster sumcheck."
+start = ["posts/the-hunting-of-the-zk-snark.md", "posts/all-you-wanted-to-know-about-plonk.md", "posts/how-to-code-fri-from-scratch.md", "posts/an-introduction-to-circle-starks.md"]
+
+[topics."ethereum"]
+intro = "LambdaClass builds Ethereum clients and the cryptography under them: ethrex, an execution client in Rust, and ethlambda, a consensus client for post-quantum Ethereum. These posts cover the protocol, our clients, and where we think the roadmap has to go."
+start = ["posts/how-lambdaclass-is-working-in-the-ethereum-roadmap.md", "posts/mission-2028-ethereums-cryptography-cant-wait-for-q-day.md", "posts/an-introduction-to-merkle-patricia-trie.md", "posts/ethereum-signature-schemes-explained-ecdsa-bls-xmss-and-post-quantum-leansig-with-rust-code-examples.md"]
+
+[topics."cryptography"]
+intro = "Cryptography explained for developers: the math you need, then how the primitives work and how to implement them. From RSA and elliptic curves to lattices, homomorphic encryption and the signature schemes Ethereum depends on."
+start = ["posts/math-survival-kit-for-developers.md", "posts/what-every-developer-needs-to-know-about-elliptic-curves.md", "posts/how-to-create-your-own-crappy-rsa-as-a-software-developer.md", "posts/symmetric-encryption.md"]
+
+[topics."ethrex"]
+intro = "ethrex is our Ethereum execution client: minimalist, modular and fast, written in Rust, and running both L1 and L2. These posts follow it from the first year to production, including how we made it 20x faster and how it syncs state."
+start = ["posts/celebrating-a-year-of-ethrex.md", "posts/ethrex_perf.md", "posts/ethrex_l2.md", "posts/six-months-of-ethrex-in-production.md"]
+
+[topics."ethlambda"]
+intro = "ethlambda is our minimalist Ethereum consensus client, built for post-quantum Ethereum and supporting both the Beacon Chain and Lean Chain. Start with why we built it, then its architecture."
+start = ["posts/ethlambda_2.md", "posts/ethlambda_arch.md", "posts/ethlambda-a-beacon-chain-client-for-post-quantum-ethereum.md"]
+
+[topics."post-quantum"]
+intro = "A large enough quantum computer would break the signatures and proofs Ethereum relies on today. This is our work on getting ready before that happens: the threat, the hash-based alternatives, and the engineering needed to switch a live network."
+start = ["posts/mission-2028-ethereums-cryptography-cant-wait-for-q-day.md", "posts/what-a-cryptographic-break-would-mean-for-ethereum.md", "posts/ethereum-signature-schemes-explained-ecdsa-bls-xmss-and-post-quantum-leansig-with-rust-code-examples.md", "posts/the-last-mile-scaling-post-quantum-ethereum.md"]
+
+[topics."rust"]
+intro = "We have written Rust since 2014. Most of what we build today is in it: Ethereum clients, cryptography libraries and actor frameworks. These posts cover the language, its tooling, and the projects we have built with it."
+start = ["posts/please-stop-drinking-the-rust-kool-aid.md", "posts/spawned_intro.md", "posts/benchmarking-and-analyzing-rust-performance-with-criterion-and-iai.md", "posts/what-is-property-based-testing.md"]
+
+[topics."formal-verification"]
+intro = "Proving software correct instead of only testing it. We use Lean 4 to verify cryptographic and zero-knowledge code; these posts are a practical introduction."
+start = ["posts/lean4zk.md", "posts/reading_lean_theorems.md", "posts/verified_code_optimization_in_lean.md"]
+
+[[paths]]
+title = "Zero-knowledge proofs from zero"
+blurb = "From the math you need to the proof systems in production today."
+posts = ["posts/math-survival-kit-for-developers.md", "posts/the-hunting-of-the-zk-snark.md", "posts/how-to-transform-code-into-arithmetic-circuits.md", "posts/all-you-wanted-to-know-about-plonk.md", "posts/how-to-code-fri-from-scratch.md", "posts/an-introduction-to-circle-starks.md", "posts/snarks-on-binary-fields-binius.md"]
+
+[[paths]]
+title = "Post-quantum Ethereum"
+blurb = "Why Ethereum's cryptography has to change, and how to change it on a live network."
+posts = ["posts/mission-2028-ethereums-cryptography-cant-wait-for-q-day.md", "posts/what-a-cryptographic-break-would-mean-for-ethereum.md", "posts/making-ethereum-ready-for-pqai-day.md", "posts/the-last-mile-scaling-post-quantum-ethereum.md", "posts/ethereum-signature-schemes-explained-ecdsa-bls-xmss-and-post-quantum-leansig-with-rust-code-examples.md", "posts/ethlambda-a-beacon-chain-client-for-post-quantum-ethereum.md"]
+
+[[paths]]
+title = "Building an Ethereum client"
+blurb = "ethrex, from its first year to running in production."
+posts = ["posts/celebrating-a-year-of-ethrex.md", "posts/ethrex_l2.md", "posts/ethrex_perf.md", "posts/ethrex_snap_sync.md", "posts/the-road-to-networking-stability.md", "posts/six-months-of-ethrex-in-production.md"]
+
+[[paths]]
+title = "Cryptography for developers"
+blurb = "The primitives behind everything else, explained with code."
+posts = ["posts/math-survival-kit-for-developers.md", "posts/what-every-developer-needs-to-know-about-elliptic-curves.md", "posts/how-to-create-your-own-crappy-rsa-as-a-software-developer.md", "posts/symmetric-encryption.md", "posts/message-authentication-codes.md", "posts/fully-homomorphic-encryption.md"]
+
+[[paths]]
+title = "Sumcheck and multilinear proofs"
+blurb = "The protocol at the heart of modern provers, and how we made it faster."
+posts = ["posts/multilinear-polynomials-survival-kit.md", "posts/gkr-protocol-a-step-by-step-example.md", "posts/gkr-protocol-implementation-deep-dive-into-the-code.md", "posts/optimizing-sumcheck.md", "posts/how-factoring-equality-polynomials-optimizes-sumcheck.md", "posts/speeding-up-sumcheck-an-in-depth-walkthrough-of-our-implementation.md"]
+
+[[paths]]
+title = "Formal verification with Lean 4"
+blurb = "Proving code correct, starting from zero."
+posts = ["posts/lean4zk.md", "posts/reading_lean_theorems.md", "posts/verified_code_optimization_in_lean.md"]
+
+[[series]]
+name = "SNARKs on binary fields: Binius"
+posts = ["posts/snarks-on-binary-fields-binius.md", "posts/binius-part-2.md"]
+
+[[series]]
+name = "The GKR protocol"
+posts = ["posts/gkr-protocol-a-step-by-step-example.md", "posts/gkr-protocol-implementation-deep-dive-into-the-code.md"]
+
+[[series]]
+name = "Speeding up sumcheck"
+posts = ["posts/optimizing-sumcheck.md", "posts/how-factoring-equality-polynomials-optimizes-sumcheck.md", "posts/speeding-up-sumcheck-an-in-depth-walkthrough-of-our-implementation.md"]
+
+[[series]]
+name = "PropAMM"
+posts = ["posts/propamms-pushing-ethereum-to-the-next-level-of-finance.md", "posts/lambdaclass-propamm-router-audited-version-now-live.md", "posts/announcing-propamm-factory.md", "posts/inside-the-propamm-routers-first-billion-dollars.md"]
+
+[[projects]]
+name = "ethrex"
+url = "https://github.com/lambdaclass/ethrex"
+tag = "ethrex"
+word = "ethrex"
+description = "Minimalist, modular and fast Ethereum execution client in Rust, for L1 and L2."
+
+[[projects]]
+name = "ethlambda"
+url = "https://github.com/lambdaclass/ethlambda"
+tag = "ethlambda"
+word = "ethlambda"
+description = "Minimalist Ethereum consensus client for the Beacon Chain and Lean Chain."
+
+[[projects]]
+name = "lambdaworks"
+url = "https://github.com/lambdaclass/lambdaworks"
+tag = ""
+word = "lambdaworks"
+description = "Rust library for finite fields, elliptic curves, and SNARK and STARK provers."
+
+[[projects]]
+name = "PropAMM"
+url = "https://github.com/lambdaclass/propamm"
+tag = "PropAMM"
+word = "propamm"
+description = "Permissionless RFQ protocol with preconfirmed execution."
+
+[[projects]]
+name = "spawned"
+url = "https://github.com/lambdaclass/spawned"
+tag = ""
+word = "spawned"
+description = "Erlang/OTP-style actors for Rust."
+
+[[projects]]
+name = "libssz"
+url = "https://github.com/lambdaclass/libssz"
+tag = ""
+word = "libssz"
+description = "Fast, zkVM-friendly SSZ library for Ethereum."

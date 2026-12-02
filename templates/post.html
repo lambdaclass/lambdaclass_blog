@@ -94,6 +94,12 @@
 
 {% block content %}
 <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+{%- set ed = load_data(path="data/editorial.toml") -%}
+{#- Is this post part of a series? (data/editorial.toml lists series by file) -#}
+{%- set_global series = "" -%}{%- set_global series_index = 0 -%}
+{%- for s in ed.series -%}
+    {%- for f in s.posts -%}{%- if f == page.relative_path -%}{%- set_global series = s -%}{%- set_global series_index = loop.index -%}{%- endif -%}{%- endfor -%}
+{%- endfor -%}
 <article class="post-article">
     <header class="post-header">
         {% if page.taxonomies.tag %}
@@ -113,6 +119,9 @@
             <span class="reading-time">{{ page.extra.reading_time | default(value=page.reading_time) }} min read</span>
             {% endif %}
         </p>
+        {% if series %}
+        <p class="meta series-note">Part {{ series_index }} of {{ series.posts | length }} in <a href="#series">{{ series.name }}</a></p>
+        {% endif %}
     </header>
 
     {% if page.extra.feature_image %}
@@ -144,6 +153,45 @@
     </div>
 
     <footer class="post-footer">
+        {% if series %}
+        <nav class="series-nav" id="series" aria-label="{{ series.name }} series">
+            <h2 class="eyebrow">Series: {{ series.name }}</h2>
+            <ol>
+                {% for f in series.posts %}{% set p = get_page(path=f) %}
+                <li{% if loop.index == series_index %} aria-current="page"{% endif %}>
+                    {% if loop.index == series_index %}<span>{{ p.title }}</span> <span class="meta">(you are here)</span>
+                    {% else %}<a href="{{ p.permalink }}">{{ p.title }}</a>{% endif %}
+                </li>
+                {% endfor %}
+            </ol>
+            {% if series_index < series.posts | length %}{% set next = get_page(path=series.posts | nth(n=series_index)) %}
+            <p class="series-next">Next in the series: <a href="{{ next.permalink }}">{{ next.title }} &rarr;</a></p>
+            {% endif %}
+        </nav>
+        {% endif %}
+
+        {#- Project cards: link the repositories this post is about. -#}
+        {%- set_global projects = [] -%}
+        {%- set title_lc = page.title | lower -%}
+        {%- set post_tags = page.taxonomies.tag | default(value=[]) -%}
+        {%- for pr in ed.projects -%}
+            {%- if pr.tag in post_tags or title_lc is containing(pr.word) -%}
+                {%- set_global projects = projects | concat(with=pr) -%}
+            {%- endif -%}
+        {%- endfor %}
+        {% if projects | length > 0 %}
+        <aside class="project-cards" aria-label="Projects in this article">
+            {% for pr in projects | slice(end=2) %}
+            <a class="project-card" href="{{ pr.url }}" target="_blank" rel="noopener">
+                <span class="eyebrow">Open source &middot; GitHub</span>
+                <span class="project-name">{{ pr.name }}</span>
+                <span class="project-desc">{{ pr.description }}</span>
+                <span class="project-cta">Star or contribute &rarr;</span>
+            </a>
+            {% endfor %}
+        </aside>
+        {% endif %}
+
         {% if page.taxonomies.tag %}
         <div class="post-tags-footer">
             <span class="eyebrow tags-label">Topics</span>

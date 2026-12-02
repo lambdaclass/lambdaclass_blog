@@ -87,6 +87,7 @@
             <nav class="nav-container wrap" aria-label="Main">
                 <a href="{{ get_url(path="/") }}" class="site-logo">LambdaClass <span class="logo-sub">Blog</span></a>
                 <div class="nav-links">
+                    <a href="{{ get_url(path="start-here") }}/" {% if current_path is defined and current_path is starting_with("/start-here") %}aria-current="page"{% endif %}>Start here</a>
                     <a href="{{ get_url(path="posts") }}/" {% if current_path is defined and current_path is starting_with("/posts") %}aria-current="page"{% endif %}>Articles</a>
                     <a href="{{ get_url(path="tag") }}/" {% if current_path is defined and current_path is starting_with("/tag/") %}aria-current="page"{% endif %}>Topics</a>
                     <a href="https://github.com/lambdaclass" target="_blank" rel="noopener">GitHub</a>
