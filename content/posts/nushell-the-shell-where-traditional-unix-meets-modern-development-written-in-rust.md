@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.10.37---PM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Programming Languages", "Math", "Programming", "Rust"]
+tag = ["Programming Languages", "Programming", "Rust"]
 +++
 
 #### We interviewed its creators

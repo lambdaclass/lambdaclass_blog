@@ -30,6 +30,9 @@ jobs:
       - name: Build with Zola
         run: nix develop --command zola build
 
+      - name: Lazy-load images (post-build)
+        run: python3 scripts/lazy_images.py public
+
       - name: Minify CSS
         run: nix develop --command sh -c 'find public -name "*.css" -print0 | xargs -0 -I{} lightningcss --minify {} -o {}'
 

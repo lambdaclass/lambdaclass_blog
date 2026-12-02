@@ -34,6 +34,58 @@ start = ["posts/please-stop-drinking-the-rust-kool-aid.md", "posts/spawned_intro
 intro = "Proving software correct instead of only testing it. We use Lean 4 to verify cryptographic and zero-knowledge code; these posts are a practical introduction."
 start = ["posts/lean4zk.md", "posts/reading_lean_theorems.md", "posts/verified_code_optimization_in_lean.md"]
 
+[topics."programming-languages"]
+intro = "We have always been language nerds. Interviews with the people who design programming languages, from Gleam and Austral to Pixie and Red, and our own work on compilers and virtual machines."
+start = ["posts/languages-i-want-to-learn-and-use-this-2014.md", "posts/austral.md", "posts/rebuilding-the-racket-compiler-with-chez-scheme.md", "posts/an-interview-with-the-creator-of-gleam-an-ml-like-language-for-the-erlang-vm-with-a-compiler.md"]
+
+[topics."programming"]
+intro = "How we work and how we think about building software: our engineering philosophy, testing, careers, and the craft beyond any single language."
+start = ["posts/lambdas-engineering-philosophy.md", "posts/the-eleventh-year-what-to-do-after-having-taught-yourself-programming-in-ten-years.md", "posts/do-you-want-quality-code-learn-how-to-use-differential-fuzzers.md", "posts/how-to-pretend-you-have-social-skills.md"]
+
+[topics."math"]
+intro = "The math behind cryptography, proof systems and machine learning, explained for developers: finite fields, polynomials, fast multiplication and information theory."
+start = ["posts/math-survival-kit-for-developers.md", "posts/multilinear-polynomials-survival-kit.md", "posts/weird-ways-to-multiply-really-fast-with-karatsuba-toom-cook-and-fourier.md", "posts/a-brief-introduction-to-the-beauty-of-information-theory.md"]
+
+[topics."functional-programming"]
+intro = "Clojure, Racket, Haskell, OCaml and the ML family: our writing on functional programming, including interviews with the people behind several of these languages."
+start = ["posts/how-to-earn-your-clojure-white-belt.md", "posts/a-pythonist-finds-a-new-home-at-clojure-land.md", "posts/rebuilding-the-racket-compiler-with-chez-scheme.md", "posts/interview-with-brian-mckenna-about-roy-purescript-haskell-idris-and-dependent-types.md"]
+
+[topics."erlang"]
+intro = "Erlang and the BEAM shaped how we think about reliable systems. Tutorials, interviews with the creators of languages that run on the BEAM, and spawned, our Erlang-style actor library for Rust."
+start = ["posts/become-an-erlang-cowboy-and-tame-the-wild-wild-web-part-i.md", "posts/interview-with-robert-virding-creator-lisp-flavored-erlang-an-alien-technology-masterpiece.md", "posts/lasp-a-little-further-down-the-erlang-rabbithole.md", "posts/spawned_intro.md"]
+
+[topics."distributed-systems"]
+intro = "Systems that span many machines: databases, message brokers, consensus and peer-to-peer networking. Interviews with the creators of Kafka, Dask and Noria, and our analysis of newer designs like Pod and Iroh."
+start = ["posts/interview-with-jay-kreps-about-apache-kafka.md", "posts/the-wisdom-of-iroh.md", "posts/why-we-believe-that-pod-an-optimal-latency-censorship-free-and-accountable-generalized-consensus-layer-is-a-groundbreaking-technology-for-blockchains-and-distributed-systems.md", "posts/ballista-a-distributed-compute-platform-made-with-rust-and-apache-arrow.md"]
+
+[topics."performance"]
+intro = "Making software fast, and measuring it honestly: benchmarking, GPU programming, and the optimizations behind our clients and provers, from a 20x faster ethrex to faster sumcheck."
+start = ["posts/dont-trust-verify-or-why-you-should-you-care-about-benchmarks.md", "posts/benchmarking-and-analyzing-rust-performance-with-criterion-and-iai.md", "posts/ethrex_perf.md", "posts/cuda-from-scratch.md"]
+
+[topics."machine-learning"]
+intro = "From probabilistic programming and scientific machine learning to large language models: the math of efficient attention, distributed training with Nous Research, and AI agents."
+start = ["posts/efficient-attention-explained-the-math-behind-linear-time-transformers.md", "posts/introducing-demo-decoupled-momentum-optimization-for-efficient-distributed-llm-training.md", "posts/summary-on-rstar-math-showing-how-smaller-llms-can-outperform-bigger-ones-with-deep-thinking.md", "posts/scientific-machine-learning-with-julia-the-sciml-ecosystem.md"]
+
+[topics."data-science"]
+intro = "Bayesian statistics, probabilistic programming and tools for working with data, including Data Science in Julia for Hackers, the free book we wrote."
+start = ["posts/how-we-wrote-a-hands-on-bayesian-data-science-book-in-6-months.md", "posts/interview-with-osvaldo-martin-about-bayesian-analysis-with-python.md", "posts/stumpy-unleashing-the-power-of-the-matrix-profile-for-time-series-analysis.md", "posts/interview-with-dasks-creator-scale-your-python-from-one-computer-to-a-thousand.md"]
+
+[topics."security"]
+intro = "Finding bugs before attackers do: responsible disclosures in zero-knowledge systems, fuzzing, audits and capture-the-flag challenges."
+start = ["posts/responsible-disclosure-of-an-exploit-in-succincts-sp1-zkvm-found-in-partnership-with-3mi-labs-and-aligned-which-arises-from-the-interaction-of-two-distinct-security-vulnerabilities.md", "posts/better-sane-defaults-in-zero-knowledge-proofs-libraries-or-how-to-get-the-prover-private-key.md", "posts/do-you-want-quality-code-learn-how-to-use-differential-fuzzers.md", "posts/first-lambda-ingo-zk-ctf-zk-challenges-using-lambdaworks.md"]
+
+[topics."julia"]
+intro = "Julia for scientific computing: GPUs, scientific machine learning, probabilistic programming and simulation, plus the book we wrote on Bayesian data science in Julia."
+start = ["posts/scientific-machine-learning-with-julia-the-sciml-ecosystem.md", "posts/julia-gpu.md", "posts/soss-probabilistic-programming-with-julia.md", "posts/how-we-wrote-a-hands-on-bayesian-data-science-book-in-6-months.md"]
+
+[topics."propamm"]
+intro = "PropAMM is our permissionless RFQ protocol with preconfirmed execution. Follow it from the idea to an audited router and its first billion dollars."
+start = ["posts/propamms-pushing-ethereum-to-the-next-level-of-finance.md", "posts/lambdaclass-propamm-router-audited-version-now-live.md", "posts/announcing-propamm-factory.md", "posts/inside-the-propamm-routers-first-billion-dollars.md"]
+
+[topics."finance"]
+intro = "Why we think Ethereum is becoming the financial backend of the world, and the economics and finance a software developer needs to follow that argument."
+start = ["posts/ethereum-is-the-new-financial-backend-of-the-world.md", "posts/the-missing-institution-of-the-internet-ethereum.md", "posts/lambda-crypto-doctrine.md", "posts/how-to-earn-your-macroeconomics-and-finance-white-belt-as-a-software-developer.md"]
+
 [[paths]]
 title = "Zero-knowledge proofs from zero"
 blurb = "From the math you need to the proof systems in production today."

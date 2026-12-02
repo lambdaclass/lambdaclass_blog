@@ -10,7 +10,7 @@ feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.37.29---AM.png"
 authors = ["LambdaClass"]
 
 [taxonomies]
-tag = ["Julia", "Functional Programming", "Erlang"]
+tag = ["Julia", "Machine Learning"]
 +++
 
 Today we're excited to bring you a first glance at the result of a major multi-year project by the Julia Computing team.
