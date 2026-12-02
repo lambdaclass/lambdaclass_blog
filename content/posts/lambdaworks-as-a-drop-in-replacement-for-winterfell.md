@@ -8,6 +8,7 @@ slug = "lambdaworks-as-a-drop-in-replacement-for-winterfell"
 tag = ["Zero-Knowledge Proofs", "Rust"]
 
 [extra]
+math = true
 feature_image = "/images/2025/12/Hubert_Robert_-_The_Landing_Place_-_Art_Institute_of_Chicago_-_1787-88.jpg"
 authors = ["LambdaClass"]
 +++

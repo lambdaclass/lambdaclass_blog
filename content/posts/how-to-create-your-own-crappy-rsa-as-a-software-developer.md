@@ -5,6 +5,7 @@ path = "how-to-create-your-own-crappy-rsa-as-a-software-developer"
 slug = "how-to-create-your-own-crappy-rsa-as-a-software-developer"
 
 [extra]
+math = true
 feature_image = "/images/2025/12/Entrada_de_Roger_de_Flor_en_Constantinopla_-Palacio_del_Senado_de_Espan--a-.jpg"
 authors = ["LambdaClass"]
 

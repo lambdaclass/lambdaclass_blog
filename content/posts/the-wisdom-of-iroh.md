@@ -103,4 +103,4 @@ References
 • <https://www.iroh.computer/proto/iroh-docs>  
 • <https://www.iroh.computer/proto/iroh-blobs>
 
-![](https://ssl.gstatic.com/ui/v1/icons/mail/images/cleardot.gif)
+

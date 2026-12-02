@@ -9,6 +9,8 @@ description = "Deep technical insights on cryptography, distributed systems, zer
 compile_sass = true
 build_search_index = true
 generate_feeds = true
+# Keep feeds small for readers (they were 5.7 MB with every post)
+feed_limit = 30
 feed_filenames = ["rss.xml", "atom.xml"]
 minify_html = true
 

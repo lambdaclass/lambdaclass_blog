@@ -5,6 +5,7 @@ path = "our-highly-subjective-view-on-the-history-of-zero-knowledge-proofs"
 slug = "our-highly-subjective-view-on-the-history-of-zero-knowledge-proofs"
 
 [extra]
+math = true
 feature_image = "/images/2025/12/La_bataille_d-Austerlitz._2_decembre_1805_-Franc--ois_Ge--rard-.jpg"
 authors = ["LambdaClass"]
 

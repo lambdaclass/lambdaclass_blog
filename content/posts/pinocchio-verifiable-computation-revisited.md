@@ -87,7 +87,7 @@ Understanding Pinocchio's protocol requires familiarity with key mathematical co
 
 ### 3.4 The protocol
 
-In the following section we present the protocol with some code snipets from the [implementation](link-here) we made using the Lambdaworks library.
+In the following section we present the protocol with some code snipets from the [implementation](https://github.com/lambdaclass/lambdaworks/tree/main/examples/pinocchio) we made using the Lambdaworks library.
 
 #### Setup
 

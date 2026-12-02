@@ -13,7 +13,7 @@ feature_image = "/images/2025/12/The-Sculpture-Gallery-of-the-Felix-Meritis-Soci
 authors = ["LambdaClass"]
 +++
 
-# Introduction
+## Introduction
 
 From July 14th to 16th, we organized, together with [Ingonyama](https://www.ingonyama.com/), the [first Lambda-Ingo ZK capture the flag](https://ctf.ingonyama.com/) (CTF), where more than 60 teams and 160 people participated. The CTF involved several challenges related to zero-knowledge proofs (using [Lambdaworks](https://github.com/lambdaclass/lambdaworks)) and fully-homomorphic encryption. We are thrilled with the whole experience, especially our second collaboration with Ingonyama and all the sponsors of the Lambda ZK week in Paris.
 
@@ -21,13 +21,13 @@ The challenges were meant as example exercises to learn how to use Lambdaworks (
 
 This post will present the challenges we submitted for the CTF and explain how they can be solved.
 
-# Plonk challenges
+## Plonk challenges
 
 There were two challenges related to Plonk and possible vulnerabilities: [frozen heart](https://blog.trailofbits.com/2022/04/18/the-frozen-heart-vulnerability-in-plonk/) and lack of blinding polynomials.
 
-## Obi-Wan's search
+### Obi-Wan's search
 
-### Challenge
+#### Challenge
 
 In his quest to stop the Sith's menace, Obi-Wan Kenobi finds a (Sith) holocron, giving a zero-knowledge proof of the existence of the Sith's galactic foundry (using galactic Plonk).
 
@@ -43,7 +43,7 @@ All the additional information is in this [repo](https://github.com/lambdaclass/
 
 FLAG FORMAT: XXXX........XXXX The flag consists of the x and h concatenated and written in hex (for example, x=0x123, h=0x789, the FLAG=123789)
 
-### Solution
+#### Solution
 
 The challenge is finding the witness variables $x$ and $h$, given the values $y$ and $b$. Usually, we could not get access to these values, given the zero-knowledge property the Plonk system has. However, in this case, there is one fault in the prover: there are no blinding polynomials, and we can exploit this vulnerability to recover the unknowns.
 
@@ -193,9 +193,9 @@ The solution for the coordinates is:
 
 The flag is the concatenation of the two: `FLAG: 2194826651b32ca1055614fc6e2f2de86eab941d2c55bd467268e9432904cca36659420aac29f8dc5e5bd0dd57283a58ab7a8ce4d1ca`
 
-## Loki's trapdoor
+### Loki's trapdoor
 
-### Challenge
+#### Challenge
 
 After successfully breaking into Loki's vault and getting access to some of his finest treasures and weapons, you spot a small trapdoor under a carpet.
 
@@ -211,7 +211,7 @@ Additional information is in this [repo](https://github.com/ingonyama-zk/ZKCTF-l
 
 FLAG FORMAT: ZKCTF{XXX...XXX}
 
-### Solution
+#### Solution
 
 This challenge exploits the frozen heart vulnerability, which arises when the Fiat-Shamir transformation is not implemented correctly. The main problem is that $(1,y)$ is not a point belonging to the BLS12-381 elliptic curve. If so, $y^2 = 1^3 + 4 = 5$ but $5$ is not a quadratic residue modulo the BLS12-381 prime. Therefore, the way to solve the challenge must be by creating a false proof.
 
@@ -292,9 +292,9 @@ Instead of taking random polynomials (steps (1) to (7)), the current solution ta
     
     
 
-# STARKs challenge
+## STARKs challenge
 
-## Challenge
+### Challenge
 
 Good morning hacker.
 
@@ -312,7 +312,7 @@ It's now up to you to take the flag. We wish you good luck.
 
 FLAG FORMAT: ZKCTF{XXX...XXX}
 
-## Solution
+### Solution
 
 The key point here is that the STARK prover does only one query, which makes the soundness error significant. This vulnerability was present in an early implementation of Lambdaworks (see this [PR](https://github.com/lambdaclass/starknet_stack_prover_lambdaworks/pull/66)) and was discovered by [Michael Carilli](https://github.com/mcarilli) (to whom we are really grateful).
 
@@ -753,6 +753,6 @@ Finally, round_4 is
 
 This way, we generate a proof that will always pass the out-of-domain point consistency check and will have a high probability of passing the low-degree test.
 
-# Summary
+## Summary
 
 This post covered the challenges we presented at the first Lambda-Ingo ZK CTF and their solutions. The challenges involved some common attacks on Plonk (frozen heart and lack of blinding polynomials) and FRI to generate fake proofs or recover information from the witnesses. We will be adding more exercises and case studies to the [Lambdaworks exercises repo](https://github.com/lambdaclass/lambdaworks_exercises/tree/main) so that anyone can learn how to build a proving system and some common pitfalls and vulnerabilities that may arise in their implementation. We would like to thank Ingonyama again for their fantastic work and all the sponsors at LambdaZK week in Paris. Stay tuned for more challenges on ZK!

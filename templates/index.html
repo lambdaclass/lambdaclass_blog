@@ -69,7 +69,7 @@
                 <p class="meta">
                     {% if lead.extra.authors %}<span>{{ lead.extra.authors | join(sep=", ") }}</span>{% endif %}
                     <time datetime="{{ lead.date }}">{{ lead.date | date(format="%B %-d, %Y") }}</time>
-                    {% if lead.reading_time %}<span>{{ lead.reading_time }} min read</span>{% endif %}
+                    {% if lead.reading_time %}<span>{{ lead.extra.reading_time | default(value=lead.reading_time) }} min read</span>{% endif %}
                 </p>
             </div>
         </article>
@@ -97,7 +97,7 @@
                     <p class="card-dek">{{ seo::describe(page=page, length=180) }}</p>
                     <p class="meta">
                         <time datetime="{{ page.date }}">{{ page.date | date(format="%b %-d, %Y") }}</time>
-                        {% if page.reading_time %}<span>{{ page.reading_time }} min read</span>{% endif %}
+                        {% if page.reading_time %}<span>{{ page.extra.reading_time | default(value=page.reading_time) }} min read</span>{% endif %}
                     </p>
                 </article>
             </li>

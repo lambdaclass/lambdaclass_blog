@@ -13,7 +13,7 @@ feature_image = "/images/2025/12/Pieter_Janszoon_Saenredam_Interior_of_the_Churc
 authors = ["LambdaClass"]
 +++
 
-## Introduction
+### Introduction
 
 Zero-knowledge proofs, also known as ZKPs, are becoming popular due to their numerous applications in delegating computations to untrusted servers and addressing scalability issues in decentralized ledgers. By using ZKPs, we can prove the validity of a given computation without revealing sensitive information, and the proof is short and quickly verifiable. STARKs (scalable transparent arguments of knowledge) and SNARKs (succinct non-interactive arguments of knowledge) are cryptographic primitives that allow us to transform computer programs into relations between polynomials and prove their correct execution, and have numerous applications in decentralized finances, governance, and computation. For more background on these topics, you can look at our previous posts on [STARKs](/lambdaworks-or-how-we-decided-to-created-our-zksnarks-library-and-a-stark-prover/) and [SNARKs](/the-hunting-of-the-zk-snark/).
 
@@ -21,7 +21,7 @@ Due to its efficiency and flexibility, PLONK is a popular cryptographic proving 
 
 The original paper can be found [here](https://eprint.iacr.org/2019/953.pdf)
 
-## Notation
+### Notation
 
 We will use the following notation throughout the article. If you are unfamiliar with some of these concepts, you can look at our [math survival kit](/math-survival-kit-for-developers/).
 
@@ -33,9 +33,9 @@ When interpolating at a domain $H = \\{h_0 , \dots , h_n \\} \subset \mathbb{F}$
 
 If $M$ is a matrix, then $M_{i,j}$ denotes the value at the row $i$ and column $j$.
 
-# The ideas and components
+## The ideas and components
 
-## Programs. Our toy example
+### Programs. Our toy example
 
 We'll use the following toy program throughout this post for better clarity.
     
@@ -68,11 +68,11 @@ This is pointless in our toy example because any verifier efficiently performs t
 
 Here there's no input aside from the prover's private input. As we mentioned, the output $h$ of the program is then part of the inputs to the verification algorithm, which, in this case, takes $(h, \pi)$.
 
-## PLONK Arithmetization
+### PLONK Arithmetization
 
 This process takes the circuit of a particular program and produces a set of mathematical tools that we can use to generate and verify proofs of execution. The final result will be a set of eight polynomials. To compute them, we first need to define two matrices. We call them the $Q$ matrix and the $V$ matrix. The polynomials and the matrices depend only on the program and not on any particular execution. So they can be computed once and used for every execution instance. To understand what they are helpful for, we need to start with _execution traces_.
 
-### Circuits and execution traces
+#### Circuits and execution traces
 
 See the program as a sequence of gates with a left operand, a right operand, and an output. The two most basic gates are multiplication and addition gates. In our example, one way to see our toy program is as a composition of three gates.
 
@@ -92,7 +92,7 @@ The last gate subtracts a constant value that is part of the program and is not 
 
 What we got is a valid execution trace. Not all matrices of that shape will be the trace of the execution of the program. The matrices $Q$ and $V$ will be the tools to distinguish between valid and invalid execution traces.
 
-### The $Q$ matrix
+#### The $Q$ matrix
 
 As we said, it only depends on the program itself and not on any particular evaluation. It has one row for each gate, and its columns are called $Q_L, Q_R, Q_O, Q_M, Q_C$. They encode the rows' gate type and are designed to satisfy the following.
 
@@ -157,7 +157,7 @@ C | 0 | 0 | -1 | 0
   
 As you might have already noticed, there are several ways to represent the same gate in some cases. We'll exploit this in a moment.
 
-### The $V$ matrix
+#### The $V$ matrix
 
 The claim in the previous section is not an "if and only if" statement because the following trace columns do satisfy the equations but do not correspond to a valid execution:
 
@@ -184,7 +184,7 @@ Here $0$ is the index of $e$, $1$ is the index of $x$, $2$ is the index of $u$, 
 
 So now, our malformed example does not pass the second check.
 
-### Custom gates
+#### Custom gates
 
 Our matrices are fine now, but they can be optimized. Let's do that to showcase this flexibility of PLONK and also reduce the size of our example.
 
@@ -212,7 +212,7 @@ $$ 2 \times 0 + 3 \times 1 + 2 \times 3 \times 1 + 8 \times (-1) + (-1) = 0$$
 
 Of course, we cannot always squash an entire program into a single gate.
 
-### Public inputs
+#### Public inputs
 
 Aside from the gates that execute the program operations, additional rows must be incorporated into these matrices. This is because the prover must demonstrate not only that she ran the program but also that she used the appropriate inputs. Furthermore, the proof must include an assertion of the output value. As a result, a few extra rows are necessary. In our case, these are the first two and the last one. The original one sits now in the third row.
 
@@ -270,7 +270,7 @@ We ended up with two matrices that depend only on the program, $Q$ and $V$, and 
         1. for all $i$ the following equality holds $$A_i Q_{Li} + B_i Q_{Ri} + A_i B_i Q_{Mi} + C_i Q_{Oi} + Q_{Ci} + PI_i = 0,$$
         2. for all $i,j,k,l$ such that $V_{i,j} = V_{k,l}$ we have $T_{i,j} = T_{k,l}$.
 
-### From matrices to polynomials
+#### From matrices to polynomials
 
 The previous section showed how the arithmetization process works in PLONK. For a program with $n$ public inputs and $m$ gates, we constructed two matrices $Q$ and $V$ of sizes $(n + m + 1) \times 5$ and $(n + m + 1) \times 3$ that satisfy the following. Let $N = n + m + 1.$
 
@@ -331,7 +331,7 @@ A | B | C
   
 Checking the equality of these sets can be reduced to polynomial equations. It is a very nice method that PLONK uses. To understand it better, let's start with a more straightforward case.
 
-#### Equality of sets
+##### Equality of sets
 
 Suppose we have two sets $A = \\{a_0, a_1 \\}$ $B = \\{b_0, b_1\\}$ of two field elements in $\mathbb{F}$. And we are interested in checking whether they are equal.
 
@@ -368,7 +368,7 @@ $$Z(\omega^0 ) = 1$$
 $$Z(X)f(X) = g(X)Z(\omega X)$$  
 for all $h\in H$, then with overwhelming probability the sets $A$ and $B$ are equal.
 
-#### Sets of tuples
+##### Sets of tuples
 
 In the previous section, we saw how to check whether two sets of field elements are equal using polynomial equations. To use it in our context, we need to extend it to groups of tuples of field elements. This is pretty straightforward.
 
@@ -394,7 +394,7 @@ $$Z(\omega^0 ) = 1$$
 $$Z(X)f(X) = g(X)Z(\omega X)$$  
 for all $h\in H$, then with overwhelming probability the sets $A$ and $B$ are equal.
 
-#### Going back to our case
+##### Going back to our case
 
 Recall we want to rephrase condition (b) in terms of polynomials. We have already seen that condition (b) is equivalent to $A$ and $B$ being equal, where  
 $$A = \\{((i,j), T_{i,j}): (i,j) \in I\\}$$  
@@ -428,7 +428,7 @@ $$\\{\eta^{3k + l}: (i,1) \in I, \sigma((i,1)) = (k,l)\\},$$
 $$\\{\eta^{3k + l}: (i,2) \in I, \sigma((i,2)) = (k,l)\\},$$  
 These will be useful during the protocol to work with such polynomials $Z$ and the above equations.
 
-#### A more compact form
+##### A more compact form
 
 The last fact is equivalent to the following. There's no new idea here, just a more compact form of the same thing that allows the polynomial $Z$ to be of degree at most $N$.
 
@@ -442,14 +442,14 @@ $$Z(d)f(d) = g(d)Z(\omega d),$$
 for all $h\in D$.  
 Then the sets $A = \\{((i,j), T_{i,j}): (i,j) \in I\\}$ and $B = \\{(\sigma((i,j)), T_{i,j}): (i,j) \in I\\}$ are equal with overwhelming probability.
 
-## Common preprocessed input
+### Common preprocessed input
 
 We have arrived at the eight polynomials we mentioned at the beginning:  
 $$q_L, q_R, q_M, q_O, q_C, S_{\sigma 1}, S_{\sigma 2}, S_{\sigma 3}.$$
 
 These are what's called the _common preprocessed input_.
 
-## Wrapping up the whole thing
+### Wrapping up the whole thing
 
 Let's wrap up what we have so far. We started with a program. It can be seen as a sequence of gates with left, right, and output values. That's called a circuit. From this, two matrices, $Q$, and $V$, can be computed to capture the gates logic.
 
@@ -485,11 +485,11 @@ This last step is not obvious. You can check the paper to see the proof. Anyway,
 
 Randomness is a delicate matter, and an essential part of the protocol is where it comes from, who chooses it, and when they choose it. We are now ready to jump into the protocol.
 
-## Protocol
+### Protocol
 
-## Details and tricks
+### Details and tricks
 
-### Polynomial commitment scheme
+#### Polynomial commitment scheme
 
 A polynomial commitment scheme (PCS) is a cryptographic tool that allows one party to commit to a polynomial and later prove some properties of that polynomial.  
 This commitment polynomial hides the original polynomial's coefficients and can be publicly shared without revealing any information about the original polynomial.  
@@ -505,7 +505,7 @@ It consists of a finite group $\mathbb{G}$ and the following algorithms:
 
 By changing the PCS, you can get different versions of PLONK, each with its advantages and disadvantages (such as shorter proofs, plausibly post-quantum secure, lack of trusted setup, etc).
 
-### Blindings
+#### Blindings
 
 As you will see in the protocol, the prover reveals the value taken by a bunch of the polynomials at a random $\zeta$. For the protocol to be _Honest Verifier Zero Knowledge_ , these polynomials must be _blinded_. This process makes the values of these polynomials at $\zeta$ seemingly random by forcing them to be of a certain degree. Here's how it works.
 
@@ -520,7 +520,7 @@ $$ a_{\text{blinded}} := (b_0 + b_1 X + \cdots + b_k X^k)z_H + a $$
 
 This does the job because $z_H(\omega^i)=0$ for all $i$. Therefore the added term vanishes at $H$ and leaves the values of $a$ at $H$ unchanged.
 
-### Linearization trick
+#### Linearization trick
 
 This is an optimization in PLONK to reduce the number of checks of the verifier.
 
@@ -534,12 +534,12 @@ As before, the prover sends $a(\zeta), b(\zeta)$ along with their opening proofs
 
 This is called the linearization trick. The polynomial $f$ is called the _linearization_ of $p$.
 
-## Setup
+### Setup
 
 There's a one-time setup phase to compute some values common to any execution and proof of the particular circuit. Precisely, the following commitments are calculated and published.  
 $$\left[ q_L \right] , \left[ q_R \right] , \left[ q_M \right] , \left[ q_O \right] , \left[ q_C \right] , \left[ S_{ \sigma 1} \right] , \left[ S_{ \sigma 2} \right] , \left[ S_{ \sigma 3} \right]$$
 
-## Proving algorithm
+### Proving algorithm
 
 Next, we describe the proving algorithm for a program of size $N$, that includes public input. Let $\omega$ be a primitive $N$-th root of unity. Let $H = \\{1, \omega, \omega^2, \dots, \omega^{N-1} \\}$. Define $Z_H := X^N - 1$.
 
@@ -547,7 +547,7 @@ Assume the eight polynomials of common preprocessed input are already given.
 
 The prover computes the trace matrix $T$ as described in the first sections. That means the first rows correspond to the public inputs. It should be a $N \times 3$ matrix.
 
-### Round 1
+#### Round 1
 
 Add to the transcript the following:  
 $$[S_{\sigma1}] , [S_{\sigma2}] , [S_{\sigma3} ] , [q_L] , [q_R] , [q_M] , [q_O] , [q_C]$$
@@ -564,7 +564,7 @@ $c := (b_5X + b_6)Z_H + c'$
 
 Compute $[a], [b], [c]$ and add them to the transcript.
 
-### Round 2
+#### Round 2
 
 Sample $\beta, \gamma$ from the transcript.
 
@@ -580,7 +580,7 @@ Sample random values $b_7, b_8, b_9$ and let $z = (b_7X^2 + b_8X + b_9)Z_H + z'$
 
 Compute $[z]$ and add it to the transcript.
 
-### Round 3
+#### Round 3
 
 Sample $\alpha$ from the transcript.
 
@@ -610,13 +610,13 @@ $$
 
 Compute $[t_{lo}] , [t_{mid} ] , [t_{hi} ]$ and add them to the transcript.
 
-### Round 4
+#### Round 4
 
 Sample $\zeta$ from the transcript.
 
 Compute $\bar a = a(\zeta), \bar b = b(\zeta), \bar c = c(\zeta), \bar s_{\sigma1} = S_{\sigma1}(\zeta), \bar s_{\sigma2} = S_{\sigma2}(\zeta), \bar z_\omega = z(\zeta\omega)$ and add them to the transcript.
 
-### Round 5
+#### Round 5
 
 Sample $\upsilon$ from the transcript.
 
@@ -648,21 +648,21 @@ Let $\pi_{\text{single}}$ be the opening proof at $\zeta\omega$ of the polynomia
 
 Compute $\bar p_{nc} := p_{nc}(\zeta)$ and $\bar t = t(\zeta)$.
 
-### Proof
+#### Proof
 
 The proof is:  
 $$[a], [b], [c], [z], [t_{lo}], [t_{mid}], [t_{hi}], \bar a, \bar b, \bar c, \bar s_{\sigma1}, \bar s_{\sigma 2}, \bar z_\omega, \pi_{\text{batch}}, \pi_{\text{single}}, \bar p_{nc}, \bar t$$
 
-## Verification algorithm
+### Verification algorithm
 
-### Transcript initialization
+#### Transcript initialization
 
 The first step is to initialize the transcript the same way the prover did, adding to it the following elements.  
 $$[S_{\sigma1} ], [S_{\sigma2} ], [S_{\sigma3} ], [q_L], [q_R], [q_M], [q_O], [q_C]$$
 
-### Extraction of values and commitments
+#### Extraction of values and commitments
 
-#### Challenges
+##### Challenges
 
 Firstly, the verifier needs to compute all the challenges. For that, he follows these steps:
 
@@ -675,13 +675,13 @@ Firstly, the verifier needs to compute all the challenges. For that, he follows 
         * Add $\bar a, \bar b, \bar c, \bar s_{\sigma 1}, \bar s_{\sigma 2}, \bar z_\omega$ to the transcript.
         * Sample a challenge $\upsilon$.
 
-#### Compute $pi(\zeta)$
+##### Compute $pi(\zeta)$
 
 Also, he needs to compute a few values of all these data. First, he computes the $PI$ matrix with the public inputs and outputs. He needs to compute $pi(\zeta)$, where $pi$ is the interpolation of $PI$ at the domain $H$. But he doesn't need to compute $pi$. He can instead compute $pi(\zeta)$ as  
 $$ \sum_{i=0}^n L_i(\zeta) PI_i,$$  
 where $n$ is the number of public inputs and $L_i$ is the Lagrange basis at the domain $H$.
 
-#### Compute claimed values $p(\zeta)$ and $t(\zeta)$
+##### Compute claimed values $p(\zeta)$ and $t(\zeta)$
 
 He computes $\bar p_{c} := pi(\zeta) + \alpha \bar z_\omega (\bar c + \gamma) (\bar a + \beta \bar s_{\sigma1} + \gamma) (\bar b + \beta \bar s_{\sigma2} + \gamma) - \alpha^2 L_1(\zeta)$
 
@@ -690,7 +690,7 @@ $$p(\zeta) = \bar p_{c} + \bar p_{nc}$$
 
 Concerning $t(\zeta)$, this is actually already $/bar t$.
 
-#### Compute $[t_{\text{partial}}]$ and $[p_{nc}]$
+##### Compute $[t_{\text{partial}}]$ and $[p_{nc}]$
 
 He computes these of the commitments in the proof as follows:  
 $$ [t_{\text{partial}}] = [t_{lo}] + \zeta^{N+2}[t_{mid}] + \zeta^{2(N+2)}[t_{hi}] $$
@@ -707,7 +707,7 @@ $$
 
 Then $[p_{nc}] = [p_{nc1}] + [p_{nc2}] + [p_{nc3}]$.
 
-#### Compute claimed value $f_{\text{batch}}(\zeta)$ and $[f_{\text{batch}}]$
+##### Compute claimed value $f_{\text{batch}}(\zeta)$ and $[f_{\text{batch}}]$
 
 Compute $f_{\text{batch}}(\zeta)$ as
 
@@ -719,7 +719,7 @@ $$
 Also, the commitment of the polynomial $f_{\text{batch}}$ is  
 $$\left[f_{\text{batch}}\right] = \left[ t_{\text{partial}} \right] +\upsilon [p_{nc}] + \upsilon^2 [a] + \upsilon^3 [b] + \upsilon^4 [c] + \upsilon^5 [S_{\sigma1}] + \upsilon^6 [S_{\sigma2}]$$
 
-### Proof check
+#### Proof check
 
 Now the verifier has all the necessary values to proceed with the checks.
 
@@ -730,6 +730,6 @@ That is, check that $\text{Verify}(\left[z\right] , \pi_{\text{single}}, \zeta\o
 
 If all checks pass, he outputs _Accept_. Otherwise, outputs _Reject_.
 
-## Summary
+### Summary
 
 In this post, we covered the working principles and protocol basics of PLONK, a commonly used ZK-SNARK. We saw how to transform the computation into a group of polynomial constraints over the elements of the computation trace. Then, we saw how to enforce these constraints and how to prove the correct wiring, using a permutation argument. In an upcoming post, we will be covering optimizations to the basic protocol, including custom gates, look-up tables, folding schemes and other commitment schemes.

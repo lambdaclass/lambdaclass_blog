@@ -8,6 +8,7 @@ slug = "comparing-stark-provers"
 tag = ["Zero-Knowledge Proofs", "Performance"]
 
 [extra]
+math = true
 feature_image = "/images/2025/12/Hubert_Robert_-_1773_-_Finding_of_the_Laocoon.jpg"
 authors = ["LambdaClass"]
 +++

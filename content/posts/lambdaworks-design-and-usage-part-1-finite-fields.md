@@ -8,6 +8,7 @@ slug = "lambdaworks-design-and-usage-part-1-finite-fields"
 tag = ["Cryptography", "Math", "Rust"]
 
 [extra]
+math = true
 feature_image = "/images/2025/12/Hubert_Robert_-_Studio_of_an_Antiquities_Restorer_in_Rome_-_Google_Art_Project_-cropped-.jpg"
 authors = ["LambdaClass"]
 +++

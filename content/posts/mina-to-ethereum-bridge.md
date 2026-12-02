@@ -8,6 +8,7 @@ slug = "mina-to-ethereum-bridge"
 tag = ["Zero-Knowledge Proofs", "Ethereum"]
 
 [extra]
+math = true
 feature_image = "/images/2025/12/The-Death-of-Socrates-Jacques-Louis-David-.jpg"
 authors = ["LambdaClass"]
 +++

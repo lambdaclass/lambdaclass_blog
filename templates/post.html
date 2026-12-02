@@ -64,7 +64,7 @@
       "author": [{% for a in page.extra.authors | default(value=["LambdaClass"]) %}{% if a == "LambdaClass" %}{"@id": {{ config.base_url ~ "/#organization" | json_encode | safe }}}{% else %}{"@type": "Person", "name": {{ a | json_encode | safe }}}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}],
       "publisher": {"@id": {{ config.base_url ~ "/#organization" | json_encode | safe }}},
       "keywords": {{ page.taxonomies.tag | default(value=[]) | join(sep=", ") | json_encode | safe }},
-      "wordCount": {{ page.word_count }},
+      "wordCount": {{ page.extra.word_count | default(value=page.word_count) }},
       "inLanguage": "en"
     },
     {
@@ -110,7 +110,7 @@
             {% endif %}
             <time datetime="{{ page.date }}">{{ page.date | date(format="%B %-d, %Y") }}</time>
             {% if page.reading_time %}
-            <span class="reading-time">{{ page.reading_time }} min read</span>
+            <span class="reading-time">{{ page.extra.reading_time | default(value=page.reading_time) }} min read</span>
             {% endif %}
         </p>
     </header>
@@ -184,7 +184,7 @@
                         <a href="{{ p.permalink }}" class="card-media" tabindex="-1" aria-hidden="true">{{ img::thumb(path=p.extra.feature_image) }}</a>
                         {% endif %}
                         <h3 class="card-title"><a href="{{ p.permalink }}">{{ p.title }}</a></h3>
-                        <p class="meta"><time datetime="{{ p.date }}">{{ p.date | date(format="%b %-d, %Y") }}</time>{% if p.reading_time %}<span>{{ p.reading_time }} min read</span>{% endif %}</p>
+                        <p class="meta"><time datetime="{{ p.date }}">{{ p.date | date(format="%b %-d, %Y") }}</time>{% if p.reading_time %}<span>{{ p.extra.reading_time | default(value=p.reading_time) }} min read</span>{% endif %}</p>
                     </article>
                 </li>
                 {% endfor %}

@@ -28,7 +28,7 @@ If you have long-living software, e.g., a web server, a blockchain node, or some
 For example, if you have a node receiving a request from the public, when you crash, you get your node off. That’s a vulnerability of your system.  
 Resiliency comes not only from the lone program processing traffic and data, but also from the surrounding system monitoring it and the state and error management within it. They key in this case is what happens when you hace unexpected failures.
 
-## Memory leaks
+### Memory leaks
 
 **Memory leaks** are a subtle bug that is difficult to see and address.
 
@@ -42,7 +42,7 @@ Many other situations can lead to a memory leak, such as functions running in as
 
 In a long-living program, many memory leaks can lead to a denial of service because the whole system can run out of memory.
 
-## Error handling and panic
+### Error handling and panic
 
 Rust has some tools for error handling, encoding the error value in the _Result_ enum. There are no _exceptions_ like in other languages. On the other side, Rust has the concept of panicking.
 
@@ -63,7 +63,7 @@ Sometimes panics are hidden in harmless operations, like accessing arrays by ind
 
 It’s worth mentioning that the std has functions to avoid panics in such operations. For example, the _get()_ accesses an element by index returning an Option value, not panicking.
 
-# Threads safety
+## Threads safety
 
 While Rust provides “ _Fearless concurrency_ ,” the language doesn’t guarantee there won’t be bugs or security issues derived from concurrency.
 
@@ -77,7 +77,7 @@ For example, we could have a channel expecting data that never comes, blocking i
 
 Quoting the Rustonomicon **Rust does not prevent general race conditions.** A typical race condition can occur when you check a system condition and then take action based on that condition. This is called **time-of-check to time-of-use** (TOC/TOU). Due to the interleaving of operations between threads, the state of the condition can change with the execution of another thread. So, the action taken by the first thread is invalid (in other words, you decide with _old information_).
 
-## Macros
+### Macros
 
 Rust has a powerful feature of macros. They can expand the possibilities of the language in some places the functionalities are too restrictive. For example, given that Rust has a strongly typed system, the arguments of a function are fixed in the quantity and its type. With macros, we can have a function-style invocation with a variadic quantity and type of arguments. `println!` is the perfect example of that.
 
@@ -85,7 +85,7 @@ A good characteristic of Rust macros is that they are hygienic. This means that 
 
 Having said that, the abuse of macros is harmful. First of all, macros make the compilation time slower. The worst part is that the bad practices about macros can lead to a hard comprehension of the code. In practice, they introduce new “keywords” to the language and a re-definition of some rules. The fact that you can receive multiple types in the same macros can be confusing for the reader of the code.
 
-## Unsafe
+### Unsafe
 
 `Unsafe` in Rust is the key that opens the door to non-checked memory and variables. One of the strengths of the language is the borrow checker and the restriction about how memory is used. `Unsafe` gives that power but also the responsibility to the programmer.
 
@@ -94,7 +94,7 @@ There are indeed some circumstances where there is no choice. In the case we hav
 The use of unsafe makes our code more vulnerable (e.g. accessing a non-checked memory position is always dangerous).  
 `Unsafe` blocks must be carefully audited.
 
-## Conclusion
+### Conclusion
 
 Engineering is not a science. Bugs can still occur even with the best practices in place. However, by using languages like Rust and being mindful of potential vulnerabilities like panic situations and concurrency issues, we can minimize the risks of these bugs causing harm to our systems.
 

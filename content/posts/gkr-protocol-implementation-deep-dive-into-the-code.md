@@ -382,7 +382,7 @@ This splitting is necessary because the sumcheck implementation expects a produc
 
 ### Implementation in the Codebase
 
-The logic for the sumcheck protocol is implemented in [`sumcheck.rs`](./src/sumcheck.rs). This file contains the functions used by both the prover and the verifier to perform the sumcheck rounds for each circuit layer.
+The logic for the sumcheck protocol is implemented in [`sumcheck.rs`](https://github.com/lambdaclass/lambdaworks/blob/main/crates/provers/gkr/src/sumcheck.rs). This file contains the functions used by both the prover and the verifier to perform the sumcheck rounds for each circuit layer.
 
 #### Prover: Step-by-step sumcheck proof generation:
 

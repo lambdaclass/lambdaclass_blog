@@ -8,6 +8,7 @@ slug = "why-we-believe-that-pod-an-optimal-latency-censorship-free-and-accountab
 tag = ["Distributed Systems", "Ethereum"]
 
 [extra]
+math = true
 feature_image = "/images/2025/12/Jean-Louis_Lefort_-_La_Sainte_Chapelle.png"
 authors = ["LambdaClass"]
 +++

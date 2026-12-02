@@ -8,6 +8,7 @@ slug = "how-to-use-the-consenyss-gnark-zero-knowledge-proof-library-and-disclosu
 tag = ["Zero-Knowledge Proofs", "Security"]
 
 [extra]
+math = true
 feature_image = "/images/2025/12/Bartholomeus_van_der_Helst-_Banquet_of_the_Amsterdam_Civic_Guard_in_Celebration_of_the_Peace_of_Mu--nster.jpg"
 authors = ["LambdaClass"]
 +++

@@ -6,7 +6,14 @@
 {% macro describe(page, length=160) -%}
 {%- if page.description -%}{{ page.description | truncate(length=length) }}
 {%- elif page.summary -%}{{ page.summary | striptags | trim | truncate(length=length) }}
-{%- elif page.content is containing("<p>") -%}{{ page.content | split(pat="<p>") | nth(n=1) | split(pat="</p>") | first | striptags | trim | truncate(length=length) }}
+{%- elif page.content is containing("<p>") -%}
+  {#- First paragraph that has text (some posts open with an image-only paragraph). -#}
+  {%- set_global d = "" -%}
+  {%- for chunk in page.content | split(pat="<p>") | slice(start=1, end=6) -%}
+    {%- if d == "" -%}{%- set_global d = chunk | split(pat="</p>") | first | striptags | trim -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if d == "" -%}{%- set_global d = page.content | striptags | trim -%}{%- endif -%}
+  {{ d | truncate(length=length) }}
 {%- else -%}{{ page.content | striptags | trim | truncate(length=length) }}
 {%- endif -%}
 {%- endmacro describe %}

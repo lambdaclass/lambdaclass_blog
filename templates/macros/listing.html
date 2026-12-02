@@ -11,7 +11,7 @@
         <p class="river-dek">{{ seo::describe(page=page, length=200) }}</p>
         <p class="meta">
             <time datetime="{{ page.date }}">{{ page.date | date(format="%B %-d, %Y") }}</time>
-            {% if page.reading_time %}<span>{{ page.reading_time }} min read</span>{% endif %}
+            {% if page.reading_time %}<span>{{ page.extra.reading_time | default(value=page.reading_time) }} min read</span>{% endif %}
         </p>
     </div>
     {% if page.extra.feature_image %}

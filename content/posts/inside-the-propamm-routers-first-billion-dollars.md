@@ -9,6 +9,9 @@ description = "In June, the PropAMM Router handled $154,288 across 375 swaps. We
 tag = ["Ethereum", "PropAMM"]
 
 [extra]
+# Inline charts and scripts inflate Zola's word count; these are the prose figures.
+reading_time = 11
+word_count = 2225
 authors = ["LambdaClass"]
 feature_image = "/images/2026/inside-the-propamm-routers-first-billion-dollars/Screenshot-2026-11-20-at-18.53.24.png"
 math = false

@@ -9,6 +9,9 @@ description = "In our previous post , we shared our takeaways from Devcon 8 and 
 tag = ["Ethereum", "ethrex", "ethlambda"]
 
 [extra]
+# Inline charts and scripts inflate Zola's word count; these are the prose figures.
+reading_time = 15
+word_count = 2906
 authors = ["LambdaClass"]
 feature_image = "/images/2026/what-a-cryptographic-break-would-mean-for-ethereum/Noah---s-Ark-series-for-Prince-Archbishop-Wolf-Dietrich-von-Raitenau_-The-Flood.jpg"
 math = false
