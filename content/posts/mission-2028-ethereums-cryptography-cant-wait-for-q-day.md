@@ -32,6 +32,9 @@ style="margin:1.5em 0;padding-left:1em;border-left:2px solid currentColor;font-s
 <li>
 <a href="../making-ethereum-ready-for-pqai-day/">Making Ethereum ready for PQAI Day</a>
 </li>
+<li>
+<a href="../the-last-mile-scaling-post-quantum-ethereum/">The last mile: scaling post-quantum Ethereum</a>
+</li>
 </ol>
 </nav>
 

@@ -33,6 +33,9 @@ style="margin:1.5em 0;padding-left:1em;border-left:2px solid currentColor;font-s
 <li>
 <a href="../making-ethereum-ready-for-pqai-day/">Making Ethereum ready for PQAI Day</a>
 </li>
+<li>
+<a href="../the-last-mile-scaling-post-quantum-ethereum/">The last mile: scaling post-quantum Ethereum</a>
+</li>
 </ol>
 </nav>
 <p>In our <a href="../mission-2028-ethereums-cryptography-cant-wait-for-q-day/">previous post</a>, we shared our takeaways from Devcon 8 and the Ethereum L1 R&amp;D workshop, and why we believe Ethereum should aim for post-quantum readiness by the end of 2028.</p>

@@ -33,6 +33,9 @@ style="margin:1.5em 0;padding-left:1em;border-left:2px solid currentColor;font-s
 <strong><a href="../making-ethereum-ready-for-pqai-day/" aria-current="page">Making Ethereum ready for PQAI Day</a></strong>
 <em>— You are here</em>
 </li>
+<li>
+<a href="../the-last-mile-scaling-post-quantum-ethereum/">The last mile: scaling post-quantum Ethereum</a>
+</li>
 </ol>
 </nav>
 <p>In <a href="../mission-2028-ethereums-cryptography-cant-wait-for-q-day/">Mission 2028</a>, we argued that Ethereum needs to accelerate its transition to stronger cryptography. In <a href="../what-a-cryptographic-break-would-mean-for-ethereum/">our second post</a>, we examined what could break across accounts, applications, consensus and data availability. This post turns to preparation: what can begin now, what requires a protocol upgrade, and what users and operators need to do once those changes arrive.</p>

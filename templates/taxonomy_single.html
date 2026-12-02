@@ -18,6 +18,7 @@
 {%- if hub -%}{%- set social_desc = hub.intro | truncate(length=200) -%}{%- else -%}{%- set social_desc = n ~ " LambdaClass article" ~ s ~ " about " ~ term.name ~ "." -%}{%- endif -%}
 {{ seo::social(title=term.name ~ " - " ~ config.title, description=social_desc, url=current_url) }}{% endblock og_tags %}
 {% block twitter_tags %}{% endblock twitter_tags %}
+{% block head_extra %}<link rel="alternate" type="application/rss+xml" title="{{ term.name }} - {{ config.title }}" href="{{ term.permalink }}rss.xml">{% endblock head_extra %}
 
 {#- Topics with only one or two articles are thin pages; keep them out of the index but let crawlers follow their links. -#}
 {% block robots %}{% if term.pages | length < 3 %}<meta name="robots" content="noindex, follow">{% endif %}{% endblock %}

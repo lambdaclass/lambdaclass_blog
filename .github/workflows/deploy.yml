@@ -43,6 +43,9 @@ jobs:
       - name: Lazy-load images (post-build)
         run: python3 scripts/lazy_images.py public
 
+      - name: Write llms.txt (post-build)
+        run: python3 scripts/llms_txt.py public
+
       - name: Minify CSS
         run: nix develop --command sh -c 'find public -name "*.css" -print0 | xargs -0 -I{} lightningcss --minify {} -o {}'
 

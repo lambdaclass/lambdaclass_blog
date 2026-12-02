@@ -2082,3 +2082,80 @@ input {
   font-weight: 600;
   color: var(--lc-link, var(--lc-ink));
 }
+
+// --------------------------------------------
+// Print and Save as PDF: the article on white paper, without site chrome.
+// --------------------------------------------
+@media print {
+  @page {
+    margin: 1.8cm 1.6cm;
+  }
+
+  :root,
+  :root[data-theme] {
+    @include light-colors;
+
+    --lc-bg: #ffffff;
+    --lc-bg-raised: #f4f5f4;
+    --lc-ink: #000000;
+    --lc-ink-soft: #222222;
+    --lc-meta: #555555;
+    --lc-link: #0b6b47;
+    --lc-gutter: 0px;
+  }
+
+  .site-header,
+  .site-footer,
+  .back-to-top,
+  .reading-progress,
+  .search-modal,
+  .post-toc,
+  .copy-code,
+  .embeddable-buttondown-form,
+  .project-cards,
+  .related,
+  .post-tags-footer,
+  .post-navigation {
+    display: none !important;
+  }
+
+  .prose {
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+
+  .post-hero-image img {
+    max-height: 8cm;
+    width: auto;
+  }
+
+  // Code keeps its dark background: the highlighter's colours are light.
+  pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  pre,
+  figure,
+  img,
+  table,
+  .katex-display {
+    break-inside: avoid;
+  }
+
+  h2,
+  h3,
+  h4 {
+    break-after: avoid;
+  }
+
+  // Paper has no hover: print where external links in the text go.
+  .prose a[href^="http"]:where(:not([class]))::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    color: var(--lc-meta);
+    overflow-wrap: anywhere;
+  }
+}

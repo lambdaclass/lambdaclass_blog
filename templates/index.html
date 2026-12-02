@@ -5,6 +5,11 @@
 {% block title %}{{ config.title }} - Technical Insights{% endblock %}
 
 {% block head_extra %}
+{%- set lead_section = get_section(path="posts/_index.md") -%}
+{%- set lead_page = lead_section.pages | first -%}
+{%- if lead_page and lead_page.extra.feature_image %}
+{{ img::preload(path=lead_page.extra.feature_image, sizes="(max-width: 900px) 100vw, 55vw") }}
+{%- endif %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

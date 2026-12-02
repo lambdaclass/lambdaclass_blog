@@ -42,6 +42,8 @@
     <link rel="icon" type="image/png" sizes="16x16" href="{{ get_url(path="favicon-16x16.png") }}">
     <link rel="apple-touch-icon" href="{{ get_url(path="apple-touch-icon.png") }}">
 
+    <meta name="theme-color" id="theme-color" content="#0a0b0b">
+
     <!-- Apply theme before first paint to avoid a flash: saved choice, else OS preference -->
     <script>
         (function () {
@@ -66,6 +68,14 @@
                 } catch (e) {}
                 if (!saved) applySystemTheme();
             });
+        })();
+            // Browser chrome (mobile address bar) follows the page theme, including the toggle.
+        (function () {
+            const meta = document.getElementById('theme-color');
+            const root = document.documentElement;
+            const sync = () => { meta.content = root.getAttribute('data-theme') === 'light' ? '#ffffff' : '#0a0b0b'; };
+            sync();
+            new MutationObserver(sync).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
         })();
     </script>
 
@@ -275,7 +285,10 @@
             return searchLoading;
         }
 
+        let searchOpener = null;
+
         function openSearch() {
+            searchOpener = document.activeElement;
             loadSearch();
             searchModal.classList.add('active');
             searchInput.focus();
@@ -287,7 +300,25 @@
             searchInput.value = '';
             searchResults.innerHTML = '<div class="search-hint">Type to search articles</div>';
             document.body.style.overflow = '';
+            if (searchOpener && searchOpener.focus) searchOpener.focus();
+            searchOpener = null;
         }
+
+        // Arrow keys move between the input and the results; Enter in the input opens the first result.
+        searchModal.addEventListener('keydown', (e) => {
+            const items = [...searchResults.querySelectorAll('.search-result-item')];
+            const at = items.indexOf(document.activeElement);
+            if (e.key === 'ArrowDown' && items.length) {
+                e.preventDefault();
+                items[Math.min(at + 1, items.length - 1)].focus();
+            } else if (e.key === 'ArrowUp' && at !== -1) {
+                e.preventDefault();
+                (at === 0 ? searchInput : items[at - 1]).focus();
+            } else if (e.key === 'Enter' && document.activeElement === searchInput && items.length) {
+                e.preventDefault();
+                items[0].click();
+            }
+        });
 
         searchToggle.addEventListener('click', openSearch);
         searchOverlay.addEventListener('click', closeSearch);
