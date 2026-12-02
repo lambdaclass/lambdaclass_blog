@@ -2,6 +2,7 @@
 
 build:
 	nix develop --command zola build
+	nix develop --command python3 scripts/webp_images.py public
 	python3 scripts/lazy_images.py public
 	$(MAKE) minify
 

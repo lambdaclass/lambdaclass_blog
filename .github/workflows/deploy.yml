@@ -30,6 +30,16 @@ jobs:
       - name: Build with Zola
         run: nix develop --command zola build
 
+      - name: Restore WebP cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/webp
+          key: webp-${{ hashFiles('static/images/**') }}
+          restore-keys: webp-
+
+      - name: Serve article images as WebP (post-build)
+        run: nix develop --command python3 scripts/webp_images.py public
+
       - name: Lazy-load images (post-build)
         run: python3 scripts/lazy_images.py public
 

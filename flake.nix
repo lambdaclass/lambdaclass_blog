@@ -17,6 +17,8 @@
             zola
             lightningcss
             nodePackages.terser
+            libwebp
+            python3
           ];
 
           shellHook = ''

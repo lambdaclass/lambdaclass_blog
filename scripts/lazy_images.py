@@ -14,7 +14,7 @@ import re
 import struct
 import sys
 
-PUBLIC = sys.argv[1] if len(sys.argv) > 1 else "public"
+PUBLIC = "public"
 STATIC = "static"
 SITE = "https://blog.lambdaclass.com"
 IMG = re.compile(r"<img\b[^>]*>", re.I)
@@ -94,12 +94,19 @@ def fix(tag):
     return tag[:end].rstrip() + " " + " ".join(add) + tag[end:]
 
 
-pages = changed = 0
-for html in glob.glob(os.path.join(PUBLIC, "**", "*.html"), recursive=True):
-    text = open(html, encoding="utf-8").read()
-    new = IMG.sub(lambda m: fix(m.group(0)), text)
-    pages += 1
-    if new != text:
-        changed += 1
-        open(html, "w", encoding="utf-8").write(new)
-print(f"lazy_images: updated {changed} of {pages} pages")
+def main():
+    global PUBLIC
+    PUBLIC = sys.argv[1] if len(sys.argv) > 1 else "public"
+    pages = changed = 0
+    for html in glob.glob(os.path.join(PUBLIC, "**", "*.html"), recursive=True):
+        text = open(html, encoding="utf-8").read()
+        new = IMG.sub(lambda m: fix(m.group(0)), text)
+        pages += 1
+        if new != text:
+            changed += 1
+            open(html, "w", encoding="utf-8").write(new)
+    print(f"lazy_images: updated {changed} of {pages} pages")
+
+
+if __name__ == "__main__":
+    main()

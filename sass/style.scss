@@ -172,6 +172,12 @@ img {
   display: block;
 }
 
+// WebP wrappers added by scripts/webp_images.py: lay the <img> out as if
+// the <picture> were not there.
+picture {
+  display: contents;
+}
+
 button {
   font-family: inherit;
   color: inherit;
@@ -1118,11 +1124,12 @@ input {
     margin-top: 1em;
   }
 
-  > :where(p:has(> img:only-child), figure) {
+  > :where(p:has(> :is(img, picture):only-child), figure) {
     margin-block: 2em;
   }
 
-  > :where(p, figure) > img {
+  > :where(p, figure) > img,
+  > :where(p, figure) > picture > img {
     margin-inline: auto;
   }
 
@@ -1229,7 +1236,7 @@ input {
   // max-width, hence the explicit width and the [class] specificity.
   --lc-breakout-width: min(var(--lc-breakout), 100vw - 2 * var(--lc-gutter));
 
-  > :where(pre, figure, p:has(> img:only-child)),
+  > :where(pre, figure, p:has(> :is(img, picture):only-child)),
   > table,
   > :is(figure, div, table)[class] {
     width: var(--lc-breakout-width);
