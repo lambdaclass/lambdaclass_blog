@@ -65,7 +65,7 @@ jobs:
 
           # Verify all local images in posts added/modified in this PR
           base_ref = os.environ.get("GITHUB_BASE_REF", "main")
-          subprocess.run(["git", "fetch", "--depth=1", "origin", base_ref], check=False)
+          subprocess.run(["git", "fetch", "origin", base_ref], check=False)  # no --depth: the ... diff needs the merge base
           diff = subprocess.check_output(
               ["git", "diff", "--name-only", f"origin/{base_ref}...HEAD"], text=True
           ).splitlines()

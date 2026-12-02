@@ -1,3 +1,4 @@
+{%- import "macros/seo.html" as seo -%}
 <?xml version="1.0" encoding="UTF-8"?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
     <channel>
@@ -27,8 +28,8 @@
               {{ page.extra.authors | join(sep=", ") }}
             {%- elif page.authors -%}
               {{ page.authors[0] }}
-            {%- elif config.extra.author -%}
-              {{ config.extra.author }}
+            {%- elif config.author -%}
+              {{ config.author }}
             {%- else -%}
               {{ config.title }}
             {%- endif -%}
@@ -36,7 +37,7 @@
           <link>{{ page.permalink | escape_xml | safe }}</link>
           <guid>{{ page.permalink | escape_xml | safe }}</guid>
           {#- Short plain-text summary: the front matter description (required for new posts), else the start of the post. Used by Buttondown as item.description for the email excerpt. -#}
-          <description>{% if page.description %}{{ page.description }}{% else %}{{ page.content | striptags | truncate(length=300) }}{% endif %}</description>
+          <description>{{ seo::describe(page=page, length=300) }}</description>
           {#- Full rendered post for feed readers. Used by Buttondown as item.content. -#}
           <content:encoded xml:base="{{ page.permalink | escape_xml | safe }}">{{ page.content }}</content:encoded>
       </item>
