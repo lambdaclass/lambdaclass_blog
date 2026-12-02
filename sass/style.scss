@@ -949,6 +949,16 @@ input {
     margin-inline: auto;
   }
 
+  // Responsive heroes (srcset): render at the column width from the first paint,
+  // so the box reserved from width/height does not grow when the larger file loads
+  // (that growth was a 0.17-0.2 layout shift on desktop). object-fit keeps tall
+  // images undistorted under max-height.
+  img[srcset] {
+    width: 100%;
+    max-width: 60rem;
+    object-fit: contain;
+  }
+
   @media (max-width: 640px) {
     padding-inline: 0;
   }

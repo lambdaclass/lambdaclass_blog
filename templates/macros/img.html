@@ -34,3 +34,18 @@
 {%- set o = resize_image(path=p, width=1200, height=630, op="fill", format="jpg", quality=82) -%}
 {{ o.url }}
 {%- endmacro og_url %}
+
+{#- <link rel=preload> for the page's hero, so the browser starts fetching it before CSS and fonts. -#}
+{% macro preload(path, sizes="100vw") %}
+{%- set p = path | trim_start_matches(pat="/") -%}
+{%- set meta = get_image_metadata(path=p) -%}{%- set w = meta.width -%}
+{%- if w > 800 %}{% set mw = 800 %}{% else %}{% set mw = w %}{% endif -%}
+{%- set m = resize_image(path=p, width=mw, op="fit_width", format="webp", quality=80) -%}
+{%- if w > 800 -%}
+{%- if w > 1600 %}{% set lw = 1600 %}{% else %}{% set lw = w %}{% endif -%}
+{%- set l = resize_image(path=p, width=lw, op="fit_width", format="webp", quality=76) -%}
+<link rel="preload" as="image" href="{{ m.url }}" imagesrcset="{{ m.url }} {{ m.width }}w, {{ l.url }} {{ l.width }}w" imagesizes="{{ sizes }}" fetchpriority="high">
+{%- else -%}
+<link rel="preload" as="image" href="{{ m.url }}" fetchpriority="high">
+{%- endif -%}
+{%- endmacro preload %}
