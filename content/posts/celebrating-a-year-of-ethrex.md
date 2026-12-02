@@ -31,9 +31,7 @@ We track lines of code for the project, ensuring we never go over a limit. The e
 
 We have daily automated slack messages to be vigilant about lines of code on our project, and regularly look for dead or unnecessary code and refactor opportunities to trim them down.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdcALtGQVAcNJIEOOLkG6-jxrPB_TceM-wGY_XHqMNqk7mA0-e5ybIXqr0avzaihCNCcjfkKC-Kyved58JHcVGJ0fBgBMs1JBAOpfhUwm-v9V3DTQ0JwQZHRpbayXHK3aF-YodyWQ?key=QZhQagxqvNX4hb2HYsJWkA)Lines of code report
-
-As the image above shows, the ethrex repo consists only of six self-explanatory main crates:
+The ethrex repo consists only of six self-explanatory main crates:
 
         * blockchain
         * common

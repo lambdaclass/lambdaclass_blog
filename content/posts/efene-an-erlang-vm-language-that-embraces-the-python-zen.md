@@ -51,7 +51,7 @@ This means it doesn’t try to win a codegolf competition, or some clever langua
 
 But I think you can take a look at this project which is a client for an API that supports REST, Web Sockets, Server Sent Events and COMET and then starts some clients that send some pseudo-random stuff to test the server:
 
-[marianoguerra/ioriofnioriofn - ioriodb client and tests in efenegithub.com![](https://cdn-images-1.medium.com/fit/c/160/160/0*zv67McG0GOVsOXyh.)](https://github.com/marianoguerra/ioriofn/)
+[marianoguerra/ioriofnioriofn - ioriodb client and tests in efenegithub.com![](/images/external/medium-zv67McG0GOVsOXyh.jpg)](https://github.com/marianoguerra/ioriofn/)
 
 If your reaction is “I understand this and this is boring”, then I would be happy :), of course knowing some Erlang will help the understanding since efene semantics and patterns are the same as Erlang’s.
 

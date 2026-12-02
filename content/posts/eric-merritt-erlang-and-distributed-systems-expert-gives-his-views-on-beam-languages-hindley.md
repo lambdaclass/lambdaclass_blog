@@ -24,7 +24,7 @@ In the following weeks we will be talking with Robert Virding — Erlang co-inve
 
 **In the Functional Geekery podcast you stated that the Erlang VM (BEAM) is brilliant. What did it get right that other VMs did not?**
 
-[ Functional Geekery Episode 20 - Eric B. MerrittIn this episode I talk with Eric Merritt. We talk about his background in Erlang, static typing and using OCaml, as…www.functionalgeekery.com![](https://cdn-images-1.medium.com/fit/c/160/160/0*ssE1kmVx69o3l2qd.)](http://www.functionalgeekery.com/episode-20-eric-b-merritt/)
+[ Functional Geekery Episode 20 - Eric B. MerrittIn this episode I talk with Eric Merritt. We talk about his background in Erlang, static typing and using OCaml, as…www.functionalgeekery.com![](/images/external/medium-ssE1kmVx69o3l2qd.jpg)](http://www.functionalgeekery.com/episode-20-eric-b-merritt/)
 
 BEAM is the only reasonably popular VM that took the language model, in this case Actors, and leveraged that model to make the platform itself more efficient. I find that brilliant. The two major examples of that approach in BEAM are how the Garbage Collector works with the runtime and how IO works.
 
