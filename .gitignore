@@ -36,3 +36,7 @@ static/processed_images/
 # Encoded WebP copies (scripts/webp_images.py)
 .cache/
 __pycache__/
+
+# Cloudflare Worker local state and dev secrets
+.wrangler/
+.dev.vars
