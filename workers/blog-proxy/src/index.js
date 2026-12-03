@@ -4,9 +4,12 @@
 //   https://ethrex.xyz/blog/          -> blog.lambdaclass.com/tag/ethrex/
 //   https://ethrex.xyz/blog/<path>    -> blog.lambdaclass.com/<path>
 //
-// Zola emits absolute URLs (base_url), so text responses get the blog origin
-// rewritten to <site>/blog. Canonical and og:url keep pointing at the blog so
-// search engines don't index the same post on three domains.
+// Zola emits absolute URLs (base_url), so text responses get links to blog
+// pages rewritten to <site>/blog. Static files (styles, scripts, fonts, images)
+// keep loading straight from the blog: the address bar doesn't change, and each
+// page view costs one Worker request instead of one per file. Canonical and
+// og:url keep pointing at the blog so search engines don't index the same post
+// on three domains.
 
 const ORIGIN = "https://blog.lambdaclass.com";
 const PREFIX = "/blog";
@@ -27,6 +30,15 @@ function upstreamHeaders(incoming) {
   }
   return out;
 }
+
+// Files served from the blog directly rather than through the Worker. The
+// search index is left out: it holds post URLs that need rewriting, and the
+// page only loads it once someone opens search.
+const STATIC_FILE = /\.(css|js|mjs|map|woff2?|ttf|otf|png|jpe?g|webp|avif|gif|svg|ico|mp4|webm|pdf)$/i;
+const isStatic = (path) => STATIC_FILE.test(path) && !/\/search_index\.[^/]*$/.test(path);
+
+// An absolute blog URL; stops where an HTML attribute, JS string or CSS url() ends.
+const BLOG_URL = /https:\/\/blog\.lambdaclass\.com(\/[^\s"'<>()\\]*)?/g;
 
 const TEXT_TYPES =/^(text\/|application\/(javascript|json|xml|rss\+xml|atom\+xml))/;
 
@@ -61,9 +73,12 @@ export default {
 
     const siteBlog = url.origin + PREFIX;
     const rewrite = (s) =>
-      s
-        .replaceAll(`${ORIGIN}${tagPath}`, `${siteBlog}/`)
-        .replaceAll(ORIGIN, siteBlog);
+      s.replace(BLOG_URL, (match, path = "/") => {
+        const [pathname] = path.split(/[?#]/);
+        if (isStatic(pathname)) return match;
+        if (pathname === tagPath) return siteBlog + "/" + path.slice(tagPath.length);
+        return siteBlog + path;
+      });
 
     const headers = new Headers(upstream.headers);
     const location = headers.get("location");
