@@ -11,16 +11,16 @@
 // og:url keep pointing at the blog so search engines don't index the same post
 // on three domains.
 
-import { HEADERS, headTags } from "./headers.js";
+import { PRODUCTS, banner, headTags } from "./products.js";
 
 const ORIGIN = "https://blog.lambdaclass.com";
 const PREFIX = "/blog";
 
 // Hostname -> tag whose listing becomes that site's /blog/ landing page, and
-// the product header shown in place of the blog's.
+// the product whose header, footer and colours the blog takes on there.
 const SITES = {
-  "ethrex.xyz": { tag: "ethrex", header: HEADERS.ethrex },
-  "ethlambda.xyz": { tag: "ethlambda", header: HEADERS.ethlambda },
+  "ethrex.xyz": { tag: "ethrex", product: PRODUCTS.ethrex },
+  "ethlambda.xyz": { tag: "ethlambda", product: PRODUCTS.ethlambda },
 };
 
 const FORWARDED_HEADERS = ["accept", "accept-language", "if-modified-since", "user-agent"];
@@ -105,9 +105,12 @@ export default {
     return new HTMLRewriter()
       .on('link[rel="canonical"]', { element: (el) => el.setAttribute("href", canonical) })
       .on('meta[property="og:url"]', { element: (el) => el.setAttribute("content", canonical) })
-      .on("header.site-header", { element: (el) => el.replace(site.header.html, { html: true }) })
+      .on("header.site-header", {
+        element: (el) => el.replace(site.product.header + banner(site.product), { html: true }),
+      })
+      .on("footer.site-footer", { element: (el) => el.replace(site.product.footer, { html: true }) })
       // The minified HTML omits </head>, so <head>'s end can't be targeted.
-      .on("meta[charset]", { element: (el) => el.after(headTags(site.header), { html: true }) })
+      .on("meta[charset]", { element: (el) => el.after(headTags(site.product), { html: true }) })
       .transform(response);
   },
 };
