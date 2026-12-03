@@ -296,7 +296,7 @@
     // Contents: mark the section being read (shown in the sidebar on wide screens).
     const tocLinks = [...document.querySelectorAll('.post-toc a[href^="#"]')];
     const targets = tocLinks.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1)))).filter(Boolean);
-    if (targets.length && 'IntersectionObserver' in window) {
+    if (targets.length) {
         let current = null;
         const mark = () => {
             let active = targets[0];
@@ -308,8 +308,14 @@
                 else a.removeAttribute('aria-current');
             });
         };
-        const io = new IntersectionObserver(mark, { rootMargin: '0px 0px -75% 0px' });
-        targets.forEach((t) => io.observe(t));
+        // A scroll listener, not an IntersectionObserver: a fast scroll can jump
+        // a heading past any observed band without a callback.
+        let queued = false;
+        window.addEventListener('scroll', () => {
+            if (queued) return;
+            queued = true;
+            requestAnimationFrame(() => { queued = false; mark(); });
+        }, { passive: true });
         mark();
     }
 })();
