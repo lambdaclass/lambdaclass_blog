@@ -77,6 +77,7 @@ Your post starts here, in Markdown.
 | `path` | yes | The URL: `blog.lambdaclass.com/<path>/`. Use the same value as the file name. Without it the post would land under `/posts/`, unlike every other post. |
 | `slug` | yes | Same value as `path`. |
 | `description` | yes | Plain-text abstract, at least 100 characters (CI checks it). It is the RSS `<description>`, which Buttondown sends as the email excerpt, so write it for subscribers: no LaTeX, no HTML. Link previews and search results use its first ~160 characters. |
+| `seo_title` | no | Under `[extra]`. A shorter title, at most 60 characters, for the browser tab and search results when `title` is longer than 60. The post heading still shows `title`. |
 | `tag` | recommended | Reuse existing tags (see below). |
 | `authors` | yes | List of names, e.g. `["Jane Doe", "John Roe"]`. |
 | `feature_image` | recommended | Cover image at the top of the post, on the home page and in link previews. If it is missing, a default LambdaClass image is used for previews. |

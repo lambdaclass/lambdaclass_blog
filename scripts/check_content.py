@@ -47,6 +47,11 @@ for path in sorted(glob.glob("content/posts/*.md")):
         errors.append(f"{path}: description contains LaTeX; it is shown as plain text "
                       "(search results, cards, feeds), so write the math out in words")
 
+    seo_title = extra.get("seo_title", "")
+    if len(seo_title) > 60:
+        errors.append(f"{path}: [extra] seo_title is {len(seo_title)} characters; keep it to 60 "
+                      "so search results show it whole")
+
     if re.search(r"^# \S", prose, re.M):
         errors.append(f"{path}: body uses a `# ` heading; start sections at `##`")
 
