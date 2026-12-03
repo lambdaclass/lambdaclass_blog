@@ -1921,8 +1921,14 @@ input {
         border-left: 2px solid transparent;
       }
 
-      > li:has(> a[aria-current]) {
+      // A sub-section can be the current one: mark its (visible) parent.
+      > li:has(a[aria-current]) {
         border-left-color: var(--lc-ink);
+
+        > a {
+          color: var(--lc-ink);
+          font-weight: 600;
+        }
       }
     }
   }
