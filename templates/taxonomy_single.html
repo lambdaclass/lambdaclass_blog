@@ -18,7 +18,24 @@
 {%- if hub -%}{%- set social_desc = hub.intro | truncate(length=200) -%}{%- else -%}{%- set social_desc = n ~ " LambdaClass article" ~ s ~ " about " ~ term.name ~ "." -%}{%- endif -%}
 {{ seo::social(title=term.name ~ " - " ~ config.title, description=social_desc, url=current_url) }}{% endblock og_tags %}
 {% block twitter_tags %}{% endblock twitter_tags %}
-{% block head_extra %}<link rel="alternate" type="application/rss+xml" title="{{ term.name }} - {{ config.title }}" href="{{ term.permalink }}rss.xml">{% endblock head_extra %}
+{% block head_extra %}<link rel="alternate" type="application/rss+xml" title="{{ term.name }} - {{ config.title }}" href="{{ term.permalink }}rss.xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": {{ current_url | json_encode | safe }},
+  "url": {{ current_url | json_encode | safe }},
+  "name": {{ term.name ~ " - " ~ config.title | json_encode | safe }},
+  "about": {"@type": "Thing", "name": {{ term.name | json_encode | safe }}},
+  "isPartOf": {"@type": "WebSite", "@id": {{ config.base_url ~ "/#website" | json_encode | safe }}},
+  "publisher": {"@id": {{ config.base_url ~ "/#organization" | json_encode | safe }}},
+  "mainEntity": {"@type": "ItemList", "itemListElement": [
+    {%- for p in paginator.pages | default(value=term.pages) %}
+    {"@type": "ListItem", "position": {{ loop.index }}, "url": {{ p.permalink | json_encode | safe }}}{% if not loop.last %},{% endif %}
+    {%- endfor %}
+  ]}
+}
+</script>{% endblock head_extra %}
 
 {#- Topics with only one or two articles are thin pages; keep them out of the index but let crawlers follow their links. -#}
 {% block robots %}{% if term.pages | length < 3 %}<meta name="robots" content="noindex, follow">{% endif %}{% endblock %}
@@ -27,7 +44,7 @@
 <section class="taxonomy-page wrap">
     <header class="listing-head">
         <p class="eyebrow"><a href="{{ get_url(path="tag") }}/">Topics</a></p>
-        <h1>{{ term.name }}</h1>
+        <h1>{{ term.name }}{% if paginator and paginator.current_index > 1 %}, page {{ paginator.current_index }}{% endif %}</h1>
         {%- set ed = load_data(path="data/editorial.toml") -%}
         {%- set hub = ed.topics | get(key=term.slug, default="") -%}
         {%- set first_page = not paginator or paginator.current_index == 1 -%}

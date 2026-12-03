@@ -46,6 +46,9 @@ jobs:
       - name: Write llms.txt (post-build)
         run: python3 scripts/llms_txt.py public
 
+      - name: Redirect old Ghost URLs (post-build)
+        run: python3 scripts/legacy_redirects.py public
+
       - name: Minify CSS
         run: nix develop --command sh -c 'find public -name "*.css" -print0 | xargs -0 -I{} lightningcss --minify {} -o {}'
 

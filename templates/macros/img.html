@@ -32,7 +32,7 @@
 {% macro og_url(path) -%}
 {%- set p = path | trim_start_matches(pat="/") -%}
 {%- set o = resize_image(path=p, width=1200, height=630, op="fill", format="jpg", quality=82) -%}
-{{ o.url }}
+{{ o.url | safe }}
 {%- endmacro og_url %}
 
 {#- <link rel=preload> for the page's hero, so the browser starts fetching it before CSS and fonts. -#}

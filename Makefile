@@ -5,6 +5,7 @@ build:
 	nix develop --command python3 scripts/webp_images.py public
 	python3 scripts/lazy_images.py public
 	python3 scripts/llms_txt.py public
+	python3 scripts/legacy_redirects.py public
 	$(MAKE) minify
 
 dev:

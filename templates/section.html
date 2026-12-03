@@ -12,7 +12,7 @@
 {% block content %}
 <section class="section-page wrap">
     <header class="listing-head">
-        <h1>{% if section.title == "Posts" %}All articles{% else %}{{ section.title }}{% endif %}</h1>
+        <h1>{% if section.title == "Posts" %}All articles{% else %}{{ section.title }}{% endif %}{% if paginator and paginator.current_index > 1 %}, page {{ paginator.current_index }}{% endif %}</h1>
         {% if section.description %}
         <p class="listing-dek">{{ section.description }}</p>
         {% else %}
