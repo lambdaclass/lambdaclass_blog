@@ -3,10 +3,10 @@ title = "One does not simply build a user interface: our ClojureScript/re-frame 
 date = 2017-12-04
 path = "one-does-not-simply-build-a-user-interface-our-clojurescript-re-frame-app"
 slug = "one-does-not-simply-build-a-user-interface-our-clojurescript-re-frame-app"
-description = "Part I of this article discussed the motivation to build HolidayPing and the design and development process of the back end Erlang…"
+description = "How we built the HolidayPing single-page app with ClojureScript and re-frame, including our choices for routing, form validation and CSS."
 
 [extra]
-seo_title = "One does not simply build a UI: ClojureScript and re-frame"
+seo_title = "Building the HolidayPing UI with ClojureScript and re-frame"
 feature_image = "/images/2025/12/Vaclav_Brozik_-_Volba.jpg"
 authors = ["LambdaClass"]
 

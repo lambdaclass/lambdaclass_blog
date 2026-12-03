@@ -3,7 +3,7 @@ title = "Announcing PropAMM Factory"
 date = 2026-10-14
 path = "announcing-propamm-factory"
 slug = "announcing-propamm-factory"
-description = "PropAMMs are gaining traction across blockchains, including Ethereum. Instead of relying on a passive on-chain pricing curve, market makers stream signed price updates to block builders. Builders..."
+description = "PropAMM Factory is an open-source toolkit for launching and operating a PropAMM. It includes an on-chain swap contract and an off-chain quote updater."
 
 [taxonomies]
 tag = ["Ethereum", "PropAMM"]
@@ -26,7 +26,7 @@ To dogfood the Router, we started collaborating with [our partners at Zonda Mark
 
 The Factory brings together the two core parts of a PropAMM: the on-chain contract that fills swaps and the off-chain quote updater that publishes its prices.
 
-![Flow diagram: exchange feeds go to the quote updater, signed quotes go to builders and the registry, and the router sends swaps to your PropAMM](/images/2026/announcing-propamm-factory/image-1.png)
+![The quote updater signs prices from exchange feeds and sends them to block builders. Builders publish the update to the registry before the PropAMM fills the routed swap.](/images/2026/announcing-propamm-factory/image-1.png)
 
 The quote updater connects to exchange feeds, runs a pricing model for each pair, signs the price updates, and streams them to your configured builders. A builder places the applicable price update before the swaps that use it, the PropAMM contract then reads that price from the Priority Update Registry and fills the trades.
 

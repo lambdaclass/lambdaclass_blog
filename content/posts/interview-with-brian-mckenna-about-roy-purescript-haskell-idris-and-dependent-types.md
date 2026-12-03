@@ -3,10 +3,10 @@ title = "Interview with Brian McKenna about Roy, Purescript, Haskell, Idris and 
 date = 2015-08-26
 path = "interview-with-brian-mckenna-about-roy-purescript-haskell-idris-and-dependent-types"
 slug = "interview-with-brian-mckenna-about-roy-purescript-haskell-idris-and-dependent-types"
-description = "As promised in our last interview for This is not a Monad tutorial we interviewed Brian McKenna, creator of the Roy programming language…"
+description = "Roy creator Brian McKenna discusses Roy's design, how it compares with PureScript, and how Idris and dependent types can help encode program guarantees."
 
 [extra]
-seo_title = "Interview with Brian McKenna about Roy, Purescript and Idris"
+seo_title = "Brian McKenna on Roy, PureScript, and Dependent Types"
 feature_image = "/images/2025/12/Discovery_of_Achilles_on_Skyros_by_Nicholas_Poussin_ca._1656_pubdom.jpg"
 authors = ["LambdaClass"]
 

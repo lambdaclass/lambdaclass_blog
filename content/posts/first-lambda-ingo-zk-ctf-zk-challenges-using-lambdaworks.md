@@ -238,7 +238,7 @@ The attack is described in Section V of [Weak Fiat-Shamir Attacks on Modern Proo
 
 Here is a summary of the attack:
 
-![Paper excerpt, Fig. 8: the step-by-step weak Fiat-Shamir attack that forges a public input for a Plonk proof](/images/external/B10en9A93.png)
+![Figure 8 from the paper illustrating a forged Plonk proof under weak Fiat–Shamir.](/images/external/B10en9A93.png)
 
 Instead of taking random polynomials (steps (1) to (7)), the current solution takes a valid proof for the pair `x=0`, `y=2` and uses it to forge a `y` for `x=1` that's compatible with the original proof.
     

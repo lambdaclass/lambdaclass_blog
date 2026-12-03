@@ -9,7 +9,7 @@ description = "An introduction to lattice-based cryptography for post-quantum se
 tag = ["Cryptography", "Post-Quantum"]
 
 [extra]
-seo_title = "Lattice-based cryptography: not even quantum computers help"
+seo_title = "Lattice-based cryptography for post-quantum security"
 math = true
 feature_image = "/images/2025/12/Flinck-_Govert_-_Salomon_bidt_om_wijsheid_-_Paleis_op_de_Dam-_Amsterdam.jpg"
 authors = ["LambdaClass"]

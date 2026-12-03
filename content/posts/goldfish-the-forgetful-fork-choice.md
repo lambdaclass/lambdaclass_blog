@@ -3,7 +3,7 @@ title = "Goldfish: the forgetful fork-choice"
 date = 2026-05-11
 path = "goldfish-the-forgetful-fork-choice"
 slug = "goldfish-the-forgetful-fork-choice"
-description = "In a previous post, we explained how LMD-GHOST worked. This post is about its problems, and how Goldfish fixes them. Latest Message Driven GHOST (LMD-GHOST) is the fork-choice rule of Ethereum's..."
+description = "How balancing attacks exploit Ethereum's LMD-GHOST fork-choice rule and how Goldfish uses vote expiry and view merging to resist them."
 
 [taxonomies]
 tag = ["Ethereum", "ethlambda"]

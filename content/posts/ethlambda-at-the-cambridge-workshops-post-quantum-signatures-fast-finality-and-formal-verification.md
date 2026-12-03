@@ -9,7 +9,7 @@ description = "From October 10 to 15, the Ethereum Foundation brought more than 
 tag = ["Ethereum", "ethlambda", "Post-Quantum"]
 
 [extra]
-seo_title = "ethlambda at Cambridge: post-quantum signatures and finality"
+seo_title = "ethlambda: PQ Signatures, Fast Finality, Formal Verification"
 authors = ["LambdaClass"]
 feature_image = "/images/2026/ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finality-and-formal-verification/feature_image--12-.png"
 math = false
@@ -53,4 +53,4 @@ We're doubling down on beacon chain support and have started work on experimenta
 
 It was a packed week of talks, workshops, and conversations, and we're already looking forward to next year's edition. Thanks to the organizers for putting the workshops together and to everyone who presented.
 
-![Group photo of six people on the lawn of a Cambridge college during the workshop week](/images/2026/ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finality-and-formal-verification/121ba743-8809-42e8-bf49-19c0c52981a1--1-.jpg)
+![Six people pose on a gravel path in front of a Cambridge college lawn during the workshop week.](/images/2026/ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finality-and-formal-verification/121ba743-8809-42e8-bf49-19c0c52981a1--1-.jpg)

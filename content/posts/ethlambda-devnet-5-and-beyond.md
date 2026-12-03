@@ -3,7 +3,7 @@ title = "ethlambda: devnet 5 and beyond"
 date = 2026-06-16
 path = "ethlambda-devnet-5-and-beyond"
 slug = "ethlambda-devnet-5-and-beyond"
-description = "We already introduced ethlambda, our Lean Consensus client. We also wrote a blog post about devnet 4, which introduced recursive aggregation. Now that devnet 5 is implemented and in interop..."
+description = "ethlambda’s devnet 5 uses one proof for all block attestations. The post recaps earlier devnets and explores changes under consideration for future ones."
 
 [taxonomies]
 tag = ["ethlambda"]
@@ -38,7 +38,7 @@ The Lean teams haven't settled the content of the next devnets yet; these are th
 
 Previous devnets focused on the cryptographic pipeline; this one would focus on consensus. We previously talked about the current consensus mechanism of Lean Consensus, a combination of [LMD-GHOST](@/posts/ethlambda_fork_choice.md) and [3SF-mini](@/posts/lean_consensus_finality.md). Both have problems, but earlier devnets used them because they're simple and well understood. Devnet 6 would replace them.
 
-![Diagram of an asynchrony-resilient finality gadget: Goldfish fast chain, RLMD-GHOST majority chain and BFT finalized chain layered](/images/2026/ethlambda-devnet-5-and-beyond/image.png)
+![Goldfish supplies the fast available chain. The asynchrony-resilient finality gadget combines the RLMD majority chain with the BFT finalized chain.](/images/2026/ethlambda-devnet-5-and-beyond/image.png)
 
 The replacements aren't finalized yet, but the main candidate is a mix of three algorithms: Goldfish, RLMD-GHOST, and a trailing finality gadget. The division of labor stays the same as today: a fork-choice algorithm tells us which block is our head, and a finality gadget tells us which block is the base of our reorgable tree.
 

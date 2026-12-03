@@ -3,7 +3,7 @@ title = "Fully private applications: A ZEXE protocol"
 date = 2023-01-05
 path = "fully-private-applications-a-zexe-protocol"
 slug = "fully-private-applications-a-zexe-protocol"
-description = "How ZEXE runs arbitrary programs over public ledgers with data and function privacy: records, the record nano kernel, transactions and zk-SNARKs."
+description = "ZEXE lets users run programs off-chain and prove valid state transitions on a public ledger while keeping both data and functions private."
 
 [extra]
 math = true

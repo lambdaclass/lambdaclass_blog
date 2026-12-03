@@ -3,13 +3,13 @@ title = "Whirlaway: Multilinear STARKs using WHIR as polynomial commitment schem
 date = 2025-08-29
 path = "whirlaway-multilinear-starks-using-whir-as-polynomial-commitment-scheme"
 slug = "whirlaway-multilinear-starks-using-whir-as-polynomial-commitment-scheme"
-description = "How Whirlaway proves AIR executions with multilinear STARKs, using the sumcheck protocol, ideas from SuperSpartan and WHIR as the polynomial commitment scheme."
+description = "Whirlaway uses sumcheck, SuperSpartan and WHIR commitments to prove virtual machine executions described by an algebraic intermediate representation."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Ethereum"]
 
 [extra]
-seo_title = "Whirlaway: multilinear STARKs with WHIR as commitment scheme"
+seo_title = "Whirlaway: multilinear STARKs with WHIR commitments"
 math = true
 feature_image = "/images/2025/12/Reception-of-le-gran-conde.jpg"
 authors = ["LambdaClass"]

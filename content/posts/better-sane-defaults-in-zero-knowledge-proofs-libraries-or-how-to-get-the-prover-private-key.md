@@ -1,6 +1,6 @@
 +++
 title = "Better sane defaults in Zero Knowledge Proofs libraries or how to get the prover's private key"
-description = "Many ZK libraries accept curve points that are invalid or outside the right subgroup. How that can leak a prover's secret key, and the defaults that prevent it."
+description = "How missing curve and subgroup checks can expose a prover’s private key, and why zero-knowledge libraries should validate elliptic curve points by default."
 date = 2023-03-09
 path = "better-sane-defaults-in-zero-knowledge-proofs-libraries-or-how-to-get-the-prover-private-key"
 slug = "better-sane-defaults-in-zero-knowledge-proofs-libraries-or-how-to-get-the-prover-private-key"
@@ -9,7 +9,7 @@ slug = "better-sane-defaults-in-zero-knowledge-proofs-libraries-or-how-to-get-th
 tag = ["Zero-Knowledge Proofs", "Security"]
 
 [extra]
-seo_title = "Sane defaults in ZK libraries or how to get the prover's key"
+seo_title = "Sane ZK library defaults to protect prover private keys"
 math = true
 feature_image = "/images/2025/12/Old_Amsterdam_-_Barend_Cornelis_Koekkoek.png"
 authors = ["LambdaClass"]

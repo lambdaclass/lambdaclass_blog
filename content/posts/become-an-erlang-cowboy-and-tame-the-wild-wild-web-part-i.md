@@ -3,7 +3,7 @@ title = "Become an Erlang Cowboy and tame the Wild Wild Web — Part I"
 date = 2014-06-18
 path = "become-an-erlang-cowboy-and-tame-the-wild-wild-web-part-i"
 slug = "become-an-erlang-cowboy-and-tame-the-wild-wild-web-part-i"
-description = "First part of a hands-on Erlang series that builds a commenting system with Cowboy: syntax, pattern matching, funs, processes and message passing in the shell."
+description = "Learn Erlang syntax, pattern matching, funs, processes and message passing in the shell before building a commenting system with Cowboy later in the series."
 
 [taxonomies]
 tag = ["Erlang"]
@@ -483,7 +483,7 @@ We register the process created by spawn(Echofun3) under the name echo_process.
     Process with PID <0.37.0> has died
     die
 
-![Animated movie scene of a man with a gun confronting another, illustrating killing a process by sending it a message](/images/max/2000/1-wysu8drrpca_-GPtNsoYNQ.gif)killing a process thanks to message passing
+![A group uses a wall phone to call a woman at a control panel.](/images/max/2000/1-wysu8drrpca_-GPtNsoYNQ.gif)killing a process thanks to message passing
     
     
     35> echo_process ! test.
@@ -565,7 +565,7 @@ For the following posts we leave error detection and supervision of processes, a
 
 You might be asking yourself why would you want to create processes and send messages between them? Sooner rather than later in relative big project you will need to parallelize some code for example a call to a third party api that is taking too much time for example. That is why you will need to use a concurrency construct. In most programming languages threads, processes or any construct related to concurrency or parallelism is something you rarely use. In most universities it is something you will learn only after your first programming courses. You might have used a ThreadPool in Java or even a pthread in C. But it is not something you generally use or do as often as defining a class, instantiating an object, calling a function or writing a conditional statement. Even if this is changing and we now have really interesting libraries, frameworks and toolkits like Akka for the Java world, Concurrent-Ruby or Celluloid for Ruby or even languages as Clojure that already set a pretty high bar, truth be told concurrency is not the cornerstone of most languages. In Erlang you will use them as frequently as you use an if construct in C, because they are cheap and great for designing your systems.
 
-![Animated clip of a cook tossing dough balls one by one to another worker, a metaphor for message passing](/images/max/2000/1-o61yZIq3SpkTDPn-pzAJTA.gif)Message passing
+![A cook in a blue shirt flips dough in the air beside a counter piled with dough.](/images/max/2000/1-o61yZIq3SpkTDPn-pzAJTA.gif)Message passing
 
 Up to now we have only played with processes so that you can see how easy it is to use concurrency based primitives in Erlang since you do not require external library support like in most languages. You will see some of its real uses in the nexts posts. I must add that pattern matching plays an essential role too, and it is very well integrated with the the rest because it makes it very easy to select what to do based on the message received.
 

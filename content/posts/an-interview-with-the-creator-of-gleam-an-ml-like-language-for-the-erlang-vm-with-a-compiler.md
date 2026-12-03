@@ -3,7 +3,7 @@ title = "An interview with the creator of Gleam: an ML like language for the Erl
 date = 2019-04-01
 path = "an-interview-with-the-creator-of-gleam-an-ml-like-language-for-the-erlang-vm-with-a-compiler"
 slug = "an-interview-with-the-creator-of-gleam-an-ml-like-language-for-the-erlang-vm-with-a-compiler"
-description = "I have been writting soft real time systems with Erlang for almost a decade and for that task I think it is the best tool we have around…"
+description = "Louis Pilfold discusses Gleam's ML-inspired type system for the Erlang VM, its interoperability with Erlang, and why he rewrote its compiler in Rust."
 
 [extra]
 seo_title = "Interview with Gleam's creator: an ML-like language for BEAM"
@@ -16,7 +16,7 @@ tag = ["Erlang", "Rust", "Programming Languages"]
 
 ### An interview with the creator of Gleam: an ML like language for the Erlang VM with a compiler written in Rust
 
-![Erlang logo, the language whose BEAM VM Gleam targets](/images/max/2000/1-ivv-xih7D4rulPdRNmSYkg.png)
+![Erlang logo](/images/max/2000/1-ivv-xih7D4rulPdRNmSYkg.png)
 
 I have been writting soft real time systems with Erlang for almost a decade and for that task I think it is the best tool we have around. The concurrency model, the preemptive scheduler, the GC, the profiling tools, the libraries and the community are excellent for the task. Distribution libraries like [Lasp](https://lasp-lang.readme.io/docs) or distributed systems frameworks like [Riak Core](https://github.com/lambdaclass/riak_core_tutorial) are not easily available in other languages. At last, cheap processes, non shared state, supervisors and the let it crash philosophy are great tools when you are writing backends. Instead of trying to catch all the errors at compile time, you accept that it is impossible to catch all the possible problems and you deal with that reality. It is a very different error handling model from what you can find in Haskell or OCaml.
 
@@ -26,7 +26,7 @@ Another interesting thing about Gleam is that its compiler is written in Rust. I
 
 To sum up we (me and [Juan Bono](https://twitter.com/JuanBono)) decided to do this interview with [Louis Pilfold](https://twitter.com/louispilfold) not only because of what it is, but also because it is implemented in Rust. Go ahead and check [Gleam’s repo](https://github.com/lpil/gleam)!
 
-![Rust logo, the language the Gleam compiler is written in](/images/max/2000/1-x_OU1YRmBR8037eqsSAfYA.png)
+![Rust logo](/images/max/2000/1-x_OU1YRmBR8037eqsSAfYA.png)
 
 * * *
 

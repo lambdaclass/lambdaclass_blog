@@ -3,7 +3,7 @@ title = "BitVM: enabling efficient verifiable computation in Bitcoin"
 date = 2025-06-26
 path = "bitvm-enabling-efficient-verifiable-computation-in-bitcoin"
 slug = "bitvm-enabling-efficient-verifiable-computation-in-bitcoin"
-description = "How BitVM, BitVM-2 and BitVM-3 bring verifiable computation to Bitcoin with naysayer proofs, challenge-response games and garbled circuits, and their tradeoffs."
+description = "A comparison of three BitVM designs for verifiable computation on Bitcoin, from optimistic challenges to garbled circuits, with their costs and tradeoffs."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Cryptography"]

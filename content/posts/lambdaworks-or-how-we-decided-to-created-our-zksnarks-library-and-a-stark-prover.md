@@ -3,10 +3,10 @@ title = "LambdaWorks or how we decided to create our zkSNARKs library and a STAR
 date = 2023-03-01
 path = "lambdaworks-or-how-we-decided-to-created-our-zksnarks-library-and-a-stark-prover"
 slug = "lambdaworks-or-how-we-decided-to-created-our-zksnarks-library-and-a-stark-prover"
-description = "Why we built LambdaWorks, a Rust library for zkSNARKs and STARKs, and how its STARK prover works: arithmetization, trace commitments and the FRI protocol."
+description = "Why we started LambdaWorks in Rust with a STARK prover, and how the prover uses arithmetization, trace commitments and the FRI protocol."
 
 [extra]
-seo_title = "LambdaWorks: building a zkSNARKs library and a STARK prover"
+seo_title = "LambdaWorks: starting with a STARK prover in Rust"
 math = true
 feature_image = "/images/2025/12/Peter_Paul_Rubens_110.jpg"
 authors = ["LambdaClass"]

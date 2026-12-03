@@ -6,7 +6,7 @@ slug = "periodic-constraints-and-recursion-in-zk-starks"
 description = "How STARK transition constraints work and how to handle constraints that repeat every m steps, using vanishing polynomials over multiplicative subgroups."
 
 [extra]
-seo_title = "Periodic constraints in STARKs: what nobody told you"
+seo_title = "Periodic transition constraints in STARKs"
 math = true
 feature_image = "/images/2025/12/Rudolf_Ritter_von_Alt_001.jpg"
 authors = ["LambdaClass"]

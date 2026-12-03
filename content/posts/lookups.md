@@ -3,7 +3,7 @@ title = "If you don't know, look it up or how to create lookup tables for zero k
 date = 2023-11-02
 path = "lookups"
 slug = "lookups"
-description = "How lookup arguments let ZK provers check range checks and bitwise operations against a table, and how Plookup is added to Plonk round by round."
+description = "How lookup arguments use tables to prove range and bitwise constraints efficiently, with a round-by-round walkthrough of Plookup in Plonk."
 
 [extra]
 seo_title = "If you don't know, look it up: lookup tables for ZK proofs"

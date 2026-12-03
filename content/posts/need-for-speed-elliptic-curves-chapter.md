@@ -3,7 +3,7 @@ title = "Need for speed: Elliptic curves chapter"
 date = 2022-08-12
 path = "need-for-speed-elliptic-curves-chapter"
 slug = "need-for-speed-elliptic-curves-chapter"
-description = "Why elliptic curve point addition is slow over finite fields, and how projective coordinates and Montgomery and Edwards curves avoid costly field inversions."
+description = "Why field inversions make elliptic curve addition expensive, how projective coordinates defer them, and how Montgomery and Edwards forms speed up operations."
 
 [extra]
 math = true
@@ -20,7 +20,7 @@ Elliptic curves (EC) have gained widespread acceptance as tools for cryptography
 ![An elliptic curve over the real numbers](/images/external/rk6M8y0.jpg)
 
 In cryptography, we are not interested in curves defined over the real numbers. We work with them over some finite field $\mathcal{F_p}$ (that is, a set with a finite number of elements, such as $53$, $101$ o $2^{255}-19$), because that gives us a mathematical structure (a [finite group](https://en.wikipedia.org/wiki/Finite_group)) which is very convenient. The curve looks like scattered points with no clear pattern over a finite field:  
-![Elliptic curve over a finite field drawn as scattered points on a 70 by 70 grid, with points P and Q adding to R via wrapping lines](/images/external/sQDajke.jpg)
+![Points of an elliptic curve over a finite field, plotted on axes from 0 to 70. A wrapping line connects P and Q, and a vertical reflection gives R.](/images/external/sQDajke.jpg)
 
 Elliptic curves play a role in key exchange when connecting via SSH to a server or to prove ownership in bitcoin. They also appear when performing digital signatures, generating random numbers (though there have been some problems) and they are useful even to factor numbers ([Lenstra's algorithm](https://en.wikipedia.org/wiki/Lenstra_elliptic-curve_factorization)). For example, in the elliptic curve digital signature algorithm (ECDSA) you have these steps (don't worry if you do not understand all the terms now, we will cover them one by one afterwards):
 

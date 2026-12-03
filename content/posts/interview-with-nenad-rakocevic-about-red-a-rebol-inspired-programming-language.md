@@ -3,7 +3,7 @@ title = "Interview with Nenad Rakocevic about Red, a Rebol inspired programming 
 date = 2015-08-28
 path = "interview-with-nenad-rakocevic-about-red-a-rebol-inspired-programming-language"
 slug = "interview-with-nenad-rakocevic-about-red-a-rebol-inspired-programming-language"
-description = "After our last interview with Brian McKenna for This is not a Monad tutorial we interviewed Nenad Rakocevic, creator of the Red programming…"
+description = "Red creator Nenad Rakocevic discusses how Rebol inspired the language, its cross-platform compiler, and its support for high-level and systems programming."
 
 [extra]
 seo_title = "Interview with Nenad Rakocevic about the Red language"

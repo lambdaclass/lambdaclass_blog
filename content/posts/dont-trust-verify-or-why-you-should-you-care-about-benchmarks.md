@@ -3,7 +3,7 @@ title = "Don't trust, verify or why you should care about benchmarks"
 date = 2023-09-02
 path = "dont-trust-verify-or-why-you-should-you-care-about-benchmarks"
 slug = "dont-trust-verify-or-why-you-should-you-care-about-benchmarks"
-description = "Why proof systems like FRI and KZG based SNARKs, folding schemes and STARKs should be compared with real benchmarks and open source code, not rough estimates."
+description = "Why comparing FRI- and KZG-based SNARKs, folding schemes and STARKs calls for reproducible benchmarks that account for hardware and workloads."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Performance"]

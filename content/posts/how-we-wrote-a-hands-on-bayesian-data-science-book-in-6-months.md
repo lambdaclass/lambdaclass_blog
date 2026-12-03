@@ -18,7 +18,7 @@ tag = ["Data Science", "Julia", "Programming", "Machine Learning"]
 
 **Read our book "Data Science in Julia for Hackers" at:**[**https://datasciencejuliahackers.com/**](https://datasciencejuliahackers.com/)
 
-![Illustration of Thomas Bayes in a black hoodie typing on a laptop with a Julia sticker](/images/max/2000/1-t93INVDo-XNSm7iObeXODQ.png)
+![A historical portrait edited to show the figure in a black hoodie at a laptop with a Julia sticker.](/images/max/2000/1-t93INVDo-XNSm7iObeXODQ.png)
 
 * * *
 

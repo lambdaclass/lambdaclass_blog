@@ -3,7 +3,7 @@ title = "How does Basefold polynomial commitment scheme generalize FRI"
 date = 2024-02-09
 path = "how-does-basefold-polynomial-commitment-scheme-generalize-fri"
 slug = "how-does-basefold-polynomial-commitment-scheme-generalize-fri"
-description = "How Basefold generalizes FRI into a field-agnostic polynomial commitment scheme for multilinear polynomials built from foldable linear codes."
+description = "Basefold uses foldable linear codes to generalize FRI into a field-agnostic polynomial commitment scheme that works with multilinear polynomials."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Math"]

@@ -3,7 +3,7 @@ title = "How ethrex Heals State During Snap Sync"
 date = 2026-03-13
 path = "how-ethrex-heals-state-during-snap-sync"
 slug = "how-ethrex-heals-state-during-snap-sync"
-description = "How does snap sync ensure lower sync times for Ethereum nodes joining the network? We go into Ethrex's implementation in depth. "
+description = "How ethrex downloads a recent Ethereum state snapshot and heals stale account and storage trie nodes before executing blocks to catch up with the chain."
 
 [extra]
 feature_image = "/images/2026/ethrex_snap_sync/_The_School_of_Athens__by_Raffaello_Sanzio_da_Urbino--1-.jpg"
@@ -267,7 +267,7 @@ pub type StorageHealingQueue = HashMap<StorageHealingQueueKey, StorageHealingQue
 
 Both healing algorithms share the same concurrency pattern:
 
-![Concurrency model: a single event loop spawns tokio GetTrieNodes tasks per peer over mpsc channels and one blocking RocksDB writer](/images/2026/ethrex_snap_sync/10-mermaid-diagram-2026-03-13-094004.png)
+![The event loop starts concurrent GetTrieNodes requests and receives results over channels. RocksDB batch writes run in the background, one at a time.](/images/2026/ethrex_snap_sync/10-mermaid-diagram-2026-03-13-094004.png)
 
 This design keeps the state management simple (no locks on the healing queue) while still achieving high throughput through concurrent network requests. The event loop is the only thing that reads or writes the healing queue and download queue — the tokio tasks only do network I/O and send results back through the channel.
 

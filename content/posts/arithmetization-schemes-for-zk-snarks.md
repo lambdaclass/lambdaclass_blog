@@ -3,7 +3,7 @@ title = "Arithmetization schemes for ZK-SNARKs"
 date = 2023-01-14
 path = "arithmetization-schemes-for-zk-snarks"
 slug = "arithmetization-schemes-for-zk-snarks"
-description = "An introduction to arithmetization for zero-knowledge proofs, comparing three ways to turn programs into polynomials: R1CS, AIR and Plonkish constraint systems."
+description = "An introduction to arithmetization for zero-knowledge proofs, comparing how R1CS, AIR and Plonkish systems encode computations as polynomial constraints."
 
 [extra]
 feature_image = "/images/2025/12/Siege-alesia-vercingetorix-jules-cesar.jpg"

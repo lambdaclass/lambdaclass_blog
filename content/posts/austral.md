@@ -3,7 +3,7 @@ title = "Interview with Fernando Borretti about Austral - a systems programming 
 date = 2023-12-24
 path = "austral"
 slug = "austral"
-description = "Austral is a new systems programming language. It uses linear types to provide memory safety and capability-secure code, and is designed to be simple enough to be understood by a single person, with a focus on readability, maintainability, and modularity."
+description = "Austral creator Fernando Borretti explains how the systems language uses linear types for memory safety and capabilities to control access to resources."
 
 [extra]
 seo_title = "Interview with Fernando Borretti about the Austral language"

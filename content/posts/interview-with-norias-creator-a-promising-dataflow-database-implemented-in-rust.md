@@ -3,10 +3,10 @@ title = "Interview with Noria’s creator: a promising dataflow research databas
 date = 2019-10-22
 path = "interview-with-norias-creator-a-promising-dataflow-database-implemented-in-rust"
 slug = "interview-with-norias-creator-a-promising-dataflow-database-implemented-in-rust"
-description = "After reading Tensorflow’s original paper I learnt that four of its authors were authors of Microsoft Naiad’s research paper too. Naiad…"
+description = "Jon Gjengset discusses Noria, a Rust dataflow database for read-heavy web applications, and explains its partial and incremental materialized views."
 
 [extra]
-seo_title = "Interview with Noria's creator: a dataflow database in Rust"
+seo_title = "Jon Gjengset on Noria, a Rust dataflow database"
 feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.17.36---PM.png"
 authors = ["LambdaClass"]
 

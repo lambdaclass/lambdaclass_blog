@@ -3,13 +3,13 @@ title = "The eleventh year: what to do after having taught yourself programming 
 date = 2015-01-11
 path = "the-eleventh-year-what-to-do-after-having-taught-yourself-programming-in-ten-years"
 slug = "the-eleventh-year-what-to-do-after-having-taught-yourself-programming-in-ten-years"
-description = "Goals for 2015 after a decade as a programmer and sysadmin: finish gut, tinyerl and lunfardo, then study distributed systems and programming language design."
+description = "The author’s 2015 goals include finishing gut, polishing tinyerl, improving lunfardo, and studying distributed systems and programming language design."
 
 [taxonomies]
 tag = ["Programming"]
 
 [extra]
-seo_title = "The eleventh year after teaching yourself programming"
+seo_title = "Teaching yourself programming: what to do in year 11"
 feature_image = "/images/2025/12/Poussin_-_Paysage_avec_saint_Jean_a--_Patmos_-_Chicago_Art_Institute.jpg"
 authors = ["LambdaClass"]
 +++

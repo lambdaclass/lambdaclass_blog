@@ -3,7 +3,7 @@ title = "How to pretend you have social skills"
 date = 2018-08-14
 path = "how-to-pretend-you-have-social-skills"
 slug = "how-to-pretend-you-have-social-skills"
-description = "This time I decided to do something uncommon. I have asked Martina Cantaro, a psychologist that works for our company Lambdaclass, to write…"
+description = "LambdaClass psychologist Martina Cantaro explains how she helps young developers build social skills for interviews, client communication, and teamwork."
 
 [extra]
 feature_image = "/images/2025/12/Va--clavBROZ--I--K-Defenestrace.jpg"
@@ -13,7 +13,7 @@ authors = ["LambdaClass"]
 tag = ["Programming"]
 +++
 
-![Company logo: a one-eyed octopus with tentacles wrapped around the word Lambda and a computer terminal](/images/max/2000/1-Zn-cHY_cpFVxmhkIAwhYzw.png)A software company from another dimension
+![Lambda logo with a three-eyed, tentacled creature framing the word Lambda and a computer bearing the lambda symbol.](/images/max/2000/1-Zn-cHY_cpFVxmhkIAwhYzw.png)A software company from another dimension
 
 This time I decided to do something uncommon. I have asked Martina Cantaro, a psychologist that works for our company [Lambdaclass,](http://lambdaclass.com/) to write about the work she is doing training young developers. I hope you find it useful.
 

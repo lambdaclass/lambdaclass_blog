@@ -3,7 +3,7 @@ title = "How to earn your Clojure white belt"
 date = 2015-09-07
 path = "how-to-earn-your-clojure-white-belt"
 slug = "how-to-earn-your-clojure-white-belt"
-description = "I tend to think that if I do not know how to implement something then I do not undestand completely how it works. That is why I want to…"
+description = "A beginner’s path into Clojure, from syntax and practice exercises to idiomatic code, ClojureScript resources, and writing your own Lisp."
 
 [extra]
 feature_image = "/images/2025/12/Louis_XIV_of_France.jpg"

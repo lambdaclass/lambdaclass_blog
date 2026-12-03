@@ -3,13 +3,13 @@ title = "Introducing DeMo: Decoupled Momentum Optimization for efficient distrib
 date = 2024-12-06
 path = "introducing-demo-decoupled-momentum-optimization-for-efficient-distributed-llm-training"
 slug = "introducing-demo-decoupled-momentum-optimization-for-efficient-distributed-llm-training"
-description = "An introduction to DeMo by Nous Research, which cuts communication in distributed LLM training by syncing only the fast DCT components of decoupled momentum."
+description = "How Nous Research's DeMo reduces communication in distributed LLM training by sharing only the largest DCT coefficients of each worker's local momentum."
 
 [taxonomies]
 tag = ["Machine Learning", "Distributed Systems"]
 
 [extra]
-seo_title = "Introducing DeMo: Decoupled Momentum for distributed LLMs"
+seo_title = "DeMo: Decoupled Momentum for Distributed LLM Training"
 math = true
 feature_image = "/images/2025/12/Horace_Vernet_-1789-1863-_-_Arabs_Travelling_in_the_Desert_-_P584_-_The_Wallace_Collection.jpg"
 authors = ["LambdaClass"]

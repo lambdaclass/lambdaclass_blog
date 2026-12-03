@@ -3,7 +3,7 @@ title = "Finality in leanConsensus: How ethlambda Implements 3SF-mini"
 date = 2026-04-14
 path = "finality-in-leanconsensus-how-ethlambda-implements-3sf-mini"
 slug = "finality-in-leanconsensus-how-ethlambda-implements-3sf-mini"
-description = "In our previous post, we covered how ethlambda uses LMD-GHOST and ended with an open question: how does the protocol decide when a block is permanent and the chain tip can no longer be reorged? This post covers the other half of consensus: 3-Slot Finality, minimal version."
+description = "How ethlambda uses 3SF-mini to finalize checkpoints in leanConsensus, including validator votes, justification and recovery when finality stalls."
 
 [extra]
 feature_image = "/images/2026/lean_consensus_finality/_The_School_of_Athens__by_Raffaello_Sanzio_da_Urbino.jpg"
@@ -219,7 +219,7 @@ If you want to see 3SF-mini in action, ethlambda is open source and running mult
 - [Join us on Telegram](https://t.me/ethlambda_client)
 - [Follow us on X](https://x.com/ethlambda_lean)
 
-![Diagram of slots N to N+2: each new head justifies its parent and finalizes the block before it](/images/2026/lean_consensus_finality/finalization-cascade.png)
+![In steady state, each new block carries votes that justify its parent and finalize the block two slots back.](/images/2026/lean_consensus_finality/finalization-cascade.png)
 
 
 At each slot, validators vote for the newest block as their target, citing the latest justified checkpoint as source:
@@ -293,7 +293,7 @@ In addition to being a filter, the justifiability schedule is also a **backoff m
 
 Consider a network that's been partitioned for a long time. The finalized slot is stuck at 0, and the chain head is near slot 1000:
 
-![Diagram of justifiable slots 961, 992 and 1024 near delta 1000, separated by gaps of 31 and 32 unjustifiable slots](/images/2026/lean_consensus_finality/justifiable-gaps.png)
+![Justifiable slots 961, 992 and 1024 near delta 1000, with 30 unjustifiable slots in the first gap and 31 in the second.](/images/2026/lean_consensus_finality/justifiable-gaps.png)
 
 Once the network converges:
 

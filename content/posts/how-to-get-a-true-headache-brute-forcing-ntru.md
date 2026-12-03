@@ -3,7 +3,7 @@ title = "How to get a true headache: brute forcing NTRU"
 date = 2023-04-24
 path = "how-to-get-a-true-headache-brute-forcing-ntru"
 slug = "how-to-get-a-true-headache-brute-forcing-ntru"
-description = "How NTRU public keys define a lattice, why recovering the private key reduces to finding short vectors, and why brute-force search fails in high dimensions."
+description = "How an NTRU public key defines a lattice, how private-key recovery relates to short vectors, and why exhaustive search becomes impractical in high dimensions."
 
 [taxonomies]
 tag = ["Cryptography", "Post-Quantum"]

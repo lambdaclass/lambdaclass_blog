@@ -3,7 +3,7 @@ title = "Exciting times at the intersection of Compilers and Applied Cryptograph
 date = 2023-05-03
 path = "cairo-and-mlir"
 slug = "cairo-and-mlir"
-description = "An introduction to LLVM, MLIR and Cairo's Sierra intermediate representation, and how we compile Sierra programs to MLIR from Rust to run Cairo code faster."
+description = "An introduction to LLVM, MLIR and Cairo’s Sierra intermediate representation, with a Rust example that lowers, optimizes and runs a Sierra program."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Programming Languages"]

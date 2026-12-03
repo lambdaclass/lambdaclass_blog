@@ -3,7 +3,7 @@ title = "Julia GPU"
 date = 2020-10-20
 path = "julia-gpu"
 slug = "julia-gpu"
-description = "Interview with Tim Besard, a main JuliaGPU contributor, on GPU computing in Julia: CUDA.jl versus PyCUDA, writing kernels, generic array code and multi-GPU."
+description = "JuliaGPU contributor Tim Besard discusses CUDA.jl and PyCUDA, writing GPU kernels, reusing generic array code, and using multiple GPUs from one process."
 
 [extra]
 feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.54.04---AM.png"

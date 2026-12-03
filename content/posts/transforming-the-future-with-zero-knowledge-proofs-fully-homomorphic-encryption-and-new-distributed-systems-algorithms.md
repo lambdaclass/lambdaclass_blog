@@ -3,10 +3,10 @@ title = "Transforming the Future with Zero-Knowledge Proofs, Fully Homomorphic E
 date = 2023-04-13
 path = "transforming-the-future-with-zero-knowledge-proofs-fully-homomorphic-encryption-and-new-distributed-systems-algorithms"
 slug = "transforming-the-future-with-zero-knowledge-proofs-fully-homomorphic-encryption-and-new-distributed-systems-algorithms"
-description = "Why zero-knowledge proofs, fully homomorphic encryption and new distributed systems algorithms will reshape blockchains, finance, AI, hardware and regulation."
+description = "The author explores how zero-knowledge proofs, fully homomorphic encryption, and distributed algorithms could enable verifiable, privacy-preserving apps."
 
 [extra]
-seo_title = "Transforming the Future with ZK, FHE and Distributed Systems"
+seo_title = "ZK Proofs, FHE, and New Distributed Systems Algorithms"
 feature_image = "/images/2023/04/Jan_Matejko-_Bitwa_pod_Grunwaldem--2-.jpg"
 authors = ["LambdaClass"]
 

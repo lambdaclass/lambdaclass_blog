@@ -3,13 +3,13 @@ title = "If it compiles, it is correct (almost): an introduction to Lean 4 for Z
 date = 2026-01-29
 path = "if-it-compiles-it-is-correct-almost-an-introduction-to-lean-4-for-zk-systems-and-engineering-2"
 slug = "if-it-compiles-it-is-correct-almost-an-introduction-to-lean-4-for-zk-systems-and-engineering"
-description = "At LambdaClass, we explore Lean 4 as a formal verification tool for zero-knowledge proof systems. As the ZK ecosystem matures, correctness becomes paramount: a single bug in a zkVM or proof system can compromise the security of billions of dollars in assets."
+description = "An introduction to Lean 4's type system, proof checking, and code extraction, with a worked example that verifies an addition constraint used in zkVMs."
 
 [taxonomies]
 tag = ["Formal Verification", "Zero-Knowledge Proofs"]
 
 [extra]
-seo_title = "If it compiles, it is correct (almost): Lean 4 for ZK"
+seo_title = "Lean 4 for ZK: Verifying Arithmetic Constraints"
 authors = ["LambdaClass"]
 feature_image = "/images/2026/Rene_Antoine_Houasse_-_Minerva_and_the_Triumph_of_Jupiter-_1706.jpg"
 math = true

@@ -3,10 +3,10 @@ title = "Sonic: a minimalist  alternative to Elasticsearch written in Rust"
 date = 2019-04-02
 path = "sonic-a-minimalist-alternative-to-elasticsearch-written-in-rust"
 slug = "sonic-a-minimalist-alternative-to-elasticsearch-written-in-rust"
-description = "Database implementation sits in a nice spot between computer science and software engineering. There are lot of tradeoffs to consider…"
+description = "Sonic creator Valerian Saliou explains how the open-source Rust search index supports autocomplete and returns document IDs from search queries."
 
 [extra]
-seo_title = "Sonic: a minimalist alternative to Elasticsearch in Rust"
+seo_title = "Sonic: a lightweight Rust alternative to Elasticsearch"
 feature_image = "/images/2025/12/Repin_Comune.jpeg"
 authors = ["LambdaClass"]
 

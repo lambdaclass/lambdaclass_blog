@@ -9,7 +9,7 @@ description = "This is a follow-up to our introduction of ethlambda, in which we
 tag = ["Ethereum", "ethlambda", "Post-Quantum"]
 
 [extra]
-seo_title = "Ethlambda: Building a post-quantum Ethereum client"
+seo_title = "ethlambda: Shared Tooling for Ethereum Lean Consensus"
 authors = ["LambdaClass"]
 feature_image = "/images/2026/Frans_Hals_-_Banquet_of_the_Officers_of_the_St_Hadrian_Civic_Guard_Company_-_WGA11092.jpg"
 math = false

@@ -3,10 +3,10 @@ title = "Holiday Ping: how we implemented our first open source app with Erlang 
 date = 2017-11-14
 path = "holiday-ping-how-we-implemented-our-first-open-source-app-with-erlang-and-clojurescript"
 slug = "holiday-ping-how-we-implemented-our-first-open-source-app-with-erlang-and-clojurescript"
-description = "After almost ten years of working as a developer for different companies, two years ago I started my own company LambdaClass. I did so…"
+description = "Facundo Olano explains how LambdaClass built the Erlang backend for Holiday Ping, an open-source app that sends holiday reminders via email and Slack."
 
 [extra]
-seo_title = "Holiday Ping: an open source app in Erlang and Clojurescript"
+seo_title = "Holiday Ping: an open source app in Erlang and ClojureScript"
 feature_image = "/images/2025/12/After_the_Battle_of_Grunwald_-_Alfons_Mucha.jpg"
 authors = ["LambdaClass"]
 

@@ -3,7 +3,7 @@ title = "The Road to Networking Stability"
 date = 2026-05-07
 path = "the-road-to-networking-stability"
 slug = "the-road-to-networking-stability"
-description = "Stakers told us they want to switch between execution clients without friction, sometimes leaving a node off for several days before switching back. Over the last month we shipped a series of..."
+description = "How ethrex reduced discovery traffic and transaction requests, improved peer selection for header downloads, and made full sync recover from failed batches."
 
 [taxonomies]
 tag = ["Ethereum", "ethrex"]
@@ -55,7 +55,7 @@ After a Hetzner warning on one of our servers, we improved our grafana metrics t
 
 The same fix landed in discv5, where the underlying issue was even more pronounced because the staleness threshold was set far too low (more on that below):
 
-![Grafana chart of ethrex discv5 traffic: sustained 200 to 856 req/s before the fix, dropping to single digits after deploy](/images/2026/the-road-to-networking-stability/discv5-traffic.png)
+![ethrex discv5 traffic sustained 200–600 requests per second before deployment, with an outgoing peak of 856. Both rates ended in single digits.](/images/2026/the-road-to-networking-stability/discv5-traffic.png)
 
 > ***Discv5 incoming/outgoing aggregate.** Pre-deploy: sustained 200–600 req/s with peaks up to **856 req/s** outgoing. Post-deploy: collapses to single-digit req/s (mean over the window: 87.4 / 110 req/s; last reading: 7.67 / 5 req/s).*
 
@@ -112,7 +112,7 @@ Each `NewPooledTransactionHashes` arrival, regardless of whether we'd already se
 
 After we deployed both PRs, the outbound rate decoupled from the announcement rate:
 
-![RLPx outgoing rate chart: GetPooledTransactions falls from 2K to 4K req/s to about 158 req/s after the dedup and batching deploy](/images/2026/the-road-to-networking-stability/getpooledtx-traffic.png)
+![Outgoing GetPooledTransactions requests hovered around 2,000 per second and peaked at 4,180 before deployment. The last reading was 158 per second.](/images/2026/the-road-to-networking-stability/getpooledtx-traffic.png)
 
 > ***RLPx outgoing rate, per second.** Before the deploy: `GetPooledTransactions` outgoing held at **2K–4K req/s** sustained (mean **4.18K req/s**) for hours, while incoming `NewPooledTransactionHashes` ran at only ~90 req/s. Every announcement got echoed and re-echoed as separate outbound requests. After the deploy at ~04:30: `GetPooledTransactions` collapses to **158 req/s last**, while `NewPooledTransactionHashes` stays unchanged at ~90 req/s. Our outbound request rate now scales with unique transactions, not with how many peers tell us about each one.*
 

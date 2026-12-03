@@ -3,7 +3,7 @@ title = "A fast trust minimized intent based bridge solution for Ethereum and L2
 date = 2024-01-28
 path = "a-fast-trust-minimized-intent-based-bridge-solution-for-ethereum-and-l2s-powered-by-multi-proof-storage-proofs"
 slug = "a-fast-trust-minimized-intent-based-bridge-solution-for-ethereum-and-l2s-powered-by-multi-proof-storage-proofs"
-description = "Bridges are generally insecure and economically inefficient. We propose a bridge design that is simple, modular, and utilizes multi-storage proofs and the native messaging system between Ethereum and Layer 2 networks (L2s) as a fallback mechanism."
+description = "An intent-based bridge from L2s to Ethereum uses escrow and storage proofs to repay market makers, with native messaging as a fallback."
 
 [extra]
 seo_title = "An intent-based Ethereum and L2 bridge using storage proofs"

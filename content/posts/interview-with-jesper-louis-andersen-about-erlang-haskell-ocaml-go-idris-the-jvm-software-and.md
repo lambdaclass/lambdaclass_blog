@@ -3,10 +3,10 @@ title = "Interview with Jesper Louis Andersen about Erlang, Haskell, OCaml, Go, 
 date = 2015-12-28
 path = "interview-with-jesper-louis-andersen-about-erlang-haskell-ocaml-go-idris-the-jvm-software-and"
 slug = "interview-with-jesper-louis-andersen-about-erlang-haskell-ocaml-go-idris-the-jvm-software-and"
-description = "In this occasion we interviewed Jesper Louis Andersen, a type theorist with lot of practical knowledge and experience. His blog (you should…"
+description = "In part one of the interview, Jesper Louis Andersen discusses functional programming, dependent types, deep JVM call stacks and protocol design."
 
 [extra]
-seo_title = "Jesper Louis Andersen on Erlang, Haskell, OCaml, Go, Idris"
+seo_title = "Jesper Louis Andersen on Languages and Protocols, Part I"
 feature_image = "/images/2025/12/Jeanne_d-Arc_-_Panthe--on_III.jpg"
 authors = ["LambdaClass"]
 
@@ -18,7 +18,7 @@ tag = ["Functional Programming", "Erlang"]
 
 In this occasion we interviewed Jesper Louis Andersen, a type theorist with lot of practical knowledge and experience. His [blog](https://medium.com/@jlouis666) (you should also check his old [blog](http://jlouisramblings.blogspot.com/), you will find a lot of good things over there) and code (specially things like [safetyvalve](https://github.com/jlouis/safetyvalve) and [fuse](https://github.com/jlouis/fuse)) have been a big inspiration to me. That is why I published the interview in two parts: I had too many questions for him. I hope you enjoy reading his answers as much as I did.
 
-![Land of Lisp cartoon of a general briefing troops on the wars against the Republic of Haskell](/images/max/2000/1-mIrYVuSZtaYe3WJkRwUqwQ.jpeg)
+![Land of Lisp cartoon in which a speaker points to a map of the Republic of Haskell and reports troop defections.](/images/max/2000/1-mIrYVuSZtaYe3WJkRwUqwQ.jpeg)
 
   
 I published part II of the interview. [Check it out!](https://medium.com/this-is-not-a-monad-tutorial/interview-with-jesper-louis-andersen-about-erlang-haskell-ocaml-go-idris-the-jvm-software-and-5628fe591295)

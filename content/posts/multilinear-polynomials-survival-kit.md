@@ -3,7 +3,7 @@ title = "Multilinear polynomials: survival kit"
 date = 2025-08-26
 path = "multilinear-polynomials-survival-kit"
 slug = "multilinear-polynomials-survival-kit"
-description = "Basic properties of multilinear polynomials: interpolation, evaluations versus coordinates, tensorization and products, as groundwork for faster sumcheck."
+description = "How evaluations on the Boolean hypercube give Lagrange coordinates, and how tensor products and products of multilinear polynomials prepare for faster sumcheck."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Math"]

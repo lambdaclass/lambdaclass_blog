@@ -3,7 +3,7 @@ title = "How we are shaping the future of modular blockchains with  Zero Knowled
 date = 2023-03-07
 path = "how-we-are-shaping-the-future-of-modular-blockchains-with-zero-knowledge-proof-verifications-in-ethereum"
 slug = "how-we-are-shaping-the-future-of-modular-blockchains-with-zero-knowledge-proof-verifications-in-ethereum"
-description = "Our Starknet work, including cairo-rs, starknet_in_rust, a Cairo STARK prover and a Tendermint sequencer, and ZK projects we support such as Herodotus and Giza."
+description = "Our work on cairo-rs, starknet_in_rust, a Cairo STARK prover and a Tendermint-based sequencer prototype, plus ZK projects Herodotus and Giza."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Ethereum"]

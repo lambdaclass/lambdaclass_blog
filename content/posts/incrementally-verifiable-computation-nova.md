@@ -3,7 +3,7 @@ title = "Incrementally verifiable computation: NOVA"
 date = 2023-01-20
 path = "incrementally-verifiable-computation-nova"
 slug = "incrementally-verifiable-computation-nova"
-description = "How Nova achieves incrementally verifiable computation with folding schemes over committed relaxed R1CS instead of recursive SNARKs, and why that is cheaper."
+description = "How Nova folds committed relaxed R1CS instances to verify computations step by step, with a lightweight verifier and an optional final zero-knowledge proof."
 
 [extra]
 feature_image = "/images/2025/12/Edmund_blair_leighton_accolade.jpg"

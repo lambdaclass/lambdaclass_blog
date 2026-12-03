@@ -3,7 +3,7 @@ title = "ethlambda: how we got a 3x speedup in signature aggregation"
 date = 2026-04-30
 path = "ethlambda-how-we-got-a-3x-speedup-in-signature-aggregation"
 slug = "ethlambda-how-we-got-a-3x-speedup-in-signature-aggregation"
-description = "Devnet 4 of the post-quantum leanConsensus testnet introduced recursive signature aggregation through leanMultisig. The change is good for the network (fewer proofs to verify per block), but it..."
+description = "On its devnet 4 setup, ethlambda stopped missing proposals by moving aggregation to a background task and cut aggregation time threefold with x86-64-v3."
 
 [taxonomies]
 tag = ["Ethereum", "ethlambda", "Post-Quantum", "Performance"]

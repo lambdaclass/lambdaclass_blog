@@ -3,7 +3,7 @@ title = "Introducing ethlambda: A Lean Consensus Client for Ethereum's Next Era"
 date = 2026-01-20
 path = "introducing-ethlambda-a-lean-consensus-client-for-ethereums-next-era"
 slug = "introducing-ethlambda-a-lean-consensus-client-for-ethereums-next-era"
-description = "At LambdaClass we have been working on an Ethereum Lean Consensus client called ethlambda. As Ethereum prepares for its most ambitious consensus layer redesign since the Merge, client diversity will be more important than ever."
+description = "LambdaClass introduces ethlambda, a Rust client for Ethereum’s Lean Consensus redesign, and covers client diversity, fast finality and hash-based signatures."
 
 [taxonomies]
 tag = ["Ethereum", "ethlambda"]

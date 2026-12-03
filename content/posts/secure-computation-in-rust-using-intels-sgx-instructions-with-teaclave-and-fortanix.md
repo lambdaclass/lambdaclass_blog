@@ -3,7 +3,7 @@ title = "Secure computation in Rust: Using Intel's SGX instructions with Teaclav
 date = 2022-05-05
 path = "secure-computation-in-rust-using-intels-sgx-instructions-with-teaclave-and-fortanix"
 slug = "secure-computation-in-rust-using-intels-sgx-instructions-with-teaclave-and-fortanix"
-description = "TEEs can be thought of as processes that are running \"isolated\" from the OS and upper layers in a secure part of the CPU. The idea of this is to help to significantly reduce the attack surface. "
+description = "A comparison of Apache Teaclave and Fortanix EDP for building Intel SGX enclaves in Rust, with hello-world examples and trade-offs for each SDK."
 
 [extra]
 seo_title = "Secure computation in Rust: Intel SGX, Teaclave and Fortanix"
@@ -56,7 +56,7 @@ Some important aspects:
   * Entering the enclave via function calls, jumps or stack/register manipulation is not possible. To do so you have to use a specific CPU instruction which also does some safety checks ([E]call, [O]call).
   * **Enclave's memory is encrypted** , and the key used changes on every power cycle. It's stored within the CPU and is not accessible.
 
-![Diagram of an SGX enclave: protected code and data isolated from apps, OS, hypervisor and host, locked inside the CPU](/images/external/Lb332Bp.png)Source: Microsoft Azure Confidential Computing [Documentation](https://docs.microsoft.com/en-us/azure/confidential-computing/confidential-computing-enclaves)
+![Intel SGX diagram showing enclave code and data protected from other apps, the operating system, the hypervisor, and the host.](/images/external/Lb332Bp.png)Source: Microsoft Azure Confidential Computing [Documentation](https://docs.microsoft.com/en-us/azure/confidential-computing/confidential-computing-enclaves)
 
 **Warning** : if you are considering developing an SGX application, we'd highly suggest [checking your CPU](https://github.com/ayeks/SGX-hardware#desktop-cpus-affected-by-the-product-change-notification-from-2015) and whether it has SGX support. Intel's C++ SDK has some simulation capabilities (as we'll see later), but those aren't fully fleshed out. We managed to run in a Macbook Pro some sample projects using Teclave's simulation mode... but at what cost? So, only if you like stepping on Legos for fun try running SGX in your M1.
 

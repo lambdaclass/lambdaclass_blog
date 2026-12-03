@@ -3,7 +3,7 @@ title = "Ballista, a distributed compute platform made with Rust and Apache Arro
 date = 2021-01-28
 path = "ballista-a-distributed-compute-platform-made-with-rust-and-apache-arrow"
 slug = "ballista-a-distributed-compute-platform-made-with-rust-and-apache-arrow"
-description = "Andy Grove, creator of Ballista, on his distributed compute platform built with Rust and Apache Arrow, its query engine, and how it compares to Spark and Dask."
+description = "Andy Grove explains how Ballista uses Rust and Apache Arrow for distributed queries and what sets its columnar engine apart from Apache Spark."
 
 [extra]
 seo_title = "Ballista: distributed compute with Rust and Apache Arrow"
@@ -22,7 +22,7 @@ tag = ["Distributed Systems", "Rust"]
 
 As distributed computing platforms continue to become more relevant and new programming languages emerge with a modern approach and a focus on features that more traditional languages aren’t suited for, new and interesting technologies start appearing. In this interview, Andy Grove, software engineer and creator of [Ballista](https://github.com/ballista-compute/ballista), a fresh distributed computing platform built primarily on Rust and powered by Apache Arrow technologies, provides some insight on the motivations behind the project as well as the technical details and features that make Ballista different.
 
-![Diagram of planned Ballista integrations: Java and Python clients, a JDBC driver and a Spark connector reaching Rust executors over Arrow Flight](/images/max/2000/1-kYa4OnwY6NrvClA6wPpjZQ.png)Ballista is a work in progress. Once completed, its integrations will work like this. (Source: official documentation)
+![Planned Ballista integrations connect a Rust client with Python bindings, a Java client, a JDBC driver and a Spark connector to the cluster over Arrow Flight.](/images/max/2000/1-kYa4OnwY6NrvClA6wPpjZQ.png)Ballista is a work in progress. Once completed, its integrations will work like this. (Source: official documentation)
 
 * * *
 

@@ -3,7 +3,7 @@ title = "Tekton: deploying AI Agents at scale for the next generation of softwar
 date = 2026-03-17
 path = "tekton-deploying-ai-agents-at-scale-for-the-next-generation-of-software-development"
 slug = "tekton-deploying-ai-agents-at-scale"
-description = "AI is now good enough to tackle most software but it is not yet perfect. The challenge is to leverage AI to increase our productivity without sacrificing quality or safety; keeping humans in the loop, increasing visibility, reducing friction and adding guardrails."
+description = "Tekton runs coding agents in isolated virtual machines and gives teams a shared dashboard to follow tasks, preview changes and create pull requests."
 
 [extra]
 seo_title = "Tekton: deploying AI agents at scale"
@@ -53,7 +53,7 @@ When the feature is done, a PR can be created from the dashboard itself. We plan
 
 Tekton's architecture can be seen in the following diagram:
 
-![Tekton architecture: user prompts the dashboard, which spins up a coding agent VM on a NixOS server that deploys a feature VM routed by Caddy](/images/2026/tekton/upload_c00d60ef33d99fa79f4f8fefc3f77ce4.png)
+![The dashboard starts a coding agent in a VM on NixOS. The agent builds and deploys a feature to a separate VM, and Caddy routes the user’s preview request to it.](/images/2026/tekton/upload_c00d60ef33d99fa79f4f8fefc3f77ce4.png)
 
 Our Bare metal server runs NixOS, and uses [nspawn containers](https://nixcademy.com/posts/nixos-nspawn/) (we may switch to     a nixos microvms setup in the future, but this is enough for our current usecase) to create lightweight VMs both for coding agents and for deploying anything users do. Users communicate with the dashboard, a React frontend with a Rust (Axum) backend which then manages the creation, destruction and communication with the VMs (both for coding and for deploying features).
 

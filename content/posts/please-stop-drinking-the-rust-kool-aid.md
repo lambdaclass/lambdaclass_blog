@@ -3,7 +3,7 @@ title = "Please stop drinking the Rust Kool-Aid"
 date = 2023-05-24
 path = "please-stop-drinking-the-rust-kool-aid"
 slug = "please-stop-drinking-the-rust-kool-aid"
-description = "Rust prevents many memory bugs but not all. How memory leaks, panics, deadlocks, race conditions, macros and unsafe code can still crash long-running systems."
+description = "Rust prevents many memory bugs at compile time. The post covers leaks, panics, deadlocks, race conditions, unsafe code, and the maintenance cost of macros."
 
 [taxonomies]
 tag = ["Rust", "Programming Languages"]
@@ -17,7 +17,7 @@ We've been using Rust since 2014. We're big fans of Rust. This doesn't imply tha
 
 Some days ago, Péter Szilágyi, team lead at Ethereum, said that the C version of the KZG library crashed on some systems:
 
-[![Tweet by Peter Szilagyi: the C KZG library is slower than Go in some functions and crashes with an illegal instruction on older CPUs](/images/2023/05/twitter.png)](https://twitter.com/peter_szilagyi/status/1650608687810068480)
+[![Péter Szilágyi reports that C KZG was six times slower than Go in half the functions, twice as fast in others, and hit an illegal instruction on one older CPU.](/images/2023/05/twitter.png)](https://twitter.com/peter_szilagyi/status/1650608687810068480)
 
 If we want to build safe and robust systems, they need to take into account the possibility of crashes, whether they’re written in C, Rust, Erlang or Java. Rust Language is one of the most used for new performant systems.
 

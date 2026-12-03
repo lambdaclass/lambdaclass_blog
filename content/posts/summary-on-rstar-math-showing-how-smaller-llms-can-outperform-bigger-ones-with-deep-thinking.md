@@ -9,7 +9,7 @@ description = "A summary of rStar-Math, which uses Monte Carlo tree search, a pr
 tag = ["Machine Learning"]
 
 [extra]
-seo_title = "Summary of rStar-Math: smaller LLMs outperform bigger ones"
+seo_title = "rStar-Math: how smaller models can beat larger ones at math"
 math = true
 feature_image = "/images/2025/12/Saint_Jerome_Writing-Caravaggio_-1605-6-.jpg"
 authors = ["LambdaClass"]

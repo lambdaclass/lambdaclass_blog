@@ -57,7 +57,7 @@ Finally, we have **Global Memory**. This memory is the one we see in the specifi
 
 As tends to happen with hardware, operations become more expensive as we move to larger memories.
 
-![GPU memory hierarchy on an A100: per-SM registers and L1 or shared memory, a shared L2 cache, and global DRAM](/images/external/gr4u7ru.png)  
+![A100 memory hierarchy showing registers, combined L1/shared memory, and a read-only path per SM, plus a shared L2 cache and global DRAM.](/images/external/gr4u7ru.png)  
 _image from[Cuda Refresher - Nvidia blog](https://developer.nvidia.com/blog/cuda-refresher-cuda-programming-model/)_
 
 *_Nvidia has also released a new kind of cores, called Tensor Cores, for their Tensor Cores GPUs. These cores can run a small matrix multiplication of floating points in mixed precision as a native operation to further optimize machine learning algorithms_

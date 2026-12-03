@@ -3,7 +3,7 @@ title = "Interview with Brad Chamberlain about a productive parallel programming
 date = 2018-02-12
 path = "interview-with-brad-chamberlain-about-chapel-a-productive-parallel-programming-language"
 slug = "interview-with-brad-chamberlain-about-chapel-a-productive-parallel-programming-language"
-description = "As you might know, I am a big fan of concurrency, parallelism and distribution but I know almost nothing about high performance computing…"
+description = "Brad Chamberlain explains how Chapel expresses parallelism and locality and compares its code and performance with other approaches to parallel programming."
 
 [extra]
 seo_title = "Interview with Brad Chamberlain about the Chapel language"
@@ -83,7 +83,7 @@ Today, Chapel programs tend to perform competitively with hand-coded C and C++. 
 
 Since we care about code clarity, we tend to graph the Computer Language Benchmark Game results on scatter plots showing normalized execution times versus code compactness (as a proxy metric for clarity). In such views, Chapel tends to fall in a very unique position, being competitive in speed with the fastest languages while also nearly as compact as scripting languages. The following two plots illustrate this (the right graph zooms in on the fastest entries for readability):
 
-![Benchmarks Game scatter plot of execution time versus compressed code size, with Chapel near the fast and compact corner](/images/max/2000/0-5HKm6tfdrqfXiXWP.png)![Zoomed scatter plot of the fastest Benchmarks Game entries, with Chapel smaller than C, C++, Rust and Go at similar speed](/images/max/2000/0-YHDLOnTtFepJmsUV.png)
+![Benchmarks Game scatter plot of execution time versus compressed code size, with Chapel near the fast and compact corner](/images/max/2000/0-5HKm6tfdrqfXiXWP.png)![Zoomed runtime versus compressed code size plot. Chapel’s fastest entry is smaller than those for C, C++, Rust and Go. It runs faster than Go and slower than the other three.](/images/max/2000/0-YHDLOnTtFepJmsUV.png)
 
 **Why did you implement Chapel using LLVM?**
 

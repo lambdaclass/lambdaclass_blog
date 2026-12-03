@@ -3,7 +3,7 @@ title = "Interview with Dask’s creator: Scale your Python from one computer to
 date = 2019-09-03
 path = "interview-with-dasks-creator-scale-your-python-from-one-computer-to-a-thousand"
 slug = "interview-with-dasks-creator-scale-your-python-from-one-computer-to-a-thousand"
-description = "My love for building distributed systems with Erlang, databases and fetching huge volumes of data still lives on. But nowadays I want to…"
+description = "Dask creator Matthew Rocklin explains how Dask parallelizes Python libraries such as NumPy and pandas on a single machine or across a distributed cluster."
 
 [extra]
 seo_title = "Interview with Dask's creator on scaling Python"

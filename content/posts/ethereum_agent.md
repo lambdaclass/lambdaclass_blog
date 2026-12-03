@@ -3,13 +3,13 @@ title = "Ethereum Agent: a typescript SDK designed for agents to operate autonom
 date = 2026-01-23
 path = "ethereum-agent-a-typescript-sdk-designed-for-agents-to-operate-autonomously-in-ethereum"
 slug = "ethereum-agent-a-typescript-sdk-designed-for-agents-to-operate-autonomously-in-ethereum"
-description = "To address the architectural gaps in existing Ethereum libraries for autonomous AI agents, we built eth-agent, a typescript SDK designed from first principles for autonomous Ethereum interaction, with safety constraints that are fundamental to the execution model."
+description = "eth-agent is a TypeScript SDK for autonomous Ethereum transactions. Its constraints engine enforces policies even when an agent proposes an unsafe action."
 
 [taxonomies]
 tag = ["Ethereum", "Machine Learning"]
 
 [extra]
-seo_title = "Ethereum Agent: a typescript SDK for autonomous AI agents"
+seo_title = "eth-agent: a TypeScript SDK for AI agents on Ethereum"
 authors = ["LambdaClass"]
 feature_image = "/images/2026/Napoleon_at_the_Battle_of_Rivoli.jpg"
 math = false

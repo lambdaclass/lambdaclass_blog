@@ -3,7 +3,7 @@ title = "All the ways lead to Rome: a summary of our trip to Eurocrypt, zkSummit
 date = 2026-05-21
 path = "all-the-ways-lead-to-rome-a-summary-of-our-trip-to-eurocrypt-zksummit-and-zkproof"
 slug = "all-the-ways-lead-to-rome-a-summary-of-our-trip-to-eurocrypt-zksummit-and-zkproof"
-description = "During the last two weeks, cryptographic research moved to Rome with a host of events: May 7th featured the return of zkSummit 14, May 9th-10th had zkProof 8 and several Eurocrypt side-events and..."
+description = "LambdaClass recaps zkSummit 14, zkProof 8 and Eurocrypt 2026 in Rome, covering zero-knowledge proofs, formal verification and post-quantum research."
 
 [taxonomies]
 tag = ["Cryptography", "Zero-Knowledge Proofs"]

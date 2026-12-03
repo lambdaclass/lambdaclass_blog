@@ -3,13 +3,13 @@ title = "Why we believe that Pod, an optimal-latency, censorship-free, and accou
 date = 2025-02-13
 path = "why-we-believe-that-pod-an-optimal-latency-censorship-free-and-accountable-generalized-consensus-layer-is-a-groundbreaking-technology-for-blockchains-and-distributed-systems"
 slug = "why-we-believe-that-pod-an-optimal-latency-censorship-free-and-accountable-generalized-consensus-layer-is-a-groundbreaking-technology-for-blockchains-and-distributed-systems"
-description = "How Pod reaches one round-trip latency by removing inter-replica communication: its design, timestamps, accountability, algorithms and use in auctions."
+description = "How Pod confirms honest clients' transactions within one round trip without replica communication during writes, and what its timestamps offer auctions."
 
 [taxonomies]
 tag = ["Distributed Systems", "Ethereum"]
 
 [extra]
-seo_title = "Pod: an optimal-latency, censorship-free consensus layer"
+seo_title = "Pod: Low-Latency, Censorship-Resistant Generalized Consensus"
 math = true
 feature_image = "/images/2025/12/Jean-Louis_Lefort_-_La_Sainte_Chapelle.png"
 authors = ["LambdaClass"]

@@ -3,7 +3,7 @@ title = "Interview with Jay Kreps about Apache Kafka"
 date = 2016-02-22
 path = "interview-with-jay-kreps-about-apache-kafka"
 slug = "interview-with-jay-kreps-about-apache-kafka"
-description = "This time we interviewed Jay Kreps, one of the creators of Apache Kafka. Kafka is an open source messaging system with a few design choices…"
+description = "Apache Kafka co-creator Jay Kreps explains why Kafka was built around a distributed log and how partitions support high-throughput, low-latency messaging."
 
 [extra]
 feature_image = "/images/2025/12/William_Bouguereau_-_Dante_and_Virgile_-_Google_Art_Project_2.jpg"

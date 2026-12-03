@@ -3,7 +3,7 @@ title = "Inteview with Thomas Wiecki about Probabilistic programming and PyMC"
 date = 2018-11-16
 path = "inteview-with-thomas-wiecki-about-probabilistic-programming-and-pymc"
 slug = "inteview-with-thomas-wiecki-about-probabilistic-programming-and-pymc"
-description = "After studying and working with distributed systems my interests drifted into data science, artificial intelligence, machine learning and…"
+description = "Thomas Wiecki explains probabilistic programming in PyMC3, its use of Hamiltonian Monte Carlo, and how it compares with Stan and Edward."
 
 [extra]
 seo_title = "Thomas Wiecki on probabilistic programming and PyMC"

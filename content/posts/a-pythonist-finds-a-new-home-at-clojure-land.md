@@ -3,7 +3,7 @@ title = "A Pythonist finds a new home at Clojure land"
 date = 2017-04-14
 path = "a-pythonist-finds-a-new-home-at-clojure-land"
 slug = "a-pythonist-finds-a-new-home-at-clojure-land"
-description = "Welcome back to another interview of Not a Monad Tutorial. In this opportunity I decided to interview Facundo Olano, a friend, a teammate…"
+description = "Facundo Olano discusses what drew him to Python and Clojure, his experience with Common Lisp and Node.js, and how those languages shaped his work."
 
 [extra]
 feature_image = "/images/2025/12/Marc_Antony-s_Oration_at_Caesar-s_Funeral_by_George_Edward_Robertson.jpg"

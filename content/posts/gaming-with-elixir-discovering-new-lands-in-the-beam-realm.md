@@ -3,7 +3,7 @@ title = "Gaming with Elixir: discovering new lands in the BEAM realm"
 date = 2017-04-20
 path = "gaming-with-elixir-discovering-new-lands-in-the-beam-realm"
 slug = "gaming-with-elixir-discovering-new-lands-in-the-beam-realm"
-description = "In this opportunity I interviewed somebody I don’t normally interview: a client, Chris Jimison, CTO of Merigo. One of my clients. After working for almost a year with Merigo, I appreciate and…"
+description = "Merigo CTO Chris Jimison explains how the company uses Elixir to build multiplayer game backends and run custom scripts across distributed servers."
 
 [extra]
 feature_image = "/images/2025/12/Louis_XIV_en_Jupiter-_vainqueur_de_la_Fronde.jpg"
@@ -19,7 +19,7 @@ To sum up I did this interview because I wanted to share my experience of using 
 
 _Discuss and vote at_[ _lobsters_](https://lobste.rs/s/f1wxuc/gaming_with_elixir_discovering_new_lands) _,_[_reddit_](https://www.reddit.com/r/programming/comments/66hnpk/gaming_with_elixir_discovering_new_lands_in_the/) _and_[ _hn_](https://news.ycombinator.com/item?id=14156379) _._
 
-![Box of the Elixir board game showing a wizard holding a bubbling flask beside hooded alchemists](/images/max/2000/1-3HjK0CX5813XXtDwfKIhWw.jpeg)
+![Elixir board game box showing a wizard holding a bubbling flask beside two hooded figures.](/images/max/2000/1-3HjK0CX5813XXtDwfKIhWw.jpeg)
 
 **Could you describe your experience in the software industry?**
 

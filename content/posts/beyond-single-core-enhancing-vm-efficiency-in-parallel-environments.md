@@ -3,7 +3,7 @@ title = "Beyond Single-Core: Enhancing VM Efficiency in Parallel Environments"
 date = 2024-03-22
 path = "beyond-single-core-enhancing-vm-efficiency-in-parallel-environments"
 slug = "beyond-single-core-enhancing-vm-efficiency-in-parallel-environments"
-description = "How we traced a multicore scaling regression in the Cairo VM to cache misses and fixed it with a cache-friendly MemoryCell, with benchmarks on x86 and ARM."
+description = "How we traced a Cairo VM scaling regression on x86 to cache misses, redesigned MemoryCell, and compared the results on x86 and Apple silicon."
 
 [taxonomies]
 tag = ["Performance", "Zero-Knowledge Proofs"]

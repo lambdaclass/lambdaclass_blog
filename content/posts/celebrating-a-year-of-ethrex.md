@@ -3,7 +3,7 @@ title = "Celebrating a year of ethrex"
 date = 2025-05-16
 path = "celebrating-a-year-of-ethrex"
 slug = "celebrating-a-year-of-ethrex"
-description = "A year of ethrex, our Rust Ethereum L1 and L2 client: why we built it, how we keep it to 62k lines, its multi-prover based rollups and the push to 1 gigagas/s."
+description = "One year into ethrex, LambdaClass explains its 62,000-line repository, Ethereum rollups with multiple provers, and the goal of 1 gigagas per second."
 
 [extra]
 feature_image = "/images/2025/12/Jean-Le--on_Ge--ro--me_-_Louis_XIV_and_Moliere.jpg"

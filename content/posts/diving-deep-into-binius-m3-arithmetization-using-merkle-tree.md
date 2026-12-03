@@ -3,7 +3,7 @@ title = "Diving deep into Binius M3 arithmetization using Merkle tree inclusion 
 date = 2025-06-23
 path = "diving-deep-into-binius-m3-arithmetization-using-merkle-tree"
 slug = "diving-deep-into-binius-m3-arithmetization-using-merkle-tree"
-description = "How Binius M3 arithmetization uses tables and channels instead of an execution trace, walking through the Merkle tree inclusion gadget table by table."
+description = "How Binius M3 uses tables and balanced channels without requiring a global execution trace, illustrated with its Merkle tree inclusion gadget."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs"]

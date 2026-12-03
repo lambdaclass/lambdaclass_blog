@@ -3,10 +3,10 @@ title = "Interview with Will Kurt on his latest book: Bayesian Statistics The Fu
 date = 2019-06-04
 path = "interview-with-will-kurt-on-his-latest-book-bayesian-statistics-the-fun-way"
 slug = "interview-with-will-kurt-on-his-latest-book-bayesian-statistics-the-fun-way"
-description = "As most devs I have a diverse set of  interests: functional programming, operating systems, type systems, distributed systems, and data…"
+description = "Will Kurt explains why he wrote a beginner-friendly introduction to Bayesian statistics and discusses probability, p-values, and p-hacking."
 
 [extra]
-seo_title = "Interview with Will Kurt on Bayesian Statistics The Fun Way"
+seo_title = "Will Kurt on Bayesian Statistics the Fun Way"
 feature_image = "/images/2025/12/Parisian_Cafe_by_Repin.jpg"
 authors = ["LambdaClass"]
 

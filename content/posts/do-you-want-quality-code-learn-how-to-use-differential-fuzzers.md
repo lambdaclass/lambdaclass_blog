@@ -3,7 +3,7 @@ title = "Do You Want Quality Code? Learn How to Use Differential Fuzzers!"
 date = 2023-04-14
 path = "do-you-want-quality-code-learn-how-to-use-differential-fuzzers"
 slug = "do-you-want-quality-code-learn-how-to-use-differential-fuzzers"
-description = "What differential fuzzing is, when to use it, and how to build one in Rust with libfuzzer that compares two deflate decoders and adapts inputs and outputs."
+description = "See when to use differential fuzzing, how a Rust fuzzer compares two DEFLATE decoders, and how to normalize inputs and outputs across implementations."
 
 [taxonomies]
 tag = ["Security", "Programming"]

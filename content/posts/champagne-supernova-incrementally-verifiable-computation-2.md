@@ -3,7 +3,7 @@ title = "Champagne SuperNova, incrementally verifiable computation"
 date = 2023-02-02
 path = "champagne-supernova-incrementally-verifiable-computation-2"
 slug = "champagne-supernova-incrementally-verifiable-computation-2"
-description = "An overview of SuperNova, which generalizes Nova to non-uniform IVC: vector commitments, relaxed R1CS folding, and paying per step only for the instruction run."
+description = "How SuperNova extends Nova to non-uniform IVC using vector commitments and relaxed R1CS folding. It keeps a separate running instance for each instruction."
 
 [extra]
 math = true

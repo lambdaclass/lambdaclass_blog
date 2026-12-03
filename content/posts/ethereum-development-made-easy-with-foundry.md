@@ -3,7 +3,7 @@ title = "Ethereum development made easy with Foundry"
 date = 2022-08-01
 path = "ethereum-development-made-easy-with-foundry"
 slug = "ethereum-development-made-easy-with-foundry"
-description = "A hands-on introduction to Foundry, the Rust Ethereum toolkit: creating projects with Forge, deploying and calling contracts with Cast, tests, traces and gas."
+description = "A hands-on introduction to Foundry. Create, deploy, and test Solidity contracts with Forge, call them with Cast, and inspect execution traces and gas costs."
 
 [taxonomies]
 tag = ["Ethereum", "Security"]

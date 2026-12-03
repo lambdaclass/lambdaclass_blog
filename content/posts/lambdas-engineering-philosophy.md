@@ -3,7 +3,7 @@ title = "Lambda’s engineering philosophy"
 date = 2023-09-27
 path = "lambdas-engineering-philosophy"
 slug = "lambdas-engineering-philosophy"
-description = "How our engineering team works: be curious, observe and measure, discuss problems openly, avoid complexity, dogfood your tools and generalize only at the end."
+description = "LambdaClass engineers describe how they measure results, discuss problems early, simplify designs, use their own tools and generalize when necessary."
 
 [taxonomies]
 tag = ["Programming"]

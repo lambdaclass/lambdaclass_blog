@@ -6,7 +6,7 @@ slug = "eric-merritt-erlang-and-distributed-systems-expert-gives-his-views-on-be
 description = "Interview with Eric Merritt, author of Erlang and OTP in Action and creator of Joxa, on the BEAM VM, LFE, Elixir, laziness and Hindley–Milner type systems."
 
 [extra]
-seo_title = "Eric Merritt on BEAM languages and Hindley–Milner types"
+seo_title = "Eric Merritt: BEAM languages and Hindley–Milner type systems"
 feature_image = "/images/2025/12/Le_Jugement_de_Salomon_-_1649_-_Nicolas_Poussin_-_Louvre_-_INV_7277_-_MR_2316.jpg"
 authors = ["LambdaClass"]
 
@@ -14,7 +14,7 @@ authors = ["LambdaClass"]
 tag = ["Erlang", "Programming", "Functional Programming"]
 +++
 
-![Orange illustration of two men on corded phones: Hello Mike. Hello Joe. System working? Seems to be, from the Erlang movie](/images/max/2000/1-Bvd7l2Q-OmEhkVC2qcclJA.png)
+![Orange illustration of Joe and Mike on corded phones checking whether the system is working.](/images/max/2000/1-Bvd7l2Q-OmEhkVC2qcclJA.png)
 
 ### Eric Merritt, Erlang and distributed systems expert, gives his views on BEAM languages, Hindley–Milner type systems and new technologies
 

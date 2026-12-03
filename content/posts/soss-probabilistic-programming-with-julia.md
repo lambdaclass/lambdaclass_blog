@@ -3,7 +3,7 @@ title = "Soss: Probabilistic Programming with Julia"
 date = 2020-05-19
 path = "soss-probabilistic-programming-with-julia"
 slug = "soss-probabilistic-programming-with-julia"
-description = "Interview with Chad Scherrer, creator of Soss, a Julia probabilistic programming library, on models as ASTs and how it compares to PyMC3, Turing and Gen."
+description = "Soss creator Chad Scherrer explains how the Julia library uses syntax trees for assignments and samples, and compares it with PyMC3, Turing and Gen."
 
 [extra]
 feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.10.27---PM.png"
