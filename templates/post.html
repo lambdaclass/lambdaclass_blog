@@ -5,7 +5,7 @@
 
 {#- Search results cut titles near 60 characters; long titles drop the site suffix. -#}
 {#- `extra.seo_title` is an optional shorter title for search results; the page heading keeps `title`. -#}
-{% block title %}{%- set t = page.extra.seo_title | default(value=page.title) -%}{{ t }}{% if t | length <= 41 %} - {{ config.title }}{% endif %}{% endblock %}
+{% block title %}{%- if page.extra.seo_title %}{% set t = page.extra.seo_title %}{% else %}{% set t = page.title %}{% endif -%}{{ t }}{% if t | length <= 41 %} - {{ config.title }}{% endif %}{% endblock %}
 
 {% block description %}{{ seo::describe(page=page) }}{% endblock %}
 

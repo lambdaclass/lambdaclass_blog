@@ -42,7 +42,7 @@ def front_matter(path):
 def write_stub(path, target):
     """Write a stub at /<path>/ pointing at /<target>; never overwrite a real page."""
     out = os.path.join(PUBLIC, path.strip("/"), "index.html")
-    if os.path.exists(out):
+    if os.path.exists(out) and "<title>Moved</title>" not in open(out, encoding="utf-8").read():
         return 0
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:

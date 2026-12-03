@@ -45,6 +45,7 @@
             python3 scripts/webp_images.py public
             python3 scripts/lazy_images.py public
             python3 scripts/llms_txt.py public
+            python3 scripts/legacy_redirects.py public
             # Minify CSS
             find public -name "*.css" -print0 | xargs -0 -I{} lightningcss --minify {} -o {}
             # Minify JS (excluding already minified files)
