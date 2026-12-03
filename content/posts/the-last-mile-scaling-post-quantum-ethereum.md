@@ -42,7 +42,9 @@ style="margin:1.5em 0;padding-left:1em;border-left:2px solid currentColor;font-s
 <p>We began this series with the need to accelerate Ethereum&#39;s transition to stronger cryptography, in response to quantum computing and the possibility of AI-assisted mathematical breakthroughs. We then examined what a cryptographic break could damage, and how the protocol, users and operators could prepare. This final post looks at the destination: an Ethereum that can operate with post-quantum cryptography at a cost and scale people can use.</p>
 <p>Imagine that the necessary migrations have happened and Ethereum has retired its vulnerable cryptography. Transactions are authorized with new signatures, and validators use a secure replacement for BLS. Depending on the transition, rollups might temporarily be publishing data through calldata. The network continues running, but some of its previous capacity may be expensive to recover.</p>
 <p>That is the gap between readiness and operation at scale. Closing it requires work across execution, consensus, data availability and networking. Much of that work can advance before the transition; its order depends on which path Ethereum takes.</p>
-<h2>The goal</h2>
+
+## The goal
+
 <p>Completing Ethereum&#39;s transition to post-quantum cryptography would be a major milestone. The goal is to make that secure network efficient, affordable and able to scale.</p>
 <p>For this next stage, we take the cryptographic transition as our starting point: Ethereum has adopted the new schemes and retired the vulnerable ones. Much of the remaining work concerns two closely connected problems: <strong>networking and performance</strong>. This is the distinction between <em>pqai-ready</em> and <em>pqai-scaled</em> introduced in the Ethlabs proposal we discussed previously. <sup><a href="https://ethlabs.org/writings/pqai27.html">[1]</a></sup></p>
 <p>The networking problem starts with larger signatures. Every transaction and validator vote needs to reach the nodes that process it. If each carries a much larger signature, supporting the same activity requires more bandwidth. Increasing activity makes that burden grow further.</p>
@@ -80,8 +82,12 @@ style="margin:1.5em 0;padding-left:1em;border-left:2px solid currentColor;font-s
 </tr>
 </tbody></table></div>
 <p>Some of these limitations could be resolved before Ethereum retires its old cryptography. Others might be accepted temporarily to let migration begin sooner.</p>
-<h2>The last mile</h2>
-<h3>Execution: from individual signatures to an aggregate proof</h3>
+
+## The last mile
+
+
+### Execution: from individual signatures to an aggregate proof
+
 <p>Consider a wallet sending an ordinary transfer. Its signature establishes that the account authorized the action. Changing the signature scheme can protect that authorization, but it also changes what nodes must download and check.</p>
 <p>Hash-based signatures are much larger than today&#39;s ECDSA signatures. The leanSPHINCS parameter set used in our current proposal produces a 7,740-byte signature; the exact size depends on the scheme and parameters. Carrying a separate signature for each transaction increases the bytes nodes must download and the checks they must perform. <sup><a href="https://github.com/ethereum/EIPs/pull/12672">[2]</a></sup></p>
 <p>Under <strong>EIP-8288</strong>, a transaction declares the signature it requires: which key must have signed which message. The signature travels alongside it until aggregation. The block then carries the transactions, their compact signature requirements and an aggregate proof satisfying those requirements. Execution clients verify that proof in place of the original signatures. This is how the proposal reduces the data and verification burden described above. <sup><a href="https://eips.ethereum.org/EIPS/eip-8288">[3]</a></sup></p>
@@ -377,12 +383,16 @@ html[data-theme="dark"] .pq4{
  }
 })();
 </script></figure>
-<h3>Beyond signatures</h3>
+
+### Beyond signatures
+
 <p>Applications need to prove more than ownership of a key. A private payment, for example, may need to establish that a user can spend funds without revealing which funds are theirs. Supporting these checks efficiently matters for wallets, privacy applications and rollups.</p>
 <p>A large part of verifying a STARK involves checking <strong>polynomial commitments</strong>. These bind the prover to mathematical data and let a verifier check claims about its values. <strong>leanPCS</strong> would allow those checks to be covered by aggregation, while each application&#39;s contract performs the remaining verification steps in the EVM.</p>
 <p>Two applications could therefore use different proof systems, provided they use the supported commitment scheme. Each would keep its own contract logic, but the expensive polynomial checks from both could be covered by the block&#39;s aggregate proof. Those checks would no longer have to run separately inside each application&#39;s contract. <sup><a href="https://x.com/VitalikButerin/status/2122233780371083553">[6]</a></sup></p>
 <p>In his <a href="https://x.com/VitalikButerin/status/2122233780371083553">recent explanation</a>, <a href="https://x.com/VitalikButerin">Vitalik Buterin</a> argues that this could provide a route to general proof support before Ethereum standardizes the broader leanSTARK programming interface. For developers, the attraction is flexibility across proof systems. leanPCS remains under discussion as an extension to the published EIP-8288 draft, which currently describes leanSTARK. <sup><a href="https://x.com/VitalikButerin/status/2122233780371083553">[6]</a></sup></p>
-<h3>Consensus: the route depends on how Ethereum gets ready</h3>
+
+### Consensus: the route depends on how Ethereum gets ready
+
 <p>Consensus has its own version of the size problem. Validators produce many votes, and Ethereum must collect and verify them within the time available. Hash-based signatures such as leanXMSS require different aggregation machinery from BLS. The cost of that machinery helps determine how many participants the network can support and how quickly it can reach agreement. <sup><a href="https://github.com/leanEthereum/leanVM">[5]</a></sup></p>
 <p>Two routes are being considered. <strong>PQ Gasper</strong> would adapt today&#39;s consensus design to post-quantum cryptography. <strong>PQ Decoupled Consensus</strong> would combine the cryptographic transition with a change in how validators vote. Which offers the better path to readiness remains an open question. <sup><a href="https://ethlabs.org/writings/pqai27.html">[1]</a></sup></p>
 <p>Validators help answer two questions: which block should the chain build on next, and which part of its history has enough agreement to be considered final? Gasper combines votes serving both purposes. <strong>Decoupled Consensus</strong> separates them: a smaller committee votes on the chain&#39;s head, while the wider validator set votes on finality. Each duty can then have its own schedule for sending, collecting and aggregating votes. The experimental <a href="https://github.com/ethereum/consensus-specs/blob/32919f0f70f8639fa025c448cb9345b7af38fc23/specs/_features/pq/beacon-chain.md">pq</a> and <a href="https://github.com/ethereum/consensus-specs/blob/bde2349e1e86763aed845e8a064cb22805628e0c/specs/_features/pq/beacon-chain.md">pq-dc</a> branches both use leanXMSS and STARK signature proofs. The latter already sketches their integration with separate voting duties, with some aggregation details still unfinished. <sup><a href="https://github.com/ethereum/EIPs/pull/12566">[7]</a></sup></p>
@@ -670,22 +680,30 @@ html[data-theme="dark"] .pq4{
 </script></figure>
 <p>If readiness comes through PQ Gasper, DC would remain a possible later upgrade. If it comes through PQ DC, that structural change would already be in place. Either way, aggregation performance, networking, incentives and behavior under poor network conditions still need attention. Some aggregation may be necessary for the initial transition itself.</p>
 <p>For operators, the practical questions are the same: can their setup keep up, what additional duties does it have, and what happens when messages or proofs arrive late? Faster finality would also benefit applications that currently wait for settlement or accept additional risk to serve users sooner. Realizing those benefits requires further work on vote timing, aggregation and network performance. <sup><a href="https://consensus.ethereum.foundation/blog/upgrading-finality-edition-1">[8]</a></sup></p>
-<h3>Data availability: a scalable replacement for the fallback</h3>
+
+### Data availability: a scalable replacement for the fallback
+
 <p>If rollups had to stop using today&#39;s blobs and publish through calldata, that could preserve a way to operate while imposing higher costs and lower throughput. Restoring a dedicated PQ data path would therefore be a priority. A transition that delivers PQ blobs earlier could avoid that fallback.</p>
 <p>With <strong>leanDA</strong>, blob data is encoded with extra redundancy so it can be reconstructed even if some pieces are missing. A prover generates a proof that this encoding and the commitments identifying the data were produced correctly. Nodes then request small pieces from the network and verify that they match those commitments. This sampling lets them assess availability without each node downloading every blob. <sup><a href="https://ethresear.ch/t/leanda-design-and-benchmark/25642">[9]</a></sup></p>
 <p>The proof establishes that the data was prepared correctly. Sampling checks whether the network actually serves it. Both are necessary: correctly prepared data can still be withheld.</p>
 <p>The EIP-8479 proposal connects that construction to Ethereum. It replaces KZG commitments and proofs with hash-based commitments, authentication paths and a leanDA proof, while retaining PeerDAS&#39;s sampling and custody structure. It also proposes carrying leanDA proofs as dependencies aggregated through EIP-8288. <sup><a href="https://ethereum-magicians.org/t/eip-8479-post-quantum-peerdas-and-variable-size-blobs/30167">[10]</a></sup></p>
 <p>For L2 teams, this means a new publishing and verification path to integrate and test. It also shows why execution and DA cannot be planned in isolation: the proposed data path uses some of the same aggregation infrastructure as user transactions. Client integration, proof generation and network benchmarks remain part of the work.</p>
-<h2>Making the pieces work together</h2>
+
+## Making the pieces work together
+
 <p>Moving aggregation into the mempool changes what nodes do with pending transactions. Some nodes would generate proofs as well as relay data, and builders would depend on those proofs arriving in time. Proving speed, peer connections and the choice of which proofs to fetch all affect whether that helps the network.</p>
 <p>Csaba Kiraly&#39;s <a href="https://ethresear.ch/t/eip-8288-the-networking-side-of-recursive-aggregation/26263">analysis of EIP-8288 networking</a> makes these tradeoffs concrete. Under the study&#39;s simulated network conditions, larger PQ signatures could travel at the tested load without recursive mempool aggregation. Recursive aggregation opened possibilities for larger workloads and privacy proofs, but introduced costs that depended on who aggregated, how proofs were distributed and when peers fetched them. <sup><a href="https://ethresear.ch/t/eip-8288-the-networking-side-of-recursive-aggregation/26263">[11]</a></sup></p>
 <p>For us, that makes networking part of the design from the beginning. If users can only reach a block through a few powerful aggregators, the resource problem has consequences beyond transaction fees. We need to understand how the system works with different machines, uneven participation and failing peers.</p>
-<h2>From this series to the implementations</h2>
+
+## From this series to the implementations
+
 <p>The work described here makes the transition useful at scale: accounts people can afford to use, consensus operators can sustain, and data capacity rollups can rely on. Reaching that point requires the components to work together, with implementations that have been tested and reviewed as carefully as the cryptography itself.</p>
 <p>This closes our introductory series. We have covered the urgency, the risks, the preparation and the destination.</p>
 <p>At LambdaClass, we are committed to implementing these changes in <a href="https://github.com/lambdaclass/ethrex">ethrex</a> and <a href="https://github.com/lambdaclass/ethlambda">ethlambda</a>, working closely with researchers and other client teams. We will test them together on devnets, improve their performance, and publish our code and benchmarks. We will use those results to help refine the specifications as the designs evolve.</p>
 <p>The next series will examine the mechanisms in more detail: frame transactions, our minimal proposal for native PQ signatures and its intended path to EIP-8288, and the full aggregation design. We will also dedicate a post to leanVM, explaining what it proves and how that work supports signatures, consensus and data availability.</p>
-<h2>Sources</h2>
+
+## Sources
+
 <ol>
 <li><a href="https://ethlabs.org/writings/pqai27.html">An Ethlabs view on post-quantum and post-AI timelines: pqai27</a>.</li>
 <li><a href="https://github.com/ethereum/EIPs/pull/12672">Dependency frames for leanSPHINCS signatures</a>. LambdaClass draft proposal, PR #12672.</li>

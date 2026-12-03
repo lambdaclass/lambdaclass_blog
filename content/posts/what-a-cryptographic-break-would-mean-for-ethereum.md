@@ -3,7 +3,7 @@ title = "What a cryptographic break would mean for Ethereum"
 date = 2026-11-17
 path = "what-a-cryptographic-break-would-mean-for-ethereum"
 slug = "what-a-cryptographic-break-would-mean-for-ethereum"
-description = "In our previous post , we shared our takeaways from Devcon 8 and the Ethereum L1 R&D workshop, and why we believe Ethereum should aim for post-quantum readiness by the end of 2028. This post..."
+description = "In our previous post, we shared our takeaways from Devcon 8 and the Ethereum L1 R&D workshop, and why we believe Ethereum should aim for post-quantum readiness by the end of 2028. This post..."
 
 [taxonomies]
 tag = ["Ethereum", "ethrex", "ethlambda"]
@@ -42,7 +42,9 @@ style="margin:1.5em 0;padding-left:1em;border-left:2px solid currentColor;font-s
 <p>This post looks at what makes that work necessary: what could break, what that would mean for users, applications, validators, and L2s, and why migration needs to happen before the existing cryptography fails.</p>
 <p>Q-Day usually means the point when a quantum computer becomes capable of breaking widely used public-key cryptography. There is also a separate concern: AI-assisted mathematics could uncover attacks that weaken those systems on conventional hardware. That possibility is not a demonstrated break. Both risks, however, make it important to understand which assumptions Ethereum depends on.</p>
 <p>The next post will focus on preparation. Here, we will explain the risks and give a brief overview of the possible responses.</p>
-<h2>The estimates are changing</h2>
+
+## The estimates are changing
+
 <p>Quantum hardware is only part of the picture. Researchers are also improving the algorithms that a quantum computer would run.</p>
 <p>As we noted in our <a href="../mission-2028-ethereums-cryptography-cant-wait-for-q-day/">first post</a>, <a href="https://quantumai.google/static/site-assets/downloads/cryptocurrency-whitepaper.pdf">research published in March 2026 by Google Quantum AI and collaborators</a> lowered estimates of the quantum resources needed to attack elliptic-curve cryptography. Those estimates are not fixed: each algorithmic improvement brings a practical attack closer, independently of progress in hardware.</p>
 <p><a href="https://ecdsa.fail/">ECDSA.fail</a> makes some of that work visible. Humans and AI agents collaborate on reducing the resources needed for elliptic-curve point addition, an important component of Shor’s algorithm. It provides a concrete example of AI-assisted research improving the building blocks of a quantum attack. <sup><a href="https://arxiv.org/html/2609.09582v2">[1]</a></sup></p>
@@ -83,7 +85,9 @@ style="margin:1.5em 0;padding-left:1em;border-left:2px solid currentColor;font-s
     #ecdsa-benchmark-milestones summary { margin-top:12px; }
     #ecdsa-benchmark-milestones details table { width:100%; }
   </style>
-<h3>ECDSA.fail: selected benchmark milestones</h3>
+
+### ECDSA.fail: selected benchmark milestones
+
 <div class="plot"></div>
 <div class="tooltip chart-tip text-small" role="tooltip" hidden></div>
 <noscript><p>The published values are available in the table below.</p></noscript>
@@ -195,7 +199,9 @@ THIS SOFTWARE.
 </figure>
 <p>Ethereum’s migration needs to account for improvements in both hardware and algorithms. Today’s attack estimates may change while the ecosystem prepares.</p>
 <p>At <a href="https://forkcast.org/calls/acdc/191/">All Core Devs Consensus #191</a>, <a href="https://x.com/benjaminion_xyz">Ben Edgington</a> used a <a href="https://docs.google.com/presentation/d/1ACw10HrWT9FF-FZk1PhJgbzIorv3DbL6jpWKiynxbe0/htmlpresent">DEFCON framework</a> to discuss urgency. Our ethrex and ethlambda teams backed DEFCON 2: urgently reprioritizing around post-quantum readiness. This was a discussion framework, not an official network alert or an agreed upgrade schedule. <sup><a href="https://forkcast.org/calls/acdc/191/">[3]</a><a href="https://docs.google.com/presentation/d/1ACw10HrWT9FF-FZk1PhJgbzIorv3DbL6jpWKiynxbe0/htmlpresent">[4]</a></sup></p>
-<h2>What is at risk for Ethereum?</h2>
+
+## What is at risk for Ethereum?
+
 <p>Ethereum uses cryptography to authorize actions, coordinate validators, verify proofs, and check data. Breaking those assumptions would have different consequences in each part of the system. These attacks need not become practical at the same time.</p>
 <style>
 .risk-table-wrap {
@@ -257,7 +263,9 @@ THIS SOFTWARE.
 .p11-exposure .p11-vals b { color: var(--p11-ink); font-weight: 600; }
 </style>
 <figure class="p11-exposure" aria-label="ETH exposure by category, from Project Eleven's Ethereum Risq List">
-<h3>Where the exposed ETH sits</h3>
+
+### Where the exposed ETH sits
+
 <p class="p11-sub">87.98M of 121.69M analyzed ETH (72.3%) is identified as exposed</p>
 <div class="p11-legend"><span style="--p11-sw:var(--p11-exposed)">Exposed</span><span style="--p11-sw:var(--p11-safe)">Not exposed</span></div>
 <div class="p11-row">
@@ -311,7 +319,9 @@ THIS SOFTWARE.
 }
 </style>
 <figure class="p11-shared" aria-label="Largest at-risk ETH balances held by staking, bridge and token contracts, from Project Eleven's Ethereum Risq List">
-<h3>Largest at-risk balances in shared infrastructure</h3>
+
+### Largest at-risk balances in shared infrastructure
+
 <p class="p11-sub">ETH held, selected labeled contracts</p>
 <ol>
 <li><span class="p11-name">Lido Withdrawal Vault<small>Staking</small></span><span class="p11-track"><span class="p11-fill" style="width:100.00%"></span></span><span class="p11-num">9.55M</span></li>
@@ -328,14 +338,18 @@ THIS SOFTWARE.
 <figcaption>Source: <a href="https://ethereum-risq-list.projecteleven.com/">Project Eleven</a>.</figcaption>
 </figure>
 <p>These figures describe a potential attack surface, not a demonstrated attack. An account marked as not exposed is not necessarily safe either: its key may already have appeared in an off-chain signature or on another chain.</p>
-<h3>Execution: who can authorize an action?</h3>
+
+### Execution: who can authorize an action?
+
 <p>Ethereum’s ordinary user accounts rely on ECDSA signatures. Once an account signs a transaction, its public key can be recovered from that signature. A sufficiently capable quantum attacker could then derive the private key and sign new transactions as the account owner. <sup><a href="https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901">[5]</a></sup></p>
 <p>A hardware wallet protects a private key from being extracted from the device. It cannot prevent an attacker from deriving that key from public information. Similarly, requiring several ECDSA signatures in a multisig does not remove the underlying cryptographic vulnerability.</p>
 <p>The exposure also extends beyond transactions. Applications use signatures for token permissions, exchange orders, bridge messages, and other instructions. Ethereum’s <code>ecrecover</code> precompile helps contracts identify the account behind an ECDSA signature. If those signatures become forgeable, an attacker can submit a forged instruction through their own account. Replacing the victim’s transaction-signing scheme alone would not close that route. <sup><a href="https://eips.ethereum.org/EIPS/eip-8151">[6]</a></sup></p>
 <p>A USDT or USDC balance held by an ECDSA-controlled account is exposed through that account. <a href="https://github.com/circlefin/stablecoin-evm/blob/master/doc/tokendesign.md">USDC’s design</a> also includes signed permissions and transfer authorizations, with ECDSA validation for ordinary accounts and contract-based validation for supported smart wallets.</p>
 <p>Administrative permissions matter too. Compromising an account that can mint tokens, upgrade a contract, or change an oracle can affect many users at once. The same reasoning applies to bridge signers, L2 security councils, and wallet recovery mechanisms. Existing token allowances can also expose funds if an authorized spender is compromised.</p>
 <p>For application developers, the inventory therefore includes every key that can authorize an action, including keys that users never interact with directly.</p>
-<h3>Rollups: what proof does Ethereum actually verify?</h3>
+
+### Rollups: what proof does Ethereum actually verify?
+
 <p>Ethereum provides precompiles for elliptic-curve operations that applications use to verify proofs. A cryptographic break would not make those operations calculate the wrong answer. It could let an attacker construct a false proof that passes the existing checks. <sup><a href="https://eips.ethereum.org/EIPS/eip-197">[7]</a></sup></p>
 <p>For a rollup, that could mean accepting an invalid state transition or withdrawal.</p>
 <p>Using STARKs somewhere in the proving pipeline does not settle the question. Some systems wrap a STARK in a pairing-based SNARK to reduce verification costs. The Ethereum contract then verifies the wrapper, introducing an elliptic-curve dependency. <sup><a href="https://starkware.co/blog/top-5-quantum-computing-myths-answered/">[8]</a></sup></p>
@@ -388,28 +402,40 @@ THIS SOFTWARE.
 </div>
 </figure>
 <p>Direct STARK verification can provide a post-quantum foundation with suitable constructions and parameters. A pairing-based wrapper retains the quantum vulnerability of its elliptic-curve assumptions. Neither route, by itself, addresses the rollup’s account keys, bridge permissions, or data-availability dependencies. <sup><a href="https://starkware.co/blog/top-5-quantum-computing-myths-answered/">[8]</a></sup></p>
-<h3>Consensus: who can speak for a validator?</h3>
+
+### Consensus: who can speak for a validator?
+
 <p>Ethereum validators use BLS signatures, and their public keys are public. If an attacker could derive the corresponding secret keys, they could forge validator messages, including block proposals and attestations.</p>
 <p>With sufficient forged voting weight, an attacker could undermine finality. Conflicting forged messages could also satisfy the protocol’s slashing conditions, causing validators to be penalized for messages they never signed. <sup><a href="https://ethereum.github.io/consensus-specs/specs/phase0/beacon-chain/#process_attester_slashing">[9]</a></sup></p>
 <p>Aggregation makes this particularly concerning. Ethereum combines signatures from multiple validators into one signature, checked against their combined public key. Recovering the secret corresponding to that aggregate public key would allow an attacker to forge a signature for the group without recovering every individual secret key. This follows from the same algebra that makes BLS aggregation possible. <sup><a href="https://eth2book.info/capella/part2/building_blocks/signatures/">[10]</a></sup></p>
 <p>Conflicting aggregates could therefore implicate many validators at once.</p>
 <p>BLS also supports randomness contributions and messages used by light clients, which follow the chain without running a full node. Those dependencies would need replacement too. <sup><a href="https://eips.ethereum.org/EIPS/eip-8450">[11]</a></sup></p>
 <p>Validator signing authority and withdrawal authority are separate. Breaking a validator’s signing key does not automatically let an attacker redirect its withdrawals, although the withdrawal account may have its own vulnerable authorization mechanism.</p>
-<h3>Data availability: are these the data that were committed?</h3>
+
+### Data availability: are these the data that were committed?
+
 <p>Ethereum uses KZG commitments to help verify blob data. These commitments depend on elliptic-curve cryptography too.</p>
 <p>Breaking their assumptions could allow forged proofs, undermining the relationship between the data and the commitment the chain accepted. This matters for rollups regardless of whether their execution proofs are post-quantum.</p>
 <p>Protecting blob data therefore requires replacing KZG or using another way to publish the data. <sup><a href="https://eips.ethereum.org/EIPS/eip-4844">[12]</a></sup></p>
-<h2>What if the break happens before migration?</h2>
+
+## What if the break happens before migration?
+
 <p>The response depends heavily on the attack’s speed and cost. Recovering one key over several days creates a different emergency from recovering keys quickly enough to race pending transactions.</p>
-<h3>Bunker mode: reducing public-key exposure</h3>
+
+### Bunker mode: reducing public-key exposure
+
 <p><a href="https://x.com/drakefjustin">Justin Drake</a>’s <a href="https://x.com/drakefjustin/status/2107837081313505768">bunker-mode proposal</a> would reduce exposure by moving funds between fresh addresses whose public keys remain hidden behind a hash. <a href="https://x.com/VitalikButerin">Vitalik Buterin</a>’s <a href="https://x.com/VitalikButerin/status/2108046549020557482">follow-up</a> explores a related approach for multisigs, rotating signers’ keys after each operation. <sup><a href="https://x.com/drakefjustin/status/2107837081313505768">[13]</a><a href="https://x.com/VitalikButerin/status/2108046549020557482">[14]</a></sup></p>
 <p>These approaches depend on keeping public keys hidden and limiting their exposure when signing. An address that has never sent a transaction may still have exposed its key through an offchain signature or use on another chain. Fast key recovery could also let an attacker race a pending transaction.</p>
 <p>Bunker mode could buy time for account migration. It would not repair BLS signatures, vulnerable proof systems, or KZG commitments.</p>
-<h3>An emergency fork</h3>
+
+### An emergency fork
+
 <p>Vitalik’s <a href="https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901">2024 recovery-fork proposal</a> considers a more disruptive response: reverting attacked blocks, disabling traditional account transactions, and letting eligible users recover control by proving knowledge of secrets that a key-recovery attack would not reveal. <sup><a href="https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901">[5]</a></sup></p>
 <p>Eligibility would depend on how keys were generated and which secrets owners retained. Such a fork would require new software and agreement on how to handle the attacked chain. Consensus and application vulnerabilities would still need separate responses.</p>
 <p>These are contingency proposals. A prepared migration gives the ecosystem much more control over the outcome.</p>
-<h2>Why migration has to start before a break</h2>
+
+## Why migration has to start before a break
+
 <p>Migration must establish new cryptographic authority and remove the old authority before attackers can use it. Once an old signature can be forged, it can no longer reliably establish which replacement key belongs to the legitimate owner.</p>
 <p>As we wrote in our <a href="../mission-2028-ethereums-cryptography-cant-wait-for-q-day/">first post</a>, the direction discussed at the Ethereum L1 R&amp;D workshop favors hash-based signatures. Among the schemes being developed for post-quantum Ethereum are leanXMSS for validators and leanSPHINCS for user accounts. Both rely on hash functions for security. These are concrete candidates for replacing today’s signatures, though their parameters and deployment plans remain under discussion. <sup><a href="https://pq.ethereum.org/">[15]</a><a href="https://github.com/leanEthereum/sig.golf-dev">[16]</a></sup></p>
 <p>For accounts, that means supporting new signatures <em>and</em> retiring every route through which the old key can authorize actions. A wallet that accepts post-quantum signatures remains exposed if its ECDSA key can still move funds, replace wallet code, or authorize instructions accepted by applications.</p>
@@ -417,18 +443,26 @@ THIS SOFTWARE.
 <p>In <a href="https://github.com/lambdaclass/ethrex">ethrex</a>, our execution client, we implemented frame transactions early, as part of the <a href="../how-lambdaclass-is-working-in-the-ethereum-roadmap/">Hegotá features we have been prototyping</a>, and hosted a public testnet for application developers and other client teams. That work continued on the shared EthPandaOps devnet, helping test a transaction format that lets accounts adopt alternatives to ECDSA. <sup><a href="https://x.com/ethrex_client/status/2104892051779174463">[20]</a><a href="https://eips.ethereum.org/EIPS/eip-8141">[17]</a></sup></p>
 <p>Validators likewise need to associate their existing identities with replacement keys or commitments while the authorization for doing so can still be trusted. The <a href="https://eips.ethereum.org/EIPS/eip-8450">proposed</a> <a href="https://github.com/ethereum/EIPs/pull/12609">key registries</a> aim to make that preparation possible before consensus switches. <sup><a href="https://eips.ethereum.org/EIPS/eip-8450">[11]</a></sup></p>
 <p><a href="https://github.com/lambdaclass/ethlambda">ethlambda</a> began as a client for Lean Ethereum, built to explore post-quantum consensus. We have used it to <a href="../ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finality-and-formal-verification/">test hash-based signatures and their aggregation</a> in experimental networks with up to 4,096 validators. Alongside its <a href="../ethlambda-a-beacon-chain-client-for-post-quantum-ethereum/">support for today’s Beacon Chain</a>, we will keep using ethlambda to explore new cryptography and consensus designs. <sup><a href="../ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finality-and-formal-verification/">[21]</a><a href="../ethlambda-a-beacon-chain-client-for-post-quantum-ethereum/">[22]</a></sup></p>
-<h3>Readiness comes before scale</h3>
+
+### Readiness comes before scale
+
 <p><a href="https://ethlabs.org/writings/pqai27.html">Ethlabs’ pqai27 proposal</a> distinguishes readiness from full-scale operation. Readiness means post-quantum consensus and a migration route for every account, with reduced capacity if a break forces a switch. Full-scale operation also brings efficient post-quantum transactions and blobs. Ethlabs proposes readiness in 2027, with full scale as a stretch goal. <sup><a href="https://ethlabs.org/writings/pqai27.html">[23]</a></sup></p>
 <p>The <a href="https://ethereum-magicians.org/t/an-ethlabs-view-on-post-quantum-and-post-ai-timelines-pqai27/30351">forum discussion</a> also calls for client hardening and qualifies its post-AI goal as <em>plausible</em>, rather than provable protection against unknown attacks. The timeline remains a proposal. <sup><a href="https://ethereum-magicians.org/t/an-ethlabs-view-on-post-quantum-and-post-ai-timelines-pqai27/30351">[24]</a></sup></p>
-<h3>Readiness as soon as possible</h3>
+
+### Readiness as soon as possible
+
 <p>We believe Ethereum should reach readiness as early as it can. Every month without a migration route is a month in which a sudden break would leave users and validators with no safe way out. The work splits into two tracks, and both should move now.</p>
 <p>Changes that do not require a hard fork should reach users first. A post-quantum key registry deployed as a contract lets users and operators commit to replacement keys today, while their current signatures can still be trusted to authorize that commitment. Shipping it early depends on settling two things before deployment: the shape of the contract, including what it stores and how other systems will read it, and the signature scheme, with suitable parameters. A registry built on the wrong interface or parameters would have to be redone, and every commitment made to it along with it.</p>
 <p>Changes that require a hard fork, such as frame transactions and disabling ECDSA, belong in the next fork. That fork should be tightly scoped, so it can ship as soon as possible instead of waiting on unrelated features. In our <a href="../mission-2028-ethereums-cryptography-cant-wait-for-q-day/">first post</a>, we argued that reopening a recently agreed fork scope is worth its cost; keeping the new scope tight is what lets that decision pay off quickly. Readiness needs both tracks: the registry gives users a place to commit to their new keys, and the fork lets those keys take over.</p>
-<h2>What comes next</h2>
+
+## What comes next
+
 <p>Ethereum’s exposure extends through accounts, applications, consensus, proofs, and data availability. Each dependency needs a migration or a fallback.</p>
 <p>Our next post will focus on preparation: what users, wallet and application developers, validator operators, and L2 teams can do today; what depends on protocol upgrades; and what changes when those upgrades arrive.</p>
 <p>The goal is to prepare while the existing cryptography can still be trusted to authorize the transition.</p>
-<h2>Sources</h2>
+
+## Sources
+
 <ol>
 <li><a href="https://arxiv.org/html/2609.09582v2">ECDSA.Fail: Open Autoresearch for Optimizing Elliptic-Curve Point Addition in Shor’s Algorithm</a> — Long et al., September 2026.</li>
 <li><a href="https://github.com/jieyilong/ecdsafail-supplemental-materials">ECDSA.Fail supplemental materials</a> — frozen milestone data, cutoff July 26, 2026.</li>

@@ -1820,10 +1820,40 @@ input {
     list-style: none;
 
     &::-webkit-details-marker { display: none; }
-    &::after { content: " +"; }
+
+    // Chevron drawn with borders (CSS escapes would put non-ASCII in the output).
+    &::after {
+      content: "";
+      display: inline-block;
+      width: 0.4em;
+      height: 0.4em;
+      margin: 0 0 0.15em 0.6em;
+      border-right: 1.5px solid currentColor;
+      border-bottom: 1.5px solid currentColor;
+      transform: rotate(-45deg);
+      transition: transform var(--lc-ease);
+    }
   }
 
-  details[open] summary::after { content: " -"; }
+  details[open] summary::after { transform: rotate(45deg); }
+
+  .toc-plain,
+  .toc-plain ol {
+    list-style: none;
+  }
+
+  .toc-plain {
+    padding-left: 0;
+  }
+
+  .toc-plain ol {
+    padding-left: 1rem;
+  }
+
+  a[aria-current] {
+    color: var(--lc-ink);
+    font-weight: 600;
+  }
 
   ol {
     margin: 0.75rem 0 0;
@@ -1846,6 +1876,59 @@ input {
       text-decoration: underline;
       text-underline-offset: 2px;
     }
+  }
+}
+
+// Wide screens: the contents move into the empty left margin and stay in
+// view while reading. 88rem leaves room beside the 52rem breakout column.
+@media (min-width: 88rem) {
+  .post-content {
+    position: relative;
+  }
+
+  .prose .post-toc {
+    position: absolute;
+    top: clamp(2.25rem, 5vw, 3.5rem);
+    bottom: 0;
+    right: calc(50% + 27rem);
+    width: 14rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    font-size: 0.8125rem;
+
+    details {
+      position: sticky;
+      top: 2rem;
+      max-height: calc(100vh - 4rem);
+      overflow-y: auto;
+    }
+
+    // The sidebar shows the main sections only.
+    ol ol {
+      display: none;
+    }
+
+    > details > ol {
+      padding-left: 0;
+      list-style: none;
+      border-left: 1px solid var(--lc-rule);
+
+      > li {
+        padding-left: 0.85rem;
+        margin-left: -1px;
+        border-left: 2px solid transparent;
+      }
+
+      > li:has(> a[aria-current]) {
+        border-left-color: var(--lc-ink);
+      }
+    }
+  }
+
+  .prose > .post-toc + * {
+    margin-top: 0;
   }
 }
 

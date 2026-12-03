@@ -140,13 +140,18 @@
         {#- Long reads get a table of contents (headings come from Zola's page.toc). -#}
         {% set minutes = page.extra.reading_time | default(value=page.reading_time) %}
         {% if minutes and minutes >= 12 and page.toc | length >= 3 %}
+        {#- Sub-sections only when the whole list stays short; headings that carry
+            their own numbers ("1. Basics") get an unnumbered list. -#}
+        {%- set_global toc_items = page.toc | length -%}
+        {%- for h in page.toc %}{% set n = h.children | length %}{% set_global toc_items = toc_items + n %}{% endfor -%}
+        {%- set first_char = page.toc[0].title | truncate(length=1, end="") -%}
         <nav class="post-toc" aria-label="Contents">
             <details{% if page.toc | length <= 12 %} open{% endif %}>
                 <summary class="eyebrow">Contents</summary>
-                <ol>
+                <ol{% if first_char in "0123456789" %} class="toc-plain"{% endif %}>
                     {% for h in page.toc %}
                     <li><a href="#{{ h.id }}">{{ h.title }}</a>
-                        {% if h.children and page.toc | length < 8 %}
+                        {% if h.children and toc_items <= 14 %}
                         <ol>{% for c in h.children %}<li><a href="#{{ c.id }}">{{ c.title }}</a></li>{% endfor %}</ol>
                         {% endif %}
                     </li>
@@ -287,6 +292,26 @@
     window.addEventListener('scroll', updateProgress, { passive: true });
     window.addEventListener('resize', updateProgress, { passive: true });
     updateProgress();
+
+    // Contents: mark the section being read (shown in the sidebar on wide screens).
+    const tocLinks = [...document.querySelectorAll('.post-toc a[href^="#"]')];
+    const targets = tocLinks.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1)))).filter(Boolean);
+    if (targets.length && 'IntersectionObserver' in window) {
+        let current = null;
+        const mark = () => {
+            let active = targets[0];
+            for (const t of targets) { if (t.getBoundingClientRect().top < window.innerHeight * 0.25) active = t; }
+            if (active === current) return;
+            current = active;
+            tocLinks.forEach((a) => {
+                if (a.hash.slice(1) === active.id) a.setAttribute('aria-current', 'location');
+                else a.removeAttribute('aria-current');
+            });
+        };
+        const io = new IntersectionObserver(mark, { rootMargin: '0px 0px -75% 0px' });
+        targets.forEach((t) => io.observe(t));
+        mark();
+    }
 })();
 </script>
 {% endblock %}

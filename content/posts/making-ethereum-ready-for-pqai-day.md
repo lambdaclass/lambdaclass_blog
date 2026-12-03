@@ -3,7 +3,7 @@ title = "Making Ethereum ready for PQAI Day"
 date = 2026-11-18
 path = "making-ethereum-ready-for-pqai-day"
 slug = "making-ethereum-ready-for-pqai-day"
-description = "In Mission 2028 , we argued that Ethereum needs to accelerate its transition to stronger cryptography. In our second post , we examined what could break across accounts, applications, consensus..."
+description = "In Mission 2028, we argued that Ethereum needs to accelerate its transition to stronger cryptography. In our second post, we examined what could break across accounts, applications, consensus..."
 
 [taxonomies]
 tag = ["Ethereum", "ethlambda", "ethrex"]
@@ -43,14 +43,18 @@ style="margin:1.5em 0;padding-left:1em;border-left:2px solid currentColor;font-s
 <p>Three pieces explain much of the proposed path:</p>
 <ul><li><strong>Frame transactions</strong> let accounts define how transactions are authorized, making room for post-quantum signatures.</li><li><strong>SETCODEFROM and EIP-8151</strong> let migrated accounts retire their old ECDSA authority, including authorization through contracts that use <code>ecrecover</code>.</li><li>A <strong>validator pre-registry</strong> records replacement key material before the mechanisms authorizing that registration become vulnerable.</li></ul>
 <p>Their timing differs. Validator registration could begin before consensus switches to new signatures. The native account migration path discussed here requires protocol changes before users can complete it. These proposals remain under development, and their scope and scheduling are subject to Ethereum’s public upgrade process.</p>
-<h2 id="what-does-it-mean-to-be-ready">What does it mean to be ready?</h2>
+
+## What does it mean to be ready? {#what-does-it-mean-to-be-ready}
+
 <p>Readiness has two levels.</p>
 <p><strong>Protocol readiness</strong> means Ethereum has the mechanisms needed to move away from vulnerable cryptography: replacement signatures, migration rules and a data-availability fallback. Those mechanisms need to be implemented and tested before the network can rely on them.</p>
 <p><strong>Participant readiness</strong> means the people and systems using Ethereum are prepared to make that transition. Validators have registered replacement material and tested their signing setups. Users have migrated their accounts, and applications have addressed the permissions and cryptographic dependencies that could otherwise leave them exposed.</p>
 <p>Our goal is to reach a point where retiring vulnerable schemes requires as little remaining coordination as possible. A fork would still need an agreed activation time, but its rules, software and operational procedures should already be ready. The network may initially operate at reduced capacity.</p>
 <p>For consensus, participation has a concrete threshold. Under Ethereum’s current finality rules, votes must represent at least two-thirds of the active effective stake. A transition should aim comfortably above that minimum, with evidence that operators can perform their duties under the new scheme. Counting registrations alone would not establish this. <sup class="pqai-cite"><a href="https://ethereum.org/developers/docs/consensus-mechanisms/pos/">[2]</a></sup></p>
 <p>For users, there is no equivalent threshold that makes everyone safe. Ethereum can keep running while an unmigrated account remains exposed. Readiness therefore also requires understanding which accounts and applications still depend on vulnerable authorization and what options remain available to them.</p>
-<h2 id="the-path-to-readiness">The path to readiness</h2>
+
+## The path to readiness {#the-path-to-readiness}
+
 <p>Preparation, migration and retirement of the old schemes happen on different schedules. The milestones below show what enables each stage and which work can proceed in parallel.</p>
 <figure class="pqai-timeline-figure" aria-labelledby="pqai-timeline-title">
 <style>#pqai-readiness-timeline {
@@ -175,7 +179,9 @@ style="margin:1.5em 0;padding-left:1em;border-left:2px solid currentColor;font-s
 </div>
 <figcaption><strong>An illustrative path to readiness.</strong> The milestones show dependencies and overlapping work, not dates or estimated durations. This scenario enables native account migration before the consensus switch. Individual accounts retire their old authority as they migrate; a network-wide cutoff for legacy authorization remains a separate decision.</figcaption>
 </figure>
-<h3 id="consensus-register-first-switch-later">Consensus: register first, switch later</h3>
+
+### Consensus: register first, switch later {#consensus-register-first-switch-later}
+
 <p><strong>Preparation.</strong> The consensus paths under discussion are built around <a href="../what-a-cryptographic-break-would-mean-for-ethereum/">hash-based signatures</a> such as <strong>leanXMSS</strong>. Ethereum also needs a practical way to handle signatures from many validators. <a href="../ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finality-and-formal-verification/">Aggregation</a> lets the network verify a proof covering many signatures, and <strong>leanVM</strong> is being developed to support that work. We will explore it in more detail in a future post. <sup class="pqai-cite"><a href="https://github.com/leanEthereum/leanVM">[3]</a></sup></p>
 <p>Alongside this, validators need to establish which material should replace their current keys. That is the purpose of a pre-registry.</p>
 <p>The post-quantum material registration proposal, <strong>EIP-8483</strong>, allows a contract to accept requests before the fork that processes them into consensus state. Deploying the contract and accepting requests can happen earlier; making consensus recognize them still requires a protocol upgrade. <sup class="pqai-cite"><a href="https://github.com/ethereum/EIPs/pull/12609">[4]</a></sup></p>
@@ -185,7 +191,9 @@ style="margin:1.5em 0;padding-left:1em;border-left:2px solid currentColor;font-s
 <p>Registering replacement consensus material does not migrate the account controlling a validator’s withdrawals. That account needs its own preparation on the execution side.</p>
 <p><strong>Switch.</strong> At the consensus transition, validators would begin signing under the new rules and the old signatures would cease to authorize their duties. The transition also needs a clear cutoff for registration or replacement requests authorized through vulnerable mechanisms.</p>
 <p>As we explained in our <a href="../what-a-cryptographic-break-would-mean-for-ethereum/">second post</a>, pre-registration allows the network to establish replacement authority before an attacker can impersonate the party entitled to choose it.</p>
-<h3 id="execution-make-migration-possible-then-make-it-usable">Execution: make migration possible, then make it usable</h3>
+
+### Execution: make migration possible, then make it usable {#execution-make-migration-possible-then-make-it-usable}
+
 <p><strong>Preparation.</strong> Execution needs a way to accept new signatures and a way for accounts to stop accepting their old keys.</p>
 <p><strong>Frame transactions, EIP-8141</strong>, address the first part by letting account code define transaction validation and payment. This gives wallets a native transaction format that can support post-quantum authorization. Frames provide the structure; a scheme such as <strong>leanSPHINCS</strong> supplies the signature. There is much more to say about frames, and we will cover them in a separate post. <sup class="pqai-cite"><a href="https://eips.ethereum.org/EIPS/eip-8141">[5]</a></sup></p>
 <p>At LambdaClass, where we have been <a href="../how-lambdaclass-is-working-in-the-ethereum-roadmap/">implementing frames in ethrex</a>, our draft proposal for <strong>leanSPHINCS dependency frames</strong> would add native verification of these signatures on top of frames. Its immediate goal is to make PQ accounts usable without waiting for the full signature aggregation system. We return to that longer-term connection below. <sup class="pqai-cite"><a href="https://github.com/ethereum/EIPs/pull/12672">[6]</a></sup></p>
@@ -199,12 +207,16 @@ style="margin:1.5em 0;padding-left:1em;border-left:2px solid currentColor;font-s
 <p>Migration guides should explain how to establish new authorization, retire old permissions and keep using applications afterward. Wallet providers and application teams will have to coordinate that experience.</p>
 <p><strong>Switch.</strong> Execution does not necessarily have the same single transition point as consensus. Once the required changes are active, individual accounts can migrate and retire their ECDSA authority independently.</p>
 <p>A network-wide cutoff for remaining legacy authorization is a separate decision. It would require a plan for accounts and applications that have not migrated. <a href="https://x.com/VitalikButerin">Vitalik Buterin</a>’s <a href="https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901">2024 recovery-fork proposal</a>, which we discussed in our <a href="../what-a-cryptographic-break-would-mean-for-ethereum/">second post</a>, sketches one such plan for a quantum emergency: disabling traditional account transactions and letting users recover control by proving knowledge of secrets that a key-recovery attack would not reveal. The fork enabling migration does not, by itself, settle that question. <sup class="pqai-cite"><a href="https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901">[11]</a></sup></p>
-<h3 id="data-availability-prepare-a-fallback">Data availability: prepare a fallback</h3>
+
+### Data availability: prepare a fallback {#data-availability-prepare-a-fallback}
+
 <p>Blobs need their own transition because <a href="../what-a-cryptographic-break-would-mean-for-ethereum/">their current KZG commitments depend on cryptography vulnerable to quantum attacks</a>. Work on post-quantum data availability, including <strong>leanDA</strong>, aims to replace that dependency. <sup class="pqai-cite"><a href="https://ethereum-magicians.org/t/eip-8479-post-quantum-peerdas-and-variable-size-blobs/30167">[12]</a></sup></p>
 <p>An earlier readiness plan could include disabling the affected blob path and having rollups publish data through calldata in post-quantum-authorized transactions. That fallback is also discussed in the Ethlabs proposal. <sup class="pqai-cite"><a href="https://ethlabs.org/writings/pqai27.html">[1]</a></sup></p>
 <p>It would come with higher costs and lower available throughput. Rollup teams would need to test their publishing systems, estimate the capacity they could sustain and coordinate the transition with Ethereum’s upgrade. Their <a href="../what-a-cryptographic-break-would-mean-for-ethereum/">proof systems, bridges and administrative keys</a> would still need their own migration.</p>
 <p>The ecosystem can work directly with rollup teams on this fallback. That preparation should happen before anyone has to rely on it.</p>
-<h3 id="what-can-begin-now">What can begin now?</h3>
+
+### What can begin now? {#what-can-begin-now}
+
 <p>The protocol changes are only part of the work. Each group has preparation it can begin while the designs and implementations develop:</p>
 <style>
 .pqai-readiness-table{max-width:100%;margin:28px 0 32px;overflow-x:auto}
@@ -213,12 +225,16 @@ style="margin:1.5em 0;padding-left:1em;border-left:2px solid currentColor;font-s
 .pqai-readiness-table th:first-child{width:19%}.pqai-cite{font-size:.72em;line-height:0;white-space:nowrap}.pqai-cite a{padding:0 1px}
 </style>
 <div class="pqai-readiness-table"><table><thead><tr><th scope="col">Who</th><th scope="col">Preparation that can begin now</th><th scope="col">What depends on the migration tools</th></tr></thead><tbody><tr><td><strong>Users</strong></td><td>Identify the wallets, applications and custody services they rely on, and follow their migration plans.</td><td>Complete a supported migration and verify that the old authority has been retired.</td></tr><tr><td><strong>Wallet teams</strong></td><td>Develop and test PQ signing, recovery and migration flows against evolving proposals.</td><td>Offer the native migration path once the required protocol support is active.</td></tr><tr><td><strong>Application teams</strong></td><td>Review signature checks, administrative permissions, recovery mechanisms and gas assumptions.</td><td>Integrate new authorization methods and migrate affected permissions or contracts.</td></tr><tr><td><strong>Validator operators and staking providers</strong></td><td>Coordinate who generates, holds and registers replacement material; test signing setups.</td><td>Register when an agreed registry is available and activate the new signing rules at the transition.</td></tr><tr><td><strong>L2 teams</strong></td><td>Review proofs, bridge permissions and publishing infrastructure; test a calldata fallback.</td><td>Coordinate changes with Ethereum’s upgrades and migrate each remaining dependency.</td></tr></tbody></table></div>
-<h3 id="let-each-migration-start-as-soon-as-possible">Let each migration start as soon as possible</h3>
+
+### Let each migration start as soon as possible {#let-each-migration-start-as-soon-as-possible}
+
 <p>The different schedules are one reason to consider separate execution and consensus upgrades. If execution’s migration tools are ready first, shipping them earlier would give wallets and users more time to move while consensus work continues. Ethlabs has suggested splitting the upgrades this way; it remains a roadmap discussion. <sup class="pqai-cite"><a href="https://ethlabs.org/writings/pqai27.html">[1]</a></sup></p>
 <p>The work between activation and adoption will be substantial. Ethereum needs sustained outreach, guides for different account and staking setups, test environments, support channels and public measurements of progress.</p>
 <p>Those measurements should distinguish installing support from successfully using it. For validators, that means tracking both registered stake and demonstrated signing capability. For execution, it means observing migrated accounts, compatible applications and remaining dependencies on old authorization, while acknowledging what cannot be measured reliably.</p>
 <p>There also need to be agreed responses to slow adoption, incompatible contracts, operators unable to migrate, or a cryptographic break arriving earlier than expected. These are part of making the transition operationally possible.</p>
-<h2 id="where-we-want-to-get-to">Where we want to get to</h2>
+
+## Where we want to get to {#where-we-want-to-get-to}
+
 <p>Readiness establishes the minimum needed to continue operating safely through a transition. Ethereum should also make post-quantum operation affordable and scalable.</p>
 <p><strong>EIP-8288</strong> addresses that next step through signature and proof aggregation. Hash-based signatures are much larger than today’s signatures. Aggregation would let a block carry a shared proof that its required signatures and other cryptographic claims are valid, reducing the data each node must retain and verify individually. <sup class="pqai-cite"><a href="https://eips.ethereum.org/EIPS/eip-8288">[13]</a></sup></p>
 <p>The broader design is still evolving. <a href="https://x.com/VitalikButerin">Vitalik Buterin</a> recently described using <strong>leanPCS</strong> as an earlier route to general proof support, before standardizing the more extensive leanSTARK interface. The published EIP still describes leanSTARK; leanPCS is a direction under discussion. <sup class="pqai-cite"><a href="https://x.com/VitalikButerin/status/2122233780371083553">[14]</a></sup></p>
@@ -226,8 +242,12 @@ style="margin:1.5em 0;padding-left:1em;border-left:2px solid currentColor;font-s
 <p>Other roadmap decisions remain open. <strong>FOCIL</strong>, which strengthens censorship resistance, needs a schedule compatible with the PQ work. For <strong>decoupled consensus</strong>, the question includes whether Ethereum should reach PQ consensus by adapting today’s design or moving directly to the newer one. What can proceed together, and what would delay readiness, still requires assessment. <sup class="pqai-cite"><a href="https://ethlabs.org/writings/pqai27.html">[1]</a></sup></p>
 <p>Our position remains the one we set out in the <a href="../what-a-cryptographic-break-would-mean-for-ethereum/">previous post</a>: preparation that can safely begin without a hard fork should begin as soon as its design is agreed. The protocol changes needed to let users migrate should be prioritized for the next fork, with a scope focused on getting those tools into use.</p>
 <p>Deploying the tools begins the migration. Wallet support, application updates, validator coordination and public tracking need to follow. By the time Ethereum retires its vulnerable cryptography, the ecosystem should already have tested how it will continue operating.</p>
-<h2 id="what-comes-next-the-last-mile">What comes next: the last mile</h2>
+
+## What comes next: the last mile {#what-comes-next-the-last-mile}
+
 <p>The next post will follow the path from a user’s post-quantum signature to the proof included in an Ethereum block. We will look more closely at <strong>leanSPHINCS, leanVM, leanPCS and leanMempool</strong>, and explain how our proposal provides a starting point for that broader design.</p>
 <p>We will also examine how <strong>FOCIL and decoupled consensus</strong> fit into the transition, including decisions that may affect the earliest path to readiness. The focus will be the last mile: what remains to move from having a workable migration route to a fully post-quantum Ethereum that can operate at scale.</p>
-<h2 id="sources">Sources</h2>
+
+## Sources {#sources}
+
 <ol><li><a href="https://ethlabs.org/writings/pqai27.html">An Ethlabs view on post-quantum and post-AI timelines: pqai27</a> — <a href="https://x.com/casparschwa">Caspar Schwarz-Schilling</a>, November 11, 2026.</li><li><a href="https://ethereum.org/developers/docs/consensus-mechanisms/pos/#finality">Proof-of-stake: finality</a> — ethereum.org.</li><li><a href="https://github.com/leanEthereum/leanVM">leanVM</a> — development of a hash-based zkVM, including leanXMSS and leanSPHINCS aggregation.</li><li><a href="https://github.com/ethereum/EIPs/pull/12609">EIP-8483: Post-Quantum Material Registration</a> — proposal and discussion in PR #12609.</li><li><a href="https://eips.ethereum.org/EIPS/eip-8141">EIP-8141: Frame Transaction</a>.</li><li><a href="https://github.com/ethereum/EIPs/pull/12672">Dependency frames for leanSPHINCS signatures</a> — LambdaClass’s draft proposal, PR #12672.</li><li><a href="https://eips.ethereum.org/EIPS/eip-8298">EIP-8298: SETCODEFROM Code Reuse Instruction</a>.</li><li><a href="https://eips.ethereum.org/EIPS/eip-8151">EIP-8151: Account Code Restricted ecRecover</a>.</li><li><a href="https://blog.ethereum.org/en/2026/11/06/glamsterdam-8037-8038">EIP-8037/EIP-8038 Glamsterdam</a> — Ethereum Foundation, November 6, 2026, with subsequent updates.</li><li><a href="https://ethereum.org/developers/docs/accounts/">Ethereum accounts</a> — ethereum.org.</li><li><a href="https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901">How to hard-fork to save most users’ funds in a quantum emergency</a> — <a href="https://x.com/VitalikButerin">Vitalik Buterin</a>, March 2024.</li><li><a href="https://ethereum-magicians.org/t/eip-8479-post-quantum-peerdas-and-variable-size-blobs/30167">EIP-8479: Post-Quantum PeerDAS and Variable-Size Blobs</a> — proposal and discussion.</li><li><a href="https://eips.ethereum.org/EIPS/eip-8288">EIP-8288: In-mempool signature and proof aggregation</a>.</li><li><a href="https://x.com/VitalikButerin/status/2122233780371083553">leanSPHINCS, leanSTARK and leanPCS in EIP-8288</a> — <a href="https://x.com/VitalikButerin">Vitalik Buterin</a>, November 16, 2026.</li></ol>

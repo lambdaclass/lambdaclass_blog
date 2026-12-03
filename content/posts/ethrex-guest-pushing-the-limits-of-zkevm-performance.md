@@ -26,7 +26,9 @@ math = false
 <p>Execution proofs allow us to decouple the cost of verifying execution from the cost of performing it. Nodes could validate the execution of an entire block by verifying a succinct cryptographic proof, substantially reducing their computational requirements.</p>
 <p><a href="https://eips.ethereum.org/EIPS/eip-8025">EIP-8025 — Optional Execution Proofs</a> proposes an incremental step towards this vision. It introduces optional execution proof generation, propagation and verification alongside existing native execution validation, allowing the proving infrastructure to mature without changing consensus validity rules. A subsequent protocol upgrade could make execution proofs mandatory.</p>
 <p>Achieving this vision requires efficient proving systems and highly optimized guest programs.</p>
-<h2>What is a guest program?</h2>
+
+## What is a guest program?
+
 <p>A guest program is the program whose execution we want to prove inside a zero-knowledge virtual machine (zkVM).</p>
 <p>In Ethereum's case, the guest program receives an execution payload and the data necessary to validate it without maintaining the entire Ethereum state. This data is commonly referred to as an execution witness.</p>
 
@@ -34,12 +36,16 @@ math = false
 
 <p>The guest performs stateless validation of the payload according to Ethereum's execution rules. The zkVM's proving system produces a cryptographic proof of that computation. Improvements to zkVMs reduce the cost of proving computation, while improvements to guest programs reduce the amount of computational work required.</p>
 <p>Both are fundamental to achieving real-time proving and scaling Ethereum L1.</p>
-<h2>Our original approach</h2>
+
+## Our original approach
+
 <p>When we initially designed ethrex's guest program, our goal was to reuse as much of our production execution client's code as possible.</p>
 <p>We already had an implementation of Ethereum's execution rules, including our own EVM, LEVM, our Merkle Patricia Trie, cryptographic primitives and block validation logic. Reusing these components to build a stateless validator was a natural decision.</p>
 <p>It minimized code duplication, allowed improvements to benefit both implementations, and simplified the process of keeping the guest up to date with Ethereum's evolving protocol.</p>
 <p>As we spent more time optimizing our guest program, we encountered an increasing number of conflicting requirements. Some optimizations that improved performance inside a zkVM introduced performance regressions in native execution, and vice versa.</p>
-<h2>The limitations of a shared implementation</h2>
+
+## The limitations of a shared implementation
+
 <p>Modern CPUs and zkVMs have very different computational cost models. These differences influence how we design algorithms, represent data and organize computation.</p>
 
 {{ ethrex_guest(part="environments") }}
@@ -51,7 +57,9 @@ math = false
 <p>We also <a href="https://github.com/lambdaclass/ethrex/pull/6433">explored making our 256-bit integer implementation interchangeable</a>, allowing different zkVMs to select arithmetic implementations better suited to their respective architectures.</p>
 <p>These abstractions gave us greater flexibility when optimizing individual components.</p>
 <p>More fundamental components, such as the EVM and the trie, presented a different challenge. Their performance characteristics are influenced by their overall architecture, data structures, memory representation and algorithms. Further improvements increasingly required changes to the underlying architecture of these components.</p>
-<h2>Beyond performance</h2>
+
+## Beyond performance
+
 <p>Sharing an implementation also introduced challenges unrelated to execution performance.</p>
 <p>Ethereum's proving infrastructure is still evolving rapidly. zkVM toolchains, cryptographic libraries and their interfaces change frequently, and some dependencies are only available through specific Git revisions without stable releases.</p>
 <p>Maintaining support for multiple zkVMs within the same codebase as a production execution client meant dealing with two ecosystems with very different maturity levels and release requirements.</p>
@@ -62,23 +70,31 @@ math = false
 
 {{ ethrex_guest(part="architecture") }}
 
-<h2>Designing for provable execution from day one</h2>
+
+## Designing for provable execution from day one
+
 <p>We started designing a new guest program from scratch, with a clearly defined scope: Ethereum stateless execution validation.</p>
 <p>A dedicated implementation gave us the freedom to design every component around the computational cost of proving, from fundamental data structures to individual EVM instructions.</p>
 <p>We chose ZisK as our first optimization target, while keeping the architecture open to other zkVMs.</p>
-<h3>A zkVM-first EVM</h3>
+
+### A zkVM-first EVM
+
 <p>The EVM is one of the most important components to optimize, particularly for execution-heavy blocks.</p>
 <p>Every EVM instruction translates into computation on the underlying zkVM. Reducing the overhead associated with each EVM opcode can significantly reduce the cost of proving an entire Ethereum block.</p>
 <p>Our new EVM uses a threaded interpreter, allowing opcode handlers to transfer control directly to the next handler and reducing dispatch overhead.</p>
 <p>It also combines common instruction sequences into specialized handlers. These handlers reduce intermediate reads and writes to the EVM stack while preserving the original EVM semantics, gas accounting and exceptional halting behavior.</p>
 <p>The implementation takes advantage of ZisK's accelerated 256-bit arithmetic and memory operations wherever they provide measurable benefits. Memory access width and alignment also matter: even operations that appear equivalent in Rust can translate into substantially different costs in a zkVM.</p>
-<h3>A trie designed for stateless execution</h3>
+
+### A trie designed for stateless execution
+
 <p>An execution client maintains Ethereum's state across blocks. A stateless guest operates on the execution witness of an individual block.</p>
 <p>The stateless execution model creates opportunities to simplify how state is represented, accessed and updated.</p>
 <p>Our trie implementation operates directly on witness data, using an in-memory index and decoding the necessary trie nodes. Its data structures are specifically designed for the lifetime and access patterns of a single block.</p>
 <p>At the end of execution, the trie computes the new state root from the accumulated block changes. By batching compatible updates, reusing unchanged commitments and avoiding unnecessary encoding and hashing, we reduce the work required to reconstruct the post-state root.</p>
 <p>This is particularly important for real Ethereum blocks, where witness handling, trie traversal and hashing can represent a substantial fraction of the guest's computational cost.</p>
-<h3>Memory as a first-class constraint</h3>
+
+### Memory as a first-class constraint
+
 <p>In addition to execution costs, zkVMs impose strict limits on the memory available to guest programs.</p>
 <p>Our implementation uses zero-copy input decoding, explicitly managed memory pools, reusable buffers and an explicit EVM frame stack. These decisions help reduce unnecessary allocations and give us greater control over peak memory usage.</p>
 
@@ -86,19 +102,25 @@ math = false
 
 <p>Across crafted benchmarks ranging from 60M to 200M gas, our guest's peak heap utilization remains below 21%. At 200M gas, our previous ethrex guest and reth reach 99.0% and 93.4% respectively, and both encounter heap exhaustion on additional workloads. Our new guest successfully validates every benchmark case across all four gas limits.</p>
 <p>This additional memory headroom is particularly valuable for Ethereum's scaling roadmap, as guest programs must accommodate increasingly demanding workloads within the memory constraints of their proving environments.</p>
-<h3>Minimal dependencies</h3>
+
+### Minimal dependencies
+
 <p>The guest's core implementation consists of six Rust crates covering primitives, serialization, cryptography, the trie, the EVM and stateless block validation.</p>
 <p>The core libraries use <code>no_std</code> with <code>alloc</code>. The ZisK-specific binary lives in its own workspace, isolating the zkVM runtime and its dependency tree from the rest of the implementation.</p>
 <p>The documented ZisK guest dependency allowlist contains three direct external crates. Native cryptographic libraries and other Ethereum implementations are isolated within the testing and differential validation infrastructure.</p>
 <p>This architecture establishes clear boundaries between the core implementation, the proving environment and the testing infrastructure. It allows ethrex's production execution client and its guest program to evolve independently, each with its own dependencies, optimization strategies and release cycles.</p>
-<h2>Approximately 30,000 lines of code</h2>
+
+## Approximately 30,000 lines of code
+
 <p>The result is a standalone implementation of Ethereum's stateless execution validation in approximately 30,000 lines of core Rust code.</p>
 
 {{ ethrex_guest(part="codebase") }}
 
 <p>The development snapshot measured for this article contains 29,805 lines of core logic and 38,106 lines of testing, benchmarking and supporting code. The latter includes host-only cryptography, test harnesses and profiling code. See the <a href="https://github.com/lambdaclass/ethrex/blob/main/crates/guest-program-v2/README.md#layout">public workspace layout</a> for the merged implementation.</p>
 <p>A compact implementation makes the code easier to understand, review and audit. Combined with minimal dependencies and clearly defined module boundaries, it also reduces the implementation surface that must be considered during formal verification. These properties are particularly important for software that could eventually become part of Ethereum's critical verification infrastructure.</p>
-<h2>Correctness and interoperability</h2>
+
+## Correctness and interoperability
+
 <p>Maintaining independent implementations introduces responsibilities of its own. Both implementations must faithfully follow the same Ethereum execution rules and remain up to date as the protocol evolves.</p>
 <p>Our guest implements the stateless validation interface defined by Ethereum's execution specifications and follows the interfaces developed through the <a href="https://github.com/eth-act/zkevm-standards">eth-act zkEVM standards</a>. It supports the Amsterdam execution rules and a BPO2 input extension, allowing us to evaluate upcoming protocol changes and real mainnet workloads.</p>
 <p>The implementation has been tested against the execution specifications' stateless conformance fixtures, state tests and blockchain tests. Our testing infrastructure also performs differential testing against LEVM, revm and geth, and checks guest execution under ZisK's emulator.</p>

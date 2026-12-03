@@ -381,7 +381,9 @@ function onceVisible(el, fn) {
 <p>As that flow grew, we worked with makers, builders and aggregators to get more orders filled at the prices makers were offering. That meant getting fresh updates into blocks, investigating failed quotes and following contract redeployments. It also gave us a closer view of how the router's execution model works in practice, as orders pass from an aggregator's initial quote to the trade that actually lands on-chain.</p>
 <p>The billion is all volume through the router. About $110 million of it went to the Uniswap fallback; the other $899 million was filled by the eleven PropAMMs behind the router. In total, those PropAMMs have filled about $13 billion, so about 7% of their volume arrived through the router. Makers receive substantial flow through other routes.</p>
 <p>The same distinction applies to our <a href="../propamms-pushing-ethereum-to-the-next-level-of-finance/">July introduction</a>: the $546 million reported there covered the PropAMM ecosystem. The router itself had handled about $12 million then.</p>
-<h2 id="from-a-quote-to-an-executed-swap">From a quote to an executed swap</h2>
+
+## From a quote to an executed swap {#from-a-quote-to-an-executed-swap}
+
 <p>A PropAMM lets a market maker supply a pool's prices rather than deriving them from a curve. The maker streams signed price updates to block builders, who put them on-chain ahead of the swaps that use them. Prices can change several times within a 12-second block, so the maker can follow the market closely and offer tighter quotes.</p>
 <p>For an aggregator, those tighter prices are a reason to send orders to PropAMMs. The difficulty is that the price can change between simulating a trade and getting it included in a block. A venue that offered the best quote when the aggregator planned its route may no longer be the best place to execute it. As we explained in our <a href="../propamms-pushing-ethereum-to-the-next-level-of-finance/">introduction to the router</a>, that is why we requote on-chain.</p>
 <p>When a swap executes, the router asks the whitelisted PropAMMs for quotes again and selects the best available one. The venue is chosen using prices at inclusion time, so an order can benefit if another maker now offers a better price.</p>
@@ -787,7 +789,9 @@ function onceVisible(el, fn) {
 </figure>
 <p>Integrators reach all of this through one contract, rather than maintaining a separate integration with every maker. We started with Bebop, FermiSwap and Kipseli on the whitelist. There are now eleven venues, and those makers have already used nineteen different contracts. Five have changed contracts at least once. We update the whitelist as those changes happen, while aggregators continue calling the same router address.</p>
 <p>That maintenance became more consequential once substantial flow started arriving.</p>
-<h2 id="the-august-increase-and-september-slowdown">The August increase and September slowdown</h2>
+
+## The August increase and September slowdown {#the-august-increase-and-september-slowdown}
+
 <p>Regular flow began in the week of June 29. Through July, only two makers were filling through the router, and FermiSwap accounted for 87% of the volume going to PropAMMs.</p>
 <p>In August, the available liquidity expanded. Tempest and TaurusFi were listed on August 4, followed by Metric on August 17. Orders were getting larger too: the median rose from $354 in July to $947 in August, then to $2,332 in September. Weekly volume jumped from $16 million to $93 million in mid-August.</p>
 <p>It had taken until August 21 to reach the first $100 million. The next $150 million took ten days. By September 18, the router had passed half a billion.</p>
@@ -1101,7 +1105,9 @@ function onceVisible(el, fn) {
 </figure>
 <p>Since then, volume has recovered and more venues are contributing. In the week of November 9–15, seven venues each filled over $1 million, and the largest accounted for half of the volume going to PropAMMs. The weekly chart includes El Zorro, the venue built by Zonda Markets based on our PropAMM Factory, alongside the five largest venues and the remaining makers.</p>
 <p>The last $250 million took 22 days. November is averaging $13.5 million a day so far, ahead of September's $11.7 million, our strongest complete month. November 11 set the daily record at $21.8 million.</p>
-<h2 id="getting-the-price-into-the-block">Getting the price into the block</h2>
+
+## Getting the price into the block {#getting-the-price-into-the-block}
+
 <p>Having more makers available helped, but orders still needed to reach them with a usable price. Early on, this failed often enough that most router swaps in launch week ended up on Uniswap V3.</p>
 <p>The fallback has been useful throughout. By the reporting cutoff, it had filled $109.5 million across 14,899 swaps, all at or above the users' minimum outputs. That is 18% of swaps and 10.8% of volume. It lets orders complete when the PropAMM path cannot fill them and Uniswap can still meet the minimum.</p>
 <p>When we trace those fallbacks, the most common finding is that no fresh maker price was available in the block. The maker needs to get its update to the builder, the builder needs to place it before the swap, and the taker needs to route to a venue with an available price. A missed connection anywhere along that path can leave an order without a PropAMM quote.</p>
@@ -1412,7 +1418,9 @@ function onceVisible(el, fn) {
 </script>
 </figure>
 <p>In July, almost every router swap in a block built by someone other than Titan, BuilderNet or Quasar ended up on Uniswap V3. By November 9–15, that share had fallen to 59%. More builders are now including fresh maker prices before swaps, allowing PropAMMs to fill orders that previously had to use the fallback.</p>
-<h2 id="the-flow-we-are-building-for">The flow we are building for</h2>
+
+## The flow we are building for {#the-flow-we-are-building-for}
+
 <p>Almost all router swaps arrive through another contract. Aggregators, solvers and arbitrage bots account for 99.3% of them, in transactions sent from 26,268 distinct addresses. For the person making the trade, the router can be an intermediate step they never interact with directly.</p>
 <p>That makes the work on venue maintenance and execution reliability useful beyond the integrations themselves. An aggregator can keep its connection to the router while we add makers, follow redeployments and work on the conditions that let their quotes execute.</p>
 <p>Order sizes also help explain where we are putting our development effort. The median swap is $1,200, and nearly half of swaps are below $1,000. But orders of at least $10,000 account for 89% of volume. Twenty-seven swaps have exceeded $1 million; the largest was $1.72 million.</p>
@@ -1700,9 +1708,13 @@ function onceVisible(el, fn) {
 </script>
 </figure>
 <p>Most swaps trade ETH against USDC or USDT. Stablecoin trades are less frequent but much larger: USDC/USDT accounts for 37% of volume from only 10% of swaps, with an average size of $46,000. ETH pairs average $8,000. WBTC and cbBTC against stablecoins contribute another 7% of volume.</p>
-<h2 id="what-comes-next">What comes next</h2>
+
+## What comes next {#what-comes-next}
+
 <p>The numbers point at where the work is.</p>
 <ul><li><strong>More venues, and deeper ones.</strong> Volume followed the venues, up and down. If you run a market-making desk, <a href="../announcing-propamm-factory/">PropAMM Factory</a> takes you from nothing to a live venue, and we are happy to help with the listing.</li><li><strong>Cheaper swaps.</strong> Requoting every venue on-chain costs gas, and a venue that does not quote your pair still costs a revert. The deployed router already has <code>swapViaSelectedVenuesV1</code>, which lets an integrator pass only the venues that quote the pair. We will publish the measurements in a follow-up post.</li><li><strong>Larger orders.</strong> We are working on split orders: one order filled across several venues, with the split planned and executed on-chain in the same transaction, so that a large order is not limited by the depth of a single venue.</li></ul>
 <p>The contracts and the Rust, TypeScript and Python SDKs are in <a href="https://github.com/lambdaclass/propamm-router-contracts">the repository</a>. If you want to integrate the router, list a venue or run one, reach out to us.</p>
-<h2 id="how-we-measured">How we measured</h2>
+
+## How we measured {#how-we-measured}
+
 <ul><li>A swap is a <code>Swapped</code> event emitted by the router at <code>0x4ddf368080cd7946db5b459ad591c350158175e1</code>. Reverted transactions are not counted.</li><li>USD volume is taken from the stablecoin leg of each swap. 67 swaps had no stablecoin leg and count as zero, so volume is a slight undercount.</li><li>A fallback is any swap filled by Uniswap V3, whatever the reason.</li><li>Total PropAMM volume counts every fill at the venue contracts we index since June 3, 2026, through the router or not.</li><li>Days and weeks are UTC, weeks run Monday to Sunday, and weekly charts stop at the last complete week.</li><li>Data through Nov 16, 2026, 22:23 UTC.</li></ul>
