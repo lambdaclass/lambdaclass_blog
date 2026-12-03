@@ -1,0 +1,11 @@
+name = "lambdaclass-blog-proxy"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Only /blog* goes through the Worker; the rest of each site is untouched.
+# The DNS records for these hosts must be proxied (orange cloud).
+# www.ethrex.xyz is left out: GitHub Pages already redirects it to the apex.
+routes = [
+  { pattern = "ethrex.xyz/blog*", zone_name = "ethrex.xyz" },
+  { pattern = "ethlambda.xyz/blog*", zone_name = "ethlambda.xyz" },
+]
