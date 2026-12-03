@@ -11,13 +11,16 @@
 // og:url keep pointing at the blog so search engines don't index the same post
 // on three domains.
 
+import { HEADERS, headTags } from "./headers.js";
+
 const ORIGIN = "https://blog.lambdaclass.com";
 const PREFIX = "/blog";
 
-// Hostname -> tag whose listing becomes that site's /blog/ landing page.
+// Hostname -> tag whose listing becomes that site's /blog/ landing page, and
+// the product header shown in place of the blog's.
 const SITES = {
-  "ethrex.xyz": "ethrex",
-  "ethlambda.xyz": "ethlambda",
+  "ethrex.xyz": { tag: "ethrex", header: HEADERS.ethrex },
+  "ethlambda.xyz": { tag: "ethlambda", header: HEADERS.ethlambda },
 };
 
 const FORWARDED_HEADERS = ["accept", "accept-language", "if-modified-since", "user-agent"];
@@ -45,10 +48,10 @@ const TEXT_TYPES =/^(text\/|application\/(javascript|json|xml|rss\+xml|atom\+xml
 export default {
   async fetch(request) {
     const url = new URL(request.url);
-    const tag = SITES[url.hostname];
+    const site = SITES[url.hostname];
 
     // Not one of ours, or outside /blog: let the request reach the site as usual.
-    if (!tag || !(url.pathname === PREFIX || url.pathname.startsWith(PREFIX + "/"))) {
+    if (!site || !(url.pathname === PREFIX || url.pathname.startsWith(PREFIX + "/"))) {
       return fetch(request);
     }
     if (url.pathname === PREFIX) {
@@ -56,7 +59,7 @@ export default {
     }
 
     const rest = url.pathname.slice(PREFIX.length); // starts with "/"
-    const tagPath = `/tag/${tag}/`;
+    const tagPath = `/tag/${site.tag}/`;
 
     // The tag page *is* /blog/ here; don't serve it under two URLs.
     if (rest === tagPath) {
@@ -102,6 +105,9 @@ export default {
     return new HTMLRewriter()
       .on('link[rel="canonical"]', { element: (el) => el.setAttribute("href", canonical) })
       .on('meta[property="og:url"]', { element: (el) => el.setAttribute("content", canonical) })
+      .on("header.site-header", { element: (el) => el.replace(site.header.html, { html: true }) })
+      // The minified HTML omits </head>, so <head>'s end can't be targeted.
+      .on("meta[charset]", { element: (el) => el.after(headTags(site.header), { html: true }) })
       .transform(response);
   },
 };
