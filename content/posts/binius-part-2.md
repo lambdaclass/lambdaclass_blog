@@ -3,6 +3,7 @@ title = "SNARKs on binary fields: Binius - Part 2"
 date = 2024-01-05
 path = "binius-part-2"
 slug = "binius-part-2"
+description = "Second part on Binius, a proof system over binary fields: concatenated codes that extend its commitment scheme, and sumcheck-based protocols such as zerocheck."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Math"]

@@ -3,6 +3,7 @@ title = "Using Metal and Rust to make FFT even faster"
 date = 2023-03-17
 path = "using-metal-and-rust-to-make-fft-even-faster"
 slug = "using-metal-and-rust-to-make-fft-even-faster"
+description = "How to run GPU code on Apple Metal from Rust: devices, command queues, buffers, encoders and Metal Shading Language, plus an intro to FFT over finite fields."
 
 [taxonomies]
 tag = ["Performance", "Rust"]
@@ -57,7 +58,7 @@ For each type of command that we want to run on the GPU using Metal, we use a de
 
 It is important to inform Metal when we have finished encoding all the commands, so that it can push all the created buffers to the queue. We can summarize all these new structures and how they communicate with the following diagram:
 
-![](/images/external/YOBNdIJ.png)
+![Diagram of Metal structures: pipeline setup and arguments go into a command encoder, which fills a command buffer pushed to the command queue](/images/external/YOBNdIJ.png)
 
 To better understand how all these structures work together, it is helpful to see some basic examples.
 
@@ -235,7 +236,7 @@ Since the entire algorithm is based on dividing the problem into two, it's essen
 
 That is a lot of information so let's see a basic overview of these ideas:
 
-![](/images/external/AZqXeDk.png)
+![Flowchart of polynomial multiplication with FFT: evaluate both polynomials, multiply point-wise, then apply the inverse FFT](/images/external/AZqXeDk.png)
 
 ### Working with finite fields
 

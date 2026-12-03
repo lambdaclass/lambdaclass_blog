@@ -19,7 +19,7 @@ To sum up I did this interview because I wanted to share my experience of using 
 
 _Discuss and vote at_[ _lobsters_](https://lobste.rs/s/f1wxuc/gaming_with_elixir_discovering_new_lands) _,_[_reddit_](https://www.reddit.com/r/programming/comments/66hnpk/gaming_with_elixir_discovering_new_lands_in_the/) _and_[ _hn_](https://news.ycombinator.com/item?id=14156379) _._
 
-![](/images/max/2000/1-3HjK0CX5813XXtDwfKIhWw.jpeg)
+![Box of the Elixir board game showing a wizard holding a bubbling flask beside hooded alchemists](/images/max/2000/1-3HjK0CX5813XXtDwfKIhWw.jpeg)
 
 **Could you describe your experience in the software industry?**
 

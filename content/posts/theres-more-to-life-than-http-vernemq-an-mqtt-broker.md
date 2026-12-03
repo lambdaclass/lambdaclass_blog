@@ -6,6 +6,7 @@ slug = "theres-more-to-life-than-http-vernemq-an-mqtt-broker"
 description = "At LambdaClass and our blog This is not a Monad tutorial we are a big fans of exploring new topics, different operating systems, platforms…"
 
 [extra]
+seo_title = "More to life than HTTP: VerneMQ, a distributed MQTT broker"
 feature_image = "/images/2025/12/Joan_of_arc_interrogation.jpg"
 authors = ["LambdaClass"]
 
@@ -13,7 +14,7 @@ authors = ["LambdaClass"]
 tag = ["Programming", "Distributed Systems", "Ethereum"]
 +++
 
-![](/images/max/2000/1-vHHvudyYcHEpI5d52doOcQ.png)
+![Diagram of VerneMQ as an MQTT broker linking mobile and embedded devices to business services like monitoring and analytics](/images/max/2000/1-vHHvudyYcHEpI5d52doOcQ.png)
 
 At [LambdaClass](http://lambdaclass.com/) and our blog [This is not a Monad tutorial](https://medium.com/this-is-not-a-monad-tutorial/) we are a big fans of exploring new topics, different operating systems, platforms, languages and libraries/frameworks. We have been talking in our company about exploring new subjects like protocols.
 

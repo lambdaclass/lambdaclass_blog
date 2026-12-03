@@ -3,8 +3,10 @@ title = "Our highly subjective view on the history of Zero-Knowledge Proofs"
 date = 2024-02-17
 path = "our-highly-subjective-view-on-the-history-of-zero-knowledge-proofs"
 slug = "our-highly-subjective-view-on-the-history-of-zero-knowledge-proofs"
+description = "A history of zero-knowledge proofs from 1985 through sumcheck, GKR and KZG to Pinocchio, Groth16, Plonk, lookups, folding schemes, STARKs and newer schemes."
 
 [extra]
+seo_title = "Our highly subjective history of Zero-Knowledge Proofs"
 math = true
 feature_image = "/images/2025/12/La_bataille_d-Austerlitz._2_decembre_1805_-Franc--ois_Ge--rard-.jpg"
 authors = ["LambdaClass"]

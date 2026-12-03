@@ -3,6 +3,7 @@ title = "Sparkling Water Bootcamp on Cryptography in a nutshell"
 date = 2024-01-11
 path = "sparkling-water-bootcamp"
 slug = "sparkling-water-bootcamp"
+description = "A recap of our 16-week Sparkling Water Bootcamp on cryptography and zero-knowledge proofs: curriculum, guest lectures, exercises and new Lambdaworks features."
 
 [taxonomies]
 tag = ["Cryptography", "Zero-Knowledge Proofs"]

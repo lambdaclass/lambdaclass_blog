@@ -17,7 +17,7 @@ A few years ago I found [Lasp](https://lasp-lang.readme.io/docs): _“a suite of
 
 _Discuss and vote at_[ _lobsters_](https://lobste.rs/s/3gvmyl/lasp_little_further_down_erlang) _,_[_reddit_](https://www.reddit.com/r/programming/comments/6a620o/lasp_a_little_further_down_the_erlang_rabbithole/) _and_[ _hn_](https://news.ycombinator.com/item?id=14300763) _._
 
-![](/images/max/2000/1-SKlcy2D4QxhBrMdNYNCIHA.jpeg)
+![Spherical panorama photo of a hillside path curving into a tunnel of sky, evoking a rabbit hole](/images/max/2000/1-SKlcy2D4QxhBrMdNYNCIHA.jpeg)
 
 **What is Lasp?**
 
@@ -90,4 +90,4 @@ That said, from the academic side, I’ll recommend[ “Introduction to Reliable
 The course is also taught via a MOOC on edX as well, and I’ll be doing  
 a guest lecture this semester in Part 2 on Lasp and CRDTs.
 
-[Reliable Distributed Algorithms, Part 1This course gives a comprehensive introduction to the theory and practice of distributed algorithms for designing…www.edx.org![](/images/external/medium-I3V5Fl71IfPeGbC2.jpg)](https://www.edx.org/course/reliable-distributed-algorithms-part-1-kthx-id2203-1x)[Reliable Distributed Algorithms, Part 2The course will help students gain an in-depth understanding of distributed algorithms to build reliable and scalable…www.edx.org![](/images/external/medium-wlK5JSGA0E8nK6Kp.jpg)](https://www.edx.org/course/reliable-distributed-algorithms-part-2-kthx-id2203-2x)
+[Reliable Distributed Algorithms, Part 1This course gives a comprehensive introduction to the theory and practice of distributed algorithms for designing…www.edx.org![Thumbnail of a cloud outline with server racks for the edX course Reliable Distributed Algorithms, Part 1](/images/external/medium-I3V5Fl71IfPeGbC2.jpg)](https://www.edx.org/course/reliable-distributed-algorithms-part-1-kthx-id2203-1x)[Reliable Distributed Algorithms, Part 2The course will help students gain an in-depth understanding of distributed algorithms to build reliable and scalable…www.edx.org![Thumbnail of a cloud outline with server racks for the edX course Reliable Distributed Algorithms, Part 2](/images/external/medium-wlK5JSGA0E8nK6Kp.jpg)](https://www.edx.org/course/reliable-distributed-algorithms-part-2-kthx-id2203-2x)

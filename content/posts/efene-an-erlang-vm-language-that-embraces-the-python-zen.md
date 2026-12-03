@@ -13,7 +13,7 @@ authors = ["LambdaClass"]
 tag = ["Programming", "Functional Programming", "Erlang"]
 +++
 
-![](/images/max/2000/1-Y6aaUiw3qoh372nY7WNzJg.png)
+![Red Keep Calm and Write Erlang poster topped with the Erlang e logo](/images/max/2000/1-Y6aaUiw3qoh372nY7WNzJg.png)
 
 In this ocasion we interviewed [Mariano Guerra](https://github.com/marianoguerra), creator of Efene. [Efene](http://efene.org/) is _“an alternative syntax for the Erlang Programming Language focusing on simplicity, consistency, ease of use and programmer UX”._ After reading the interview with Mariano Guerra, check [Efene Quick Introduction for the Busy/Lazy Programmer](http://efene.org/quick-efene-introduction-busy-programmer.html) for learning more about Efene.
 
@@ -31,7 +31,7 @@ After [my talk](http://www.erlang-factory.com/conference/London2010/speakers/Mar
 
 **Why do you embrace the**[**Zen of Python**](https://www.python.org/dev/peps/pep-0020/)**?**
 
-![](/images/max/2000/1-6_ijRzr0oB6Zckr8GTrq4A.png) Zen of Python
+![Poster of the Zen of Python by Tim Peters, its 19 aphorisms styled as syntax-highlighted Python](/images/max/2000/1-6_ijRzr0oB6Zckr8GTrq4A.png) Zen of Python
 
 Python was the first language I enjoyed coding in before I coded in C, C++, ASM and Java, but just because it was what I knew or they provided something I needed. With Python it was the first time I said “I’m a Python programmer” and not “I’m a programmer”, also the Python Argentina community helped a lot witht hat.
 
@@ -51,7 +51,7 @@ This means it doesn’t try to win a codegolf competition, or some clever langua
 
 But I think you can take a look at this project which is a client for an API that supports REST, Web Sockets, Server Sent Events and COMET and then starts some clients that send some pseudo-random stuff to test the server:
 
-[marianoguerra/ioriofnioriofn - ioriodb client and tests in efenegithub.com![](/images/external/medium-zv67McG0GOVsOXyh.jpg)](https://github.com/marianoguerra/ioriofn/)
+[marianoguerra/ioriofnioriofn - ioriodb client and tests in efenegithub.com![SpongeBob SquarePants avatar used as the thumbnail of the ioriofn GitHub repository link](/images/external/medium-zv67McG0GOVsOXyh.jpg)](https://github.com/marianoguerra/ioriofn/)
 
 If your reaction is “I understand this and this is boring”, then I would be happy :), of course knowing some Erlang will help the understanding since efene semantics and patterns are the same as Erlang’s.
 

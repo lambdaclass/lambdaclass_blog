@@ -9,6 +9,7 @@ description = "At LambdaClass, we explore Lean 4 as a formal verification tool f
 tag = ["Formal Verification", "Zero-Knowledge Proofs"]
 
 [extra]
+seo_title = "If it compiles, it is correct (almost): Lean 4 for ZK"
 authors = ["LambdaClass"]
 feature_image = "/images/2026/Rene_Antoine_Houasse_-_Minerva_and_the_Triumph_of_Jupiter-_1706.jpg"
 math = true

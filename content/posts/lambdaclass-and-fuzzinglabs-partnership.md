@@ -3,11 +3,13 @@ title = "LambdaClass and FuzzingLabs Partner to Create 4G and 5G Telecommunicati
 date = 2023-01-04
 path = "lambdaclass-and-fuzzinglabs-partnership"
 slug = "lambdaclass-and-fuzzinglabs-partnership"
+description = "We are partnering with FuzzingLabs to combine our distributed systems and cryptography work with their fuzzing tools to secure 4G and 5G telecom networks."
 
 [taxonomies]
 tag = ["Security"]
 
 [extra]
+seo_title = "LambdaClass and FuzzingLabs Partner on 4G and 5G Security"
 feature_image = "/images/2025/12/AtaculdeNoapte.jpg"
 authors = ["LambdaClass"]
 +++

@@ -3,7 +3,7 @@ title = "Julia GPU"
 date = 2020-10-20
 path = "julia-gpu"
 slug = "julia-gpu"
-description = "How the Julia language is making it easy for programmers to use GPU capabilities"
+description = "Interview with Tim Besard, a main JuliaGPU contributor, on GPU computing in Julia: CUDA.jl versus PyCUDA, writing kernels, generic array code and multi-GPU."
 
 [extra]
 feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.54.04---AM.png"
@@ -15,7 +15,7 @@ tag = ["Julia", "Performance", "Data Science", "Machine Learning"]
 
 ### How the Julia language is making it easy for programmers to use GPU capabilities with JuliaGPU
 
-![](/images/max/2000/1-KJX3T1Y9T1Cj0aV3m-A22w.png)
+![JuliaGPU logo with a graphics card icon and the tagline High-performance GPU programming in a high-level language](/images/max/2000/1-KJX3T1Y9T1Cj0aV3m-A22w.png)
 
 We are living in a time where more and more data is being created every day as well as new techniques and complex algorithms that try to extract the most out of it. As such, CPU capabilities are approaching a bottleneck in their computing power. GPU computing opened its way into a new paradigm for high-performance and parallel computation a long time ago, but it was not until recently that it become massively used for data science.  
 In this interview, [Tim Besard](https://twitter.com/maleadt), one of the main contributors to the JuliaGPU project, digs into some of the details about GPU computing and the features that make Julia a language suited for such tasks, not only from a performance perspective but also from a user one.

@@ -3,6 +3,7 @@ title = "First Lambda-Ingo ZK CTF: ZK challenges using LambdaWorks"
 date = 2023-07-30
 path = "first-lambda-ingo-zk-ctf-zk-challenges-using-lambdaworks"
 slug = "first-lambda-ingo-zk-ctf-zk-challenges-using-lambdaworks"
+description = "Solutions to our challenges from the first Lambda-Ingo ZK CTF with Ingonyama: Plonk without blinding polynomials, weak Fiat-Shamir, and a one-query STARK proof."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Security"]
@@ -237,7 +238,7 @@ The attack is described in Section V of [Weak Fiat-Shamir Attacks on Modern Proo
 
 Here is a summary of the attack:
 
-![](/images/external/B10en9A93.png)
+![Paper excerpt, Fig. 8: the step-by-step weak Fiat-Shamir attack that forges a public input for a Plonk proof](/images/external/B10en9A93.png)
 
 Instead of taking random polynomials (steps (1) to (7)), the current solution takes a valid proof for the pair `x=0`, `y=2` and uses it to forge a `y` for `x=1` that's compatible with the original proof.
     

@@ -3,6 +3,7 @@ title = "The fields powering Binius"
 date = 2025-06-12
 path = "the-fields-powering-binius"
 slug = "the-fields-powering-binius"
+description = "The math behind the binary fields in Binius: extensions of F2, Wiedemann towers as used by Diamond and Posen, and addition and Karatsuba-style multiplication."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Math"]

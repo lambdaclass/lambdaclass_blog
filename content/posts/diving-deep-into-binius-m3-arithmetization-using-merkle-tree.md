@@ -3,11 +3,13 @@ title = "Diving deep into Binius M3 arithmetization using Merkle tree inclusion 
 date = 2025-06-23
 path = "diving-deep-into-binius-m3-arithmetization-using-merkle-tree"
 slug = "diving-deep-into-binius-m3-arithmetization-using-merkle-tree"
+description = "How Binius M3 arithmetization uses tables and channels instead of an execution trace, walking through the Merkle tree inclusion gadget table by table."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs"]
 
 [extra]
+seo_title = "Binius M3 arithmetization: a Merkle tree inclusion example"
 math = true
 feature_image = "/images/2025/12/Joshua_Commanding_the_Sun_to_Stand_Still_upon_Gibeon_-1816-_John_Martin_-_NGA_2004.64.1.jpg"
 authors = ["LambdaClass"]

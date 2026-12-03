@@ -3,6 +3,7 @@ title = "How Binius is helping move the ZK industry forward"
 date = 2023-12-12
 path = "binius-moving-zk-forward"
 slug = "binius-moving-zk-forward"
+description = "Why Binius matters for ZK: binary fields that represent bits without overhead, a hash-based commitment scheme for small fields, and uses such as proving Keccak."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs"]

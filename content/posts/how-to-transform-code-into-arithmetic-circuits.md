@@ -3,6 +3,7 @@ title = "How to transform code into arithmetic circuits"
 date = 2023-01-14
 path = "how-to-transform-code-into-arithmetic-circuits"
 slug = "how-to-transform-code-into-arithmetic-circuits"
+description = "How programs become arithmetic circuits and R1CS for zk-SNARKs: flattening, simulating division and booleans, lookup tables, SNARK-friendly hashes, gadgets."
 
 [extra]
 feature_image = "/images/2025/12/WATERHOUSE_-_Ulises_y_las_Sirenas_-National_Gallery_of_Victoria-_Melbourne-_1891._O--leo_sobre_lienzo-_100.6_x_202_cm-.jpg"
@@ -29,10 +30,10 @@ We don't want to write down the circuit corresponding to a program every time we
 
 An arithmetic circuit is a directed acyclic graph involving the multiplication and addition of numbers. We can think of it as evaluating some polynomial over those numbers. For example, the following circuit expresses the calculation of the following polynomial, \\( p(x) = x^3 + x^2 + 1 \\)
 
-![](/images/external/ruVa3AS.jpg)  
+![Arithmetic circuit computing x^3 + x^2 + 1 from input x using multiplication and addition gates](/images/external/ruVa3AS.jpg)  
 We can also have circuits taking different values and representing a multivariate polynomial, such as \\( p(x_1,x_2) = x_1 x_2 + x_1 + x_2^2\\).
 
-![](/images/external/Ky9wLuo.jpg)
+![Arithmetic circuit for the two-variable polynomial x1 x2 + x1 + x2^2](/images/external/Ky9wLuo.jpg)
 
 Arithmetic circuits can also be expressed as rank one constraint system, such that there is a one-to-one correspondence between them.
 
@@ -42,7 +43,7 @@ we can introduce an additional variable (the multiplicative inverse of \\( b \\)
 \\(x\times b=1 \\)  
 \\(a\times x=c \\)  
 The first condition ensures that \\( x \\) is \\( b^{-1} \\), and the second performs the calculation we wanted. The arithmetic circuit would look like  
-![](/images/external/TrjZGXD.jpg)  
+![Circuit simulating division a/b = c with an auxiliary inverse x, using constraints x times b = 1 and a times x = c](/images/external/TrjZGXD.jpg)  
 We could have also worked this by remembering that the multiplicative inverse of an integer (using modular arithmetic) is \\( b^{-1 } = b^{p-2} \\) . However, this leads to a more complex circuit since we would have to evaluate, in general, a large power, which needs many multiplication gates, even if done efficiently (of the order of \\( \log(p) \\)). Therefore, when trying to express a non-native operation over arithmetic circuits, we must think about the most efficient way.
 
 ## R1CS
@@ -78,14 +79,14 @@ The native elements for arithmetic circuits are the [field elements](/math-survi
 Boolean variables also face similar problems. In ordinary circuits, a boolean is directly associated with one bit, and operations between bits have been optimized for performance. If we want to represent a boolean variable, which takes as values only 0 and 1, we have to add constraints to enforce these values. One simple way to ensure this is by having the variable \\( b \\) satisfy the following equation  
 \\( b(1-b)=0\\)  
 The arithmetic circuit associated with this equation is shown below and displays three gates: two multiplications and one addition.  
-![](/images/external/qGxf87H.jpg)
+![Circuit enforcing that b is boolean through the constraint b(1 - b) = 0, with two multiplication gates and one addition](/images/external/qGxf87H.jpg)
 
 If we want to calculate \\( c= \neg b \\), we need to know how to represent NOT in circuit form first. The following equation can represent this  
 \\[ c=1-b \\]  
 The circuit representation is,  
-![](/images/external/CeoYeMi.jpg)  
+![Circuit for boolean NOT computing c = 1 - b](/images/external/CeoYeMi.jpg)  
 If we do a naïve pasting of both circuits, we get  
-![](/images/external/4z3zqbU.jpg)  
+![Naive combination of the boolean check and NOT circuits, showing repeated nodes such as 1, -1 and -b](/images/external/4z3zqbU.jpg)  
 We see that there are a lot of repeated elements (such as \\(1, -1, -b\\). In a later stage, we could optimize the circuit not to introduce redundant elements or computations, as these only increase the proving time.
 
 Suppose we want to represent an integer \\( k \\) in its bit representation (say `u16`). In that case, we have 16 bits, \\( b_k \\), each of which has the same circuit (meaning we have 32 multiplication and 16 addition gates), plus additional checks showing the following:  

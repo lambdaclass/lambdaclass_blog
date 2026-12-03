@@ -3,11 +3,13 @@ title = "The future of ZK is in RISC-V zkVMs, but the industry must be careful: 
 date = 2024-12-21
 path = "the-future-of-zk-is-in-risc-v-zkvms-but-the-industry-must-be-careful-how-succincts-sp1s-departure-from-standards-causes-bugs"
 slug = "the-future-of-zk-is-in-risc-v-zkvms-but-the-industry-must-be-careful-how-succincts-sp1s-departure-from-standards-causes-bugs"
+description = "A bug in Succinct's SP1 zkVM lets a malicious guest program prove false statements by manipulating register 0. Why zkVMs need simpler code and standards."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Security"]
 
 [extra]
+seo_title = "RISC-V zkVMs: how SP1's departure from standards causes bugs"
 feature_image = "/images/2025/12/Horace_Vernet_-_Italian_Brigands_Surprised_by_Papal_Troops_-_Walters_3754.jpg"
 authors = ["LambdaClass"]
 +++

@@ -3,7 +3,7 @@ title = "Is Ruby.nil? or Ruby.hype.dead? A current overview of Ruby"
 date = 2014-03-27
 path = "is-ruby-nil-or-ruby-hype-dead-a-current-overview-of-ruby"
 slug = "is-ruby-nil-or-ruby-hype-dead-a-current-overview-of-ruby"
-description = "The main languages I’ve used this year"
+description = "A 2014 look at whether Ruby is dying: popularity indexes, module counts, job trends, the MRI global interpreter lock, and Ruby's need for a concurrency model."
 
 [taxonomies]
 tag = ["Programming Languages"]
@@ -13,7 +13,7 @@ feature_image = "/images/2025/12/Sir_Horatio_Nelson_when_wounded_at_Teneriffe.jp
 authors = ["LambdaClass"]
 +++
 
-![](/images/2025/12/1-9vg-qHXQqxgYWVwtmo_V1A.jpeg)
+![Railroad tracks disappearing into a misty autumn forest](/images/2025/12/1-9vg-qHXQqxgYWVwtmo_V1A.jpeg)
 
 #### The main languages I’ve used this year
 
@@ -37,7 +37,7 @@ Oh my dear Ruby, son of Lisp, Perl, Eiffel and Smalltalk, time has passed but I 
 
 Let’s start with some graphs. Everybody loves graphs!
 
-![](/images/max/2000/1-QCE2zU-R9MKX6Sqj5lZNyQ.png)
+![xkcd comic of self-referential charts: a pie chart of white versus black ink and a bar chart of ink per panel](/images/max/2000/1-QCE2zU-R9MKX6Sqj5lZNyQ.png)
 
 **Programming language popularity indexes**
 
@@ -47,7 +47,7 @@ As reported by the [TIOBE Index](https://en.wikipedia.org/wiki/TIOBE_index), Rub
 
 [TIOBE ratings for Ruby](http://www.tiobe.com/index.php/content/paperinfo/tpci/Ruby.html)
 
-![](/images/max/2000/1-gt6Mt5Fq20JpvL3DNwYBNA.png)
+![TIOBE index rating for Ruby from 2002 to 2014, peaking near 4 percent in 2009 and falling to about 1 percent](/images/max/2000/1-gt6Mt5Fq20JpvL3DNwYBNA.png)
 
 According to the [Popularity of Programming Language index](https://sites.google.com/site/pydatalog/pypl/PyPL-PopularitY-of-Programming-Language) (PYPL), Ruby is the ninth most popular programming language. PYPL is created by analyzing how often language tutorials are searched on Google.
 
@@ -71,29 +71,29 @@ The absolute number of conferences kept on growing, however the growth speed dim
 
 [Module counts](http://modulecounts.com/)
 
-![](/images/max/2000/1-syyHrXaZtCo9O1V6iTtTEQ.png)
+![Module counts from 2010 to 2014: Rubygems leads near 70,000, npm grows fastest, PyPI near 39,000](/images/max/2000/1-syyHrXaZtCo9O1V6iTtTEQ.png)
 
 The number of modules seems to have kept growing at about the same speed for the last years.
 
 [Ruby’s lines of code](https://www.ohloh.net/p/ruby)
 
-![](/images/max/2000/1-Dibiyr75hsGDLCatZTiRxQ.png)
+![Ohloh chart of Ruby's lines of code growing steadily to about 959,000 by January 2014](/images/max/2000/1-Dibiyr75hsGDLCatZTiRxQ.png)
 
 Ohloh reports that the Ruby language number of lines has grown at a steady speed.
 
 [Interest over time reported by Google Trends](https://www.google.com/trends/explore#cat=0-5&q=%2Fm%2F06ff5&cmpt=q):
 
-![](/images/max/2000/1-bHHmLXNdXqaT9IbDoEcfpg.png)
+![Google Trends interest in Ruby peaking around 2007 and declining through 2013](/images/max/2000/1-bHHmLXNdXqaT9IbDoEcfpg.png)
 
 However the interest over time registered by Google seems to have plunked.
 
 [Ruby and Javascript Indeed job trends (absolute](http://www.indeed.com/jobtrends?q=ruby))
 
-![](/images/max/2000/1-kFX3kYHAfcR7_NuXO0PtbA.png)
+![Indeed absolute job trends 2005 to 2013: JavaScript postings far above Ruby postings](/images/max/2000/1-kFX3kYHAfcR7_NuXO0PtbA.png)
 
 [Ruby and Javascript Indeed job trends (relative](http://www.indeed.com/jobtrends?q=ruby%2C+javascript&l=&relative=1))
 
-![](/images/max/2000/1-IwJKDz6AwEQxl93gKlvM7g.png)
+![Indeed relative job growth 2005 to 2013: Ruby postings grew about 3,000 percent, far above JavaScript](/images/max/2000/1-IwJKDz6AwEQxl93gKlvM7g.png)
 
 Nevertheless, even if Ruby job postings are way down compared to JavaScript, they are still on the rise and its percentage growth continues to be quite important. In the startup world, there are at least [five startups](https://angel.co/javascript/jobs)registered on AngelList that need a JavaScript developer for [each startup](https://angel.co/ruby/jobs)that needs at least someone with Ruby knowledge.
 
@@ -105,7 +105,7 @@ These statistics show that even though Ruby is not as popular as it was a few ye
 
 So far, we have seen some numbers. Now it’s a good time to check other indicators that account for liveliness of Ruby.
 
-![](/images/max/2000/1-P_BdP89ac9dcWAMDTBoaPw.png)
+![Cyanide and Happiness comic: Study finds 50% of people bored by statistics](/images/max/2000/1-P_BdP89ac9dcWAMDTBoaPw.png)
 
 Let me mention a few interesting tools created in Ruby apart from Rails and other web frameworks such as Sinatra or Padrino. I think this might give an idea about Ruby’s usage. [Homebrew](http://brew.sh/), coded in Ruby, is the simplest and more useful package manager for Mac OS X. Even if I prefer other alternatives, created in Nodejs, such as [Docpad](https://github.com/bevry/docpad), Jekyll, which is coded in Ruby, was one of the main reasons for the popularity of static page generators. [Discourse](http://www.discourse.org/), the best discussion platform. [Artoo](http://artoo.io/) is a micro-framework for robotics. I don’t know a heck about it. Ruby also has got the two most used IT automation tools that exist: [Chef](http://www.getchef.com/chef/) and [Puppet](http://puppetlabs.com/). These are two really big players that won’t disappear anytime soon and it doesn’t look as though they want to move away from Ruby.
 
@@ -212,7 +212,7 @@ The best concurrency model I know in the Ruby land is the one provided by the fa
 
 #### **Why I like Ruby**
 
-![](/images/max/2000/1-U24Mc9wNeiSNp2_eOYIGWg.png)
+![Comic of two cartoon foxes from Why's Poignant Guide joking that Ruby is easy to read](/images/max/2000/1-U24Mc9wNeiSNp2_eOYIGWg.png)
 
 Time to land on Earth. We have spent too much time floating on the sky. I have never explained why I use and like Ruby.
 

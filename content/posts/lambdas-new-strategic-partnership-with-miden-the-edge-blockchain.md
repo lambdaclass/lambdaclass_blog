@@ -3,11 +3,13 @@ title = "Lambda's new strategic partnership with Miden: the Edge blockchain"
 date = 2025-05-05
 path = "lambdas-new-strategic-partnership-with-miden-the-edge-blockchain"
 slug = "lambdas-new-strategic-partnership-with-miden-the-edge-blockchain"
+description = "We celebrate 18 months of work with Miden on its client, node, protocol and compiler. Miden is a STARK-based rollup for private, high-throughput applications."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs"]
 
 [extra]
+seo_title = "Lambda's new partnership with Miden: the Edge blockchain"
 feature_image = "/images/2025/12/La_Bataille_du_Pont_d-Arcole.jpg"
 authors = ["LambdaClass"]
 +++

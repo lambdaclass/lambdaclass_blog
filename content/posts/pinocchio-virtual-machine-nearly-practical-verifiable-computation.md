@@ -3,8 +3,10 @@ title = "Pinocchio Virtual Machine: Nearly Practical Verifiable Computation"
 date = 2023-01-13
 path = "pinocchio-virtual-machine-nearly-practical-verifiable-computation"
 slug = "pinocchio-virtual-machine-nearly-practical-verifiable-computation"
+description = "A walkthrough of the Pinocchio zk-SNARK protocol: circuits as polynomials, the Schwartz-Zippel lemma and hidings, with a companion Rust implementation."
 
 [extra]
+seo_title = "Pinocchio VM: Nearly Practical Verifiable Computation"
 math = true
 feature_image = "/images/2025/12/Wilhelm_von_Kobell_-_Cattle_Market_before_a_Large_City_on_a_Lake-_1820_-_Google_Art_Project.jpg"
 authors = ["LambdaClass"]

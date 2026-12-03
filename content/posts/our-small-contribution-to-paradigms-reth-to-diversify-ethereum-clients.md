@@ -3,11 +3,13 @@ title = "Our small contribution to Paradigm’s Reth to diversify Ethereum clien
 date = 2023-03-06
 path = "our-small-contribution-to-paradigms-reth-to-diversify-ethereum-clients"
 slug = "our-small-contribution-to-paradigms-reth-to-diversify-ethereum-clients"
+description = "What we learned contributing to Paradigm's Reth, a new Rust Ethereum full node: its staged sync pipeline and our PRs for state root, timeouts, peers, metrics."
 
 [taxonomies]
 tag = ["Ethereum", "Rust"]
 
 [extra]
+seo_title = "Our small contribution to Paradigm's Reth Ethereum client"
 feature_image = "/images/2025/12/Peter_Paul_Rubens_-_Hercules_as_Heroic_Virtue_Overcoming_Discord_-cropped-.jpg"
 authors = ["LambdaClass"]
 +++
@@ -30,7 +32,7 @@ In Reth, the staged sync pipeline executes queued stages serially. An external c
 
 The [reth docs](https://github.com/paradigmxyz/reth/blob/main/crates/stages/src/pipeline/mod.rs#L28) for the pipeline have an excellent diagram detailing how the stages work.
 
-![](/images/external/yMGxizE.png)
+![Flowchart of the Reth staged sync pipeline: stages run in a loop until the target block, with unwinding in reverse order and error paths](/images/external/yMGxizE.png)
 
 Of course, nothing is written in stone, and may change as possible improvements are detected and implemented, and as the project takes on it’s own direction.
 

@@ -3,6 +3,7 @@ title = "How factoring equality polynomials optimizes sumcheck"
 date = 2025-09-25
 path = "how-factoring-equality-polynomials-optimizes-sumcheck"
 slug = "how-factoring-equality-polynomials-optimizes-sumcheck"
+description = "How splitting equality polynomials into blocks speeds up the sumcheck prover, following Bagad, Dao, Domb and Thaler, with a small worked example by hand."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Math"]

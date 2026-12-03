@@ -3,11 +3,13 @@ title = "How to use the Consenys's Gnark Zero Knowledge Proof library and disclo
 date = 2023-03-17
 path = "how-to-use-the-consenyss-gnark-zero-knowledge-proof-library-and-disclosure-of-a-ddos-bug"
 slug = "how-to-use-the-consenyss-gnark-zero-knowledge-proof-library-and-disclosure-of-a-ddos-bug"
+description = "Walkthrough of Gnark's high-level and low-level APIs for Groth16 and Plonk circuits in Go, plus an arithmetization infinite loop that enables DoS attacks."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Security"]
 
 [extra]
+seo_title = "How to use ConsenSys's Gnark ZK proof library and a DoS bug"
 math = true
 feature_image = "/images/2025/12/Bartholomeus_van_der_Helst-_Banquet_of_the_Amsterdam_Civic_Guard_in_Celebration_of_the_Peace_of_Mu--nster.jpg"
 authors = ["LambdaClass"]
@@ -41,7 +43,7 @@ In the following sections we're going to explain and show some example usage of 
 
 ## (Always look on) the bright side
 
-![](/images/external/Xs1ASoT.png)
+![Simpsons scene of Lionel Hutz daydreaming of people holding hands under a rainbow, introducing the high-level API](/images/external/Xs1ASoT.png)
 
 ### High-level API
 
@@ -77,7 +79,7 @@ After you have your circuit structure built you need to define the circuits beha
 
 ## (Join) the dark side
 
-![](/images/external/P4W3s57.png)
+![Darth Vader saying If you only knew the power of the Dark Side, introducing the low-level API](/images/external/P4W3s57.png)
 
 ### Low-level API
 

@@ -9,6 +9,7 @@ description = "A deep dive into ethlambda's architecture: how our minimalist pos
 tag = ["Ethereum", "ethlambda", "Post-Quantum", "Distributed Systems", "Cryptography"]
 
 [extra]
+seo_title = "Building a minimal post-quantum Ethereum client: ethlambda"
 authors = ["LambdaClass"]
 feature_image = "/images/2026/Canaletto_-_The_Piazza_San_Marco_in_Venice_-_Google_Art_Project.jpg"
 math = false

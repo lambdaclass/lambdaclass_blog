@@ -33,4 +33,4 @@ We thank Starkware and Starknet Foundation for the open and collaborative enviro
 
 **LambdaClass Core Engineering**
 
-![](/images/2023/08/Screen-Recording-2023-08-03-at-19.18.08.gif)
+![Animated sign-off reading Just code. No bullshit. in white and glitching colored letters](/images/2023/08/Screen-Recording-2023-08-03-at-19.18.08.gif)

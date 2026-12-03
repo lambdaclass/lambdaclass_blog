@@ -3,6 +3,7 @@ title = "An introduction to Merkle Patricia Trie"
 date = 2025-06-09
 path = "an-introduction-to-merkle-patricia-trie"
 slug = "an-introduction-to-merkle-patricia-trie"
+description = "How Ethereum's Merkle Patricia Trie works: tries and Merkle trees, node types and parity flags, a step-by-step build example, and creating and verifying proofs."
 
 [taxonomies]
 tag = ["Ethereum", "Cryptography"]

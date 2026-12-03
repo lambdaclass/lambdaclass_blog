@@ -3,11 +3,13 @@ title = "Lambda's new strategic partnership with Nous Research: decentralized ar
 date = 2025-05-06
 path = "lambdas-new-strategic-partnership-with-nous-research-decentralized-artificial-intelligence"
 slug = "lambdas-new-strategic-partnership-with-nous-research-decentralized-artificial-intelligence"
+description = "Our partnership with Nous Research on Psyche, a Rust network for decentralized AI training that uses DisTrO optimizers, Iroh P2P networking and Solana."
 
 [taxonomies]
 tag = ["Machine Learning", "Distributed Systems"]
 
 [extra]
+seo_title = "Lambda's partnership with Nous Research: decentralized AI"
 feature_image = "/images/2025/12/Psyche-Waterhouse.jpg"
 authors = ["LambdaClass"]
 +++

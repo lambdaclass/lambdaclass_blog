@@ -3,6 +3,7 @@ title = "Message Authentication Codes"
 date = 2023-01-18
 path = "message-authentication-codes"
 slug = "message-authentication-codes"
+description = "How message authentication codes provide authenticity and integrity: attacks on MACs and constructions like CBC-MAC, NMAC, PMAC, Carter-Wegman and HMAC."
 
 [extra]
 feature_image = "/images/2025/12/Frederich_August_Moritz_Retzsch.jpg"

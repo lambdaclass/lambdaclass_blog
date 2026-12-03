@@ -38,7 +38,7 @@ The Lean teams haven't settled the content of the next devnets yet; these are th
 
 Previous devnets focused on the cryptographic pipeline; this one would focus on consensus. We previously talked about the current consensus mechanism of Lean Consensus, a combination of [LMD-GHOST](@/posts/ethlambda_fork_choice.md) and [3SF-mini](@/posts/lean_consensus_finality.md). Both have problems, but earlier devnets used them because they're simple and well understood. Devnet 6 would replace them.
 
-![](/images/2026/ethlambda-devnet-5-and-beyond/image.png)
+![Diagram of an asynchrony-resilient finality gadget: Goldfish fast chain, RLMD-GHOST majority chain and BFT finalized chain layered](/images/2026/ethlambda-devnet-5-and-beyond/image.png)
 
 The replacements aren't finalized yet, but the main candidate is a mix of three algorithms: Goldfish, RLMD-GHOST, and a trailing finality gadget. The division of labor stays the same as today: a fork-choice algorithm tells us which block is our head, and a finality gadget tells us which block is the base of our reorgable tree.
 

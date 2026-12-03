@@ -3,6 +3,7 @@ title = "Mina to Ethereum ZK bridge"
 date = 2024-02-05
 path = "mina-to-ethereum-bridge"
 slug = "mina-to-ethereum-bridge"
+description = "An overview of our Mina to Ethereum bridge: its components, the Kimchi proof system and Pickles, and a Solidity KZG verifier that batches evaluations."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Ethereum"]

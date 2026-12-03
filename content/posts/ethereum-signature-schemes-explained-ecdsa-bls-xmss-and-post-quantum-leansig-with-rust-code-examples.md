@@ -9,6 +9,7 @@ description = "A complete guide to the mathematics, code, attacks, and future of
 tag = ["Cryptography", "Ethereum", "Post-Quantum", "Zero-Knowledge Proofs"]
 
 [extra]
+seo_title = "Ethereum Signature Schemes: ECDSA, BLS, XMSS and leanSig"
 authors = ["LambdaClass"]
 feature_image = "/images/2026/ethereum-signature-schemes-explained-ecdsa-bls-xmss-and-post-quantum-leansig-with-rust-code-examples/HAOvGqTXQAA0eKz.jpeg"
 math = true

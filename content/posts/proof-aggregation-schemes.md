@@ -3,6 +3,7 @@ title = "Proof aggregation schemes:  SnarkPack and aPlonk"
 date = 2023-01-27
 path = "proof-aggregation-schemes"
 slug = "proof-aggregation-schemes"
+description = "How SnarkPack aggregates many Groth16 proofs with a random linear combination and a single pairing check, and how aPlonk extends the idea to Plonk proofs."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs"]

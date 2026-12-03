@@ -3,11 +3,13 @@ title = "Supporting Science: LambdaClass Donates to the Argentine Astronomical A
 date = 2025-05-29
 path = "supporting-science-lambdaclass-donates-to-the-argentine-astronomical-association"
 slug = "supporting-science-lambdaclass-donates-to-the-argentine-astronomical-association"
+description = "Our annual USD 10,000 donation to the Argentine Astronomical Association funds its IAU membership and sponsorship of the journal Astronomy and Astrophysics."
 
 [taxonomies]
 tag = ["Programming"]
 
 [extra]
+seo_title = "LambdaClass Donates to Argentine Astronomical Association"
 feature_image = "/images/2025/12/An_Algerian_Lady_Hawking.jpg"
 authors = ["LambdaClass"]
 +++

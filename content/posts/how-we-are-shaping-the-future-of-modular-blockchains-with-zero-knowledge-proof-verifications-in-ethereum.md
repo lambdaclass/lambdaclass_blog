@@ -3,11 +3,13 @@ title = "How we are shaping the future of modular blockchains with  Zero Knowled
 date = 2023-03-07
 path = "how-we-are-shaping-the-future-of-modular-blockchains-with-zero-knowledge-proof-verifications-in-ethereum"
 slug = "how-we-are-shaping-the-future-of-modular-blockchains-with-zero-knowledge-proof-verifications-in-ethereum"
+description = "Our Starknet work, including cairo-rs, starknet_in_rust, a Cairo STARK prover and a Tendermint sequencer, and ZK projects we support such as Herodotus and Giza."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Ethereum"]
 
 [extra]
+seo_title = "Modular blockchains with ZK proofs, Starknet and Ethereum"
 feature_image = "/images/2025/12/Peter_Paul_Rubens_-_Battle_of_the_Amazons.jpg"
 authors = ["LambdaClass"]
 +++

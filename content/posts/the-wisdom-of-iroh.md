@@ -3,7 +3,7 @@ title = "The Wisdom of Iroh"
 date = 2025-04-09
 path = "the-wisdom-of-iroh"
 slug = "the-wisdom-of-iroh"
-description = "We interview the team developing Iroh, a Rust peer-to-peer library that just works. "
+description = "Interview with the n0 team behind Iroh, a Rust toolkit for direct peer-to-peer QUIC connections, on how it differs from libp2p, relays, gossip and async Rust."
 
 [extra]
 feature_image = "/images/2025/12/Carl_Blechen_-_Waldweg_bei_Spandau_-_Google_Art_Project.jpg"

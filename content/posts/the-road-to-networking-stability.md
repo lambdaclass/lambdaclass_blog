@@ -49,13 +49,13 @@ The same PR also lowered `REVALIDATION_CHECK_INTERVAL` from 12 hours to 30 secon
 
 After a Hetzner warning on one of our servers, we improved our grafana metrics to better track outgoing traffic. In steady state we observed **~29k UDP packets/sec**. Geth, by contrast, runs at roughly 1 ping/sec.
 
-![](/images/2026/the-road-to-networking-stability/discv4-traffic-1.png)
+![Grafana chart of ethrex discv4 traffic: periodic spikes up to 617 req/s before the fix, flat near 20 req/s after deploy](/images/2026/the-road-to-networking-stability/discv4-traffic-1.png)
 
 > ***Discv4 incoming/outgoing aggregate.** Pre-deploy regime: spikes climbing to **617 req/s** every ~30s as the revalidation tick fired and every stale contact got a ping at once. Post-deploy at ~18:02: flat at the **16–20 req/s** range, mean **61.6 / 70.8 req/s** over the broader window.*
 
 The same fix landed in discv5, where the underlying issue was even more pronounced because the staleness threshold was set far too low (more on that below):
 
-![](/images/2026/the-road-to-networking-stability/discv5-traffic.png)
+![Grafana chart of ethrex discv5 traffic: sustained 200 to 856 req/s before the fix, dropping to single digits after deploy](/images/2026/the-road-to-networking-stability/discv5-traffic.png)
 
 > ***Discv5 incoming/outgoing aggregate.** Pre-deploy: sustained 200–600 req/s with peaks up to **856 req/s** outgoing. Post-deploy: collapses to single-digit req/s (mean over the window: 87.4 / 110 req/s; last reading: 7.67 / 5 req/s).*
 
@@ -80,7 +80,7 @@ A more general pattern shows up here. The original "ping every neighbour we hear
 
 A clean-DB ethrex node now reaches 22 peers in 3 minutes and 100+ within 15, with the discv4 packet rate sitting flat at the new baseline. The "Cached nodes" curve shows recovery from a restart with a warm peer cache (full table within ~10 minutes); the "Started from scratch" curve is the same node restarted with an empty database, where peer discovery does the full Kademlia walk and still gets there in roughly the same time:
 
-![](/images/2026/the-road-to-networking-stability/peer-discovery.png)
+![Connected peers chart: ethrex reaches about 100 peers quickly with cached nodes and climbs steadily when started from scratch](/images/2026/the-road-to-networking-stability/peer-discovery.png)
 
 ## 2. `GetPooledTransactions`: stop asking a hundred peers for the same hash
 
@@ -112,7 +112,7 @@ Each `NewPooledTransactionHashes` arrival, regardless of whether we'd already se
 
 After we deployed both PRs, the outbound rate decoupled from the announcement rate:
 
-![](/images/2026/the-road-to-networking-stability/getpooledtx-traffic.png)
+![RLPx outgoing rate chart: GetPooledTransactions falls from 2K to 4K req/s to about 158 req/s after the dedup and batching deploy](/images/2026/the-road-to-networking-stability/getpooledtx-traffic.png)
 
 > ***RLPx outgoing rate, per second.** Before the deploy: `GetPooledTransactions` outgoing held at **2K–4K req/s** sustained (mean **4.18K req/s**) for hours, while incoming `NewPooledTransactionHashes` ran at only ~90 req/s. Every announcement got echoed and re-echoed as separate outbound requests. After the deploy at ~04:30: `GetPooledTransactions` collapses to **158 req/s last**, while `NewPooledTransactionHashes` stays unchanged at ~90 req/s. Our outbound request rate now scales with unique transactions, not with how many peers tell us about each one.*
 

@@ -9,6 +9,7 @@ slug = "better-sane-defaults-in-zero-knowledge-proofs-libraries-or-how-to-get-th
 tag = ["Zero-Knowledge Proofs", "Security"]
 
 [extra]
+seo_title = "Sane defaults in ZK libraries or how to get the prover's key"
 math = true
 feature_image = "/images/2025/12/Old_Amsterdam_-_Barend_Cornelis_Koekkoek.png"
 authors = ["LambdaClass"]

@@ -3,7 +3,7 @@ title = "SymJAX: symbolic CPU/GPU/TPU programming"
 date = 2020-09-18
 path = "symjax-symbolic-cpu-gpu-tpu-programming"
 slug = "symjax-symbolic-cpu-gpu-tpu-programming"
-description = "A symbolic programming version of JAX"
+description = "Interview with Randall Balestriero, creator of SymJAX, a symbolic programming library on top of JAX with a Theano-like API and graph canonicalization."
 
 [extra]
 feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.10.16---PM.png"
@@ -15,7 +15,7 @@ tag = ["Machine Learning", "Programming Languages", "Programming"]
 
 #### A symbolic programming version of JAX
 
-![](/images/max/2000/1-U2wpT5qoWqSOwrgYtgLJ3w.png)SymJAX's really cool logo
+![SymJAX logo drawn with colorful isometric cubes](/images/max/2000/1-U2wpT5qoWqSOwrgYtgLJ3w.png)SymJAX's really cool logo
 
 As we try to have a deeper undestanding of the world we live in, we tend to add more and more complex relationships in the models we use to describe it, so we need to borrow a hand from computers to run them.
 

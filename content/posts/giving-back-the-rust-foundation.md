@@ -3,6 +3,7 @@ title = "Giving Back: The Rust Foundation"
 date = 2024-07-31
 path = "giving-back-the-rust-foundation"
 slug = "giving-back-the-rust-foundation"
+description = "Why we contributed 100,000 USD to the Rust Foundation: Rust complements our Erlang and Elixir systems, and our engineers teach it at Argentine universities."
 
 [taxonomies]
 tag = ["Rust"]
@@ -21,4 +22,4 @@ Another slice of our history is that Lambda hails from South America and specifi
 
 In short, we are proud to give back to the community that helped us grow, grateful to the Rust Foundation for channeling contributions, and we hope to continue contributing as our means allow.
 
-![](/images/2025/12/rustlatam-everyone.jpg)
+![Group photo of attendees waving on stage at Rust Latam Montevideo 2019](/images/2025/12/rustlatam-everyone.jpg)

@@ -3,6 +3,7 @@ title = "Optimizing Sumcheck"
 date = 2025-08-28
 path = "optimizing-sumcheck"
 slug = "optimizing-sumcheck"
+description = "A review of sumcheck protocol optimizations by Bagad, Dao, Domb and Thaler that reduce costly extension field multiplications when the summed values are small."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Performance"]

@@ -6,6 +6,7 @@ slug = "benchmarking-and-analyzing-rust-performance-with-criterion-and-iai"
 description = "In this post, we'll talk about our experience doing benchmarks in Rust, what tools we used and why it was important for us."
 
 [extra]
+seo_title = "Benchmarking Rust code performance with Criterion and Iai"
 feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.45.12---AM.png"
 authors = ["LambdaClass"]
 
@@ -59,11 +60,11 @@ The CLI output looks like this:
       1 (10.00%) high mild
     
 
-![](/images/external/slowpoke-slow.gif)Graphic depiction of our results
+![Animated Slowpoke Rodriguez cartoon mouse walking slowly, a joke about the 55 second benchmark result](/images/external/slowpoke-slow.gif)Graphic depiction of our results
 
 Here is what we first saw when we ran `cargo bench`. We have information about the mean time, some other measurements, and the outliers encountered among the runs.
 
-![](/images/external/KTm8I6O.png)[HTML report example of our function](https://htmlpreview.github.io/?https://github.com/lambdaclass/how_to_benchmark_blogpost/blob/main/report/first_report_example.html)
+![Criterion HTML report for the get blocks function: time density plot and per-sample times around 55 seconds](/images/external/KTm8I6O.png)[HTML report example of our function](https://htmlpreview.github.io/?https://github.com/lambdaclass/how_to_benchmark_blogpost/blob/main/report/first_report_example.html)
 
 Here we have an example of the HTML report that we also obtained when we used `cargo bench`. You can find this report on `target/criterion/report/index.html`.
 
@@ -86,7 +87,7 @@ Thankfully Rust has a crate called [`flamegraph`](https://github.com/flamegraph-
 In this flamegraph, you can see all the function calls and how much time consumes in the whole process, including calls from the Rust standard library.  
 FlameGraph in specific looks a little bit like this:
 
-![](/images/external/PvYguTf.png)[Flamegraph of our function](/images/external/first_flamegraph_example.svg)
+![Flamegraph of the function showing call stacks dominated by block deserialization and SNARK proof verification](/images/external/PvYguTf.png)[Flamegraph of our function](/images/external/first_flamegraph_example.svg)
 
 I know, right?
 
@@ -102,7 +103,7 @@ So now we have information about the bottlenecks! We only have to look at the ca
 
 ## Gotta go fast!
 
-![](/images/external/f64ca7d4beb9865d2ed5145d120f0c56.gif)
+![Pixel art Sonic the Hedgehog running fast](/images/external/f64ca7d4beb9865d2ed5145d120f0c56.gif)
 
 Now we have some information to speed up our function. The first thing that we thought of was to integrate [Rayon](https://github.com/rayon-rs/rayon) into this part. Rayon is a Rust library to make sequential computations into parallel. We started with that.
 
@@ -118,7 +119,7 @@ When we do a change the first thing that we want to check is if the time it's be
 
 So here we have the Command-line output with a new line. That **change** line shows us the improvement or regression compared to the last benchmark and we see that is 70% better so we have the happy case. Let's take a look at the new reports.
 
-![](/images/external/4pFWn55.png)[HTML comparison report with our new implementation](https://htmlpreview.github.io/?https://github.com/lambdaclass/how_to_benchmark_blogpost/blob/main/report/comparison_report_example.html)
+![Criterion comparison report: run time dropped from about 55 to 16 seconds after adding Rayon, a 70 percent improvement](/images/external/4pFWn55.png)[HTML comparison report with our new implementation](https://htmlpreview.github.io/?https://github.com/lambdaclass/how_to_benchmark_blogpost/blob/main/report/comparison_report_example.html)
 
 Here we have the new graph. Criterion automatically merged the last two plots and did one with the comparison. It's easy for us to show these new results.
 

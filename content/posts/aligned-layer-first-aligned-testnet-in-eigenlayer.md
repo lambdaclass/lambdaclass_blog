@@ -3,6 +3,7 @@ title = "Aligned Layer: First Aligned Testnet in EigenLayer"
 date = 2024-05-03
 path = "aligned-layer-first-aligned-testnet-in-eigenlayer"
 slug = "aligned-layer-first-aligned-testnet-in-eigenlayer"
+description = "How SNARKs are verified on Ethereum, the trade-offs of proof aggregation, and how Aligned Layer verifies proofs natively outside the EVM, faster and cheaper."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Ethereum"]

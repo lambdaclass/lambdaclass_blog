@@ -3,6 +3,7 @@ title = "ZPrize: eyes on the prize"
 date = 2023-01-23
 path = "eyes-on-the-prize"
 slug = "eyes-on-the-prize"
+description = "How ZPrize entries sped up multiscalar multiplication on GPUs with CUDA: Pippenger's algorithm, the BLS12-377 baseline and each submission's parallel strategy."
 
 [extra]
 math = true
@@ -68,7 +69,7 @@ $$\sum_{j=0}^{\lceil \lambda/s \rceil-1}2^{sj}G_j.$$
 
 In pseudocode (extracted from [this paper](https://eprint.iacr.org/2022/1321.pdf)):
 
-![](/images/external/vXGaugg.png)
+![Pseudocode of Algorithm 1, the Pippenger algorithm, and Algorithm 2, BucketPointsReduction, from the cuZK paper](/images/external/vXGaugg.png)
 
 ### Base algorithm
 
@@ -131,7 +132,7 @@ Finally compute step 3 as in Pippenger.
 
 In pseudocode:
 
-![](/images/external/meWCE2d.png)![](/images/external/TdZi4gO.png)
+![Pseudocode of Algorithm 3 from the cuZK paper, a parallel MSM that stores points in a sparse matrix and multiplies it by a ones vector](/images/external/meWCE2d.png)![Pseudocode of Algorithm 4 from the cuZK paper, pBucketPointsReduction, which splits bucket reduction across threads](/images/external/TdZi4gO.png)
 
 #### Parallelization strategy from the implementation
 

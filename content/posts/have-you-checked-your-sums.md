@@ -3,6 +3,7 @@ title = "Have you checked your sums?"
 date = 2023-10-26
 path = "have-you-checked-your-sums"
 slug = "have-you-checked-your-sums"
+description = "How to encode vectors as multilinear polynomials, and how the sumcheck protocol lets a verifier check a sum of evaluations while the prover does the heavy work."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Math"]

@@ -3,6 +3,7 @@ title = "EVM performance boosts with MLIR"
 date = 2024-06-14
 path = "evm-performance-boosts-with-mlir"
 slug = "evm-performance-boosts-with-mlir"
+description = "How we built EVM-MLIR, compiling EVM opcodes to native code with MLIR: 111 of 149 opcodes in two weeks, with 300% to 600% higher throughput than revm."
 
 [taxonomies]
 tag = ["Ethereum", "Performance", "Programming Languages"]

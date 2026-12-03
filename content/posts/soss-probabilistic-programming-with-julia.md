@@ -3,7 +3,7 @@ title = "Soss: Probabilistic Programming with Julia"
 date = 2020-05-19
 path = "soss-probabilistic-programming-with-julia"
 slug = "soss-probabilistic-programming-with-julia"
-description = "An interview with its creator, Chad Scherrer"
+description = "Interview with Chad Scherrer, creator of Soss, a Julia probabilistic programming library, on models as ASTs and how it compares to PyMC3, Turing and Gen."
 
 [extra]
 feature_image = "/images/2025/12/Screenshot-2025-12-19-at-12.10.27---PM.png"
@@ -17,7 +17,7 @@ tag = ["Julia", "Data Science"]
 
 By: Javier Rodríguez Chatruc and Federico Carrone
 
-![](/images/max/2000/1-m6924vcooeuQEu7FiBOI5A.png)Credit: Chad Scherrer
+![Soss.jl slide: a Bayesian linear regression written as math and as a Soss model, its posterior fit plot and symbolic log-density](/images/max/2000/1-m6924vcooeuQEu7FiBOI5A.png)Credit: Chad Scherrer
 
 Probabilistic programming is at this point an established field both for research and industry applications, but like everything else (especially in the tech industry), it is undergoing constant evolution. This is where [Julia](https://julialang.org/) comes in — designed for high performance in the world of data science, it seems to be the perfect fit for probabilistic programming.
 

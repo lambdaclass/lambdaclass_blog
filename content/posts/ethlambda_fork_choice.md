@@ -6,6 +6,7 @@ slug = "fork-choice-in-lean-consensus"
 description = "This is a follow-up to our posts on ethlambda's architecture. Here we explain the two core consensus mechanisms that ethlambda implements: LMD-GHOST for fork choice and 3SF-mini for finality."
 
 [extra]
+seo_title = "How ethlambda Implements LMD-GHOST Fork Choice"
 feature_image = "/images/2026/ethlamdba_fork_choice/Serment_du_Jeu_de_Paume_-_Jacques-Louis_David.jpg"
 authors = ["LambdaClass"]
 
@@ -311,7 +312,7 @@ ethlambda (as per devnet-3) divides each 4-second slot into 5 intervals of 800ms
 
 ### Data flow summary
 
-![](/images/2026/ethlamdba_fork_choice/Screenshot-2026-03-17-at-2.51.06---PM.png)
+![Fork choice data flow: gossipsub attestations promoted to known, plus LiveChain and justified checkpoint, feed LMD-GHOST to get head and safe target](/images/2026/ethlamdba_fork_choice/Screenshot-2026-03-17-at-2.51.06---PM.png)
 
 ## Design choices vs the Ethereum Beacon Chain
 

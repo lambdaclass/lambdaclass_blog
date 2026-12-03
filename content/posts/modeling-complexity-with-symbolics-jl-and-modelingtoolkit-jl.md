@@ -3,7 +3,7 @@ title = "Modeling complexity with Symbolics.jl and ModelingToolkit.jl"
 date = 2021-03-18
 path = "modeling-complexity-with-symbolics-jl-and-modelingtoolkit-jl"
 slug = "modeling-complexity-with-symbolics-jl-and-modelingtoolkit-jl"
-description = "An interview with Chris Rackauckas"
+description = "Chris Rackauckas explains Symbolics.jl and ModelingToolkit.jl: symbolic computation in Julia, acausal modeling, code generation, and comparisons to Simulink."
 
 [extra]
 feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.40.17---AM.png"
@@ -15,7 +15,7 @@ tag = ["Julia", "Programming", "Programming Languages", "Data Science"]
 
 #### An interview with Chris Rackauckas
 
-![](/images/max/2000/1-sHzrVkhNvHxdiJ2IBmfVPA.png)
+![Logos of ModelingToolkit.jl and Symbolics.jl side by side](/images/max/2000/1-sHzrVkhNvHxdiJ2IBmfVPA.png)
 
 As we often mentioned on Not a Monad Tutorial, the world is complex, and we increasingly understand where our tools fall short when trying to model this complexity.
 

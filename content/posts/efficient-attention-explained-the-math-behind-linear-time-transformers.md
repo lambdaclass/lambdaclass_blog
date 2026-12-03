@@ -3,11 +3,13 @@ title = "Efficient attention explained: the math behind linear-time transformers
 date = 2025-10-13
 path = "efficient-attention-explained-the-math-behind-linear-time-transformers"
 slug = "efficient-attention-explained-the-math-behind-linear-time-transformers"
+description = "How efficient attention by Shen et al. applies softmax to queries and keys separately so attention scales linearly with sequence length, with PyTorch code."
 
 [taxonomies]
 tag = ["Machine Learning", "Math"]
 
 [extra]
+seo_title = "Efficient attention: the math of linear-time transformers"
 math = true
 feature_image = "/images/2025/12/the-astronomer.jpg"
 authors = ["LambdaClass"]

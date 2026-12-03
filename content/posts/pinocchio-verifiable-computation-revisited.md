@@ -3,6 +3,7 @@ title = "Pinocchio: verifiable computation revisited"
 date = 2024-07-31
 path = "pinocchio-verifiable-computation-revisited"
 slug = "pinocchio-verifiable-computation-revisited"
+description = "How Pinocchio turns code into arithmetic circuits, R1CS and QAPs for verifiable computation, with our Lambdaworks implementation and how to add zero knowledge."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Cryptography"]

@@ -3,11 +3,13 @@ title = "Deep dive into Cairo's AIR and the changes we had to do in Lambdaworks 
 date = 2024-01-25
 path = "deep-dive-into-cairos-air-and-the-changes-we-had-to-do-in-lambdaworks-to-be-compatible-with-starknet-stone-prover"
 slug = "deep-dive-into-cairos-air-and-the-changes-we-had-to-do-in-lambdaworks-to-be-compatible-with-starknet-stone-prover"
+description = "How STARK Platinum in Lambdaworks now defines transition constraints, exemptions and zerofiers, and how we implemented the Cairo AIR to match Stone Prover."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs"]
 
 [extra]
+seo_title = "Cairo's AIR and Lambdaworks compatibility with Stone Prover"
 math = true
 feature_image = "/images/2025/12/Bonaparte_ante_la_Esfinge-_por_Jean-Le--on_Ge--ro--me.jpg"
 authors = ["LambdaClass"]

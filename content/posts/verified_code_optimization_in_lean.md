@@ -6,6 +6,7 @@ slug = "verified-code-optimization-in-lean-4"
 description = "Verified Code Optimization in Lean 4: How Equality Saturation Generates Proven-Correct C Code with Truth Research ZK"
 
 [extra]
+seo_title = "Verified Code Optimization in Lean 4 with Truth Research ZK"
 feature_image = "/images/2026/An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby-_1768.jpg"
 authors = ["LambdaClass"]
 math = true

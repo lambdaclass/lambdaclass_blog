@@ -19,7 +19,7 @@ Going back to our endogamic tech world, I interviewed [Jeremy Pierre](http://noi
 
 If you have any more questions please let me know via [lobsters](https://lobste.rs/s/vw8zb2/d_day_invasion_with_mlfe_ml_landing_erlang), [reddit programming](https://www.reddit.com/r/programming/comments/5d2ooi/dday_invasion_with_mlfe_ml_landing_in_the_erlang/) or [hn](https://news.ycombinator.com/item?id=12958099). Au revoir.
 
-![](/images/max/2000/1-VHoeeRQqosE3Woi37aHFeA.jpeg)2016 MLFE
+![Slide listing ML in 1973, Haskell in 1990 and OCaml in 1996, with footnotes for Miranda and Caml](/images/max/2000/1-VHoeeRQqosE3Woi37aHFeA.jpeg)2016 MLFE
 
 **What is MLFE?**
 

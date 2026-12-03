@@ -9,6 +9,7 @@ description = "At LambdaClass we have been working on an Ethereum Lean Consensus
 tag = ["Ethereum", "ethlambda"]
 
 [extra]
+seo_title = "Introducing ethlambda: a Lean Consensus client for Ethereum"
 authors = ["LambdaClass"]
 feature_image = "/images/2026/The_Syndics_Rembrandt.jpg"
 math = false

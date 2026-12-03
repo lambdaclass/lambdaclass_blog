@@ -3,6 +3,7 @@ title = "All you wanted to know about Plonk"
 date = 2023-05-01
 path = "all-you-wanted-to-know-about-plonk"
 slug = "all-you-wanted-to-know-about-plonk"
+description = "A detailed walkthrough of the PLONK proving system: arithmetization with Q and V matrices, custom gates, public inputs, setup, and the prover and verifier."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Cryptography"]

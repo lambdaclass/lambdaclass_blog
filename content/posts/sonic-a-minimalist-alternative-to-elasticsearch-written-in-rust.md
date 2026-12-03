@@ -6,6 +6,7 @@ slug = "sonic-a-minimalist-alternative-to-elasticsearch-written-in-rust"
 description = "Database implementation sits in a nice spot between computer science and software engineering. There are lot of tradeoffs to consider…"
 
 [extra]
+seo_title = "Sonic: a minimalist alternative to Elasticsearch in Rust"
 feature_image = "/images/2025/12/Repin_Comune.jpeg"
 authors = ["LambdaClass"]
 
@@ -13,7 +14,7 @@ authors = ["LambdaClass"]
 tag = ["Distributed Systems", "Rust"]
 +++
 
-![](/images/max/2000/1-ur9rT3EUiunAzys52MePnQ.jpeg)« Sonic » is the mascot of the Sonic project. Valerian drew it to look like a psychedelic hipster hedgehog.
+![Sonic mascot, a hand-drawn hedgehog, over a psychedelic neon tunnel background](/images/max/2000/1-ur9rT3EUiunAzys52MePnQ.jpeg)« Sonic » is the mascot of the Sonic project. Valerian drew it to look like a psychedelic hipster hedgehog.
 
 Database implementation sits in a nice spot between computer science and software engineering. There are lot of tradeoffs to consider. That is why nowadays we have a plethora of databases, each of them useful in a particular scenario. In the projects we work on at [LambdaClass](https://lambdaclass.com/) we always end up using the following: Redis, Elasticsearch, PostgreSQL, Kafka and Riak or Cassandra. It is difficult to keep up with the number of databases that are needed and it is even more difficult to learn about their internals.
 

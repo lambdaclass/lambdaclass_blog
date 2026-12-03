@@ -3,6 +3,7 @@ title = "Symmetric encryption"
 date = 2023-01-17
 path = "symmetric-encryption"
 slug = "symmetric-encryption"
+description = "An introduction to symmetric encryption: formal definitions, information versus computational security, XOR, stream and block ciphers, AES and ChaCha20."
 
 [extra]
 feature_image = "/images/2025/12/Sandys-_Frederick_-_Morgan_le_Fay.jpeg"

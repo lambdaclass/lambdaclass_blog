@@ -3,6 +3,7 @@ title = "Proof aggregation techniques"
 date = 2024-03-25
 path = "proof-aggregation-techniques"
 slug = "proof-aggregation-techniques"
+description = "Ways to aggregate SNARK and STARK proofs so size and verification time stop growing linearly: recursion, cycles of curves, folding, SNARKPack, continuations."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs"]

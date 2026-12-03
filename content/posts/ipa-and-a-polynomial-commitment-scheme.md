@@ -3,11 +3,13 @@ title = "Inner Product Argument (IPA) and a Polynomial Commitment Scheme"
 date = 2023-08-25
 path = "ipa-and-a-polynomial-commitment-scheme"
 slug = "ipa-and-a-polynomial-commitment-scheme"
+description = "The inner product argument from Bulletproofs explained step by step, with setup, commit and open phases, and how Halo2 uses it as a polynomial commitment."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Cryptography"]
 
 [extra]
+seo_title = "Inner Product Argument (IPA) as a polynomial commitment"
 math = true
 feature_image = "/images/2025/12/Robert_Arch_of_Titus.jpg"
 authors = ["LambdaClass"]

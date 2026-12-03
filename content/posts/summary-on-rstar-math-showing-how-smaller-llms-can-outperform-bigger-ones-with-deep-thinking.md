@@ -3,11 +3,13 @@ title = "Summary on rStar-Math: showing how smaller LLMs can outperform bigger o
 date = 2025-01-28
 path = "summary-on-rstar-math-showing-how-smaller-llms-can-outperform-bigger-ones-with-deep-thinking"
 slug = "summary-on-rstar-math-showing-how-smaller-llms-can-outperform-bigger-ones-with-deep-thinking"
+description = "A summary of rStar-Math, which uses Monte Carlo tree search, a process preference model and self-evolution to lift a 7B model from 58.8% to 90% on MATH."
 
 [taxonomies]
 tag = ["Machine Learning"]
 
 [extra]
+seo_title = "Summary of rStar-Math: smaller LLMs outperform bigger ones"
 math = true
 feature_image = "/images/2025/12/Saint_Jerome_Writing-Caravaggio_-1605-6-.jpg"
 authors = ["LambdaClass"]

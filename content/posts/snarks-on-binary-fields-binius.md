@@ -3,6 +3,7 @@ title = "SNARKs on binary fields: Binius - Part 1"
 date = 2023-12-01
 path = "snarks-on-binary-fields-binius"
 slug = "snarks-on-binary-fields-binius"
+description = "Part 1 on Binius, a SNARK over binary fields: building binary fields with extension towers, the coding theory involved and the brakedown commitment scheme."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Math"]

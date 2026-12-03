@@ -6,6 +6,7 @@ slug = "fully-homomorphic-encryption-zero-knowledge-proofs-and-multiparty-comput
 description = "ZKP can provide integrity of computations, FHE allows data sharing and calculation without compromising it and MPC gives the power to delegate expensive computations to other parties. In this post, we explain the basic ideas behind these primitives."
 
 [extra]
+seo_title = "Homomorphic encryption, ZK proofs and multiparty computation"
 feature_image = "/images/2025/12/Akropolis_by_Leo_von_Klenze.jpg"
 authors = ["LambdaClass"]
 

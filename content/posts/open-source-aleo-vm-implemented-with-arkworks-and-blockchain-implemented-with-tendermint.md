@@ -3,8 +3,10 @@ title = "A walkthrough on the open source Aleo VM implemented with Arkworks and 
 date = 2023-02-03
 path = "open-source-aleo-vm-implemented-with-arkworks-and-blockchain-implemented-with-tendermint"
 slug = "open-source-aleo-vm-implemented-with-arkworks-and-blockchain-implemented-with-tendermint"
+description = "How we built an alternative Aleo implementation: a Tendermint consensus layer with staking, an Arkworks zero-knowledge VM, and a records integration layer."
 
 [extra]
+seo_title = "Open source Aleo VM with Arkworks and Tendermint blockchain"
 feature_image = "/images/2025/12/Ani--bal_vencedor_que_por_primera_vez_mira_Italia_desde_los_Alpes_-_Francisco_Goya.jpg"
 authors = ["LambdaClass"]
 
@@ -41,7 +43,7 @@ You can see the code for this implementation [here](https://github.com/AleoHQ/al
 
 ### Design considerations
 
-![](/images/external/architecture.png)
+![Architecture diagram: CLI clients send transactions to nodes running Tendermint Core and an ABCI application, backed by SnarkVM or LambdaVM](/images/external/architecture.png)
 
 Considering the VM implementation and the requirements from the blockchain, we had to make several design decisions on the consensus layer. Here's a general overview of how Tendermint Core was implemented:
 

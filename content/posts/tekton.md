@@ -6,6 +6,7 @@ slug = "tekton-deploying-ai-agents-at-scale"
 description = "AI is now good enough to tackle most software but it is not yet perfect. The challenge is to leverage AI to increase our productivity without sacrificing quality or safety; keeping humans in the loop, increasing visibility, reducing friction and adding guardrails."
 
 [extra]
+seo_title = "Tekton: deploying AI agents at scale"
 feature_image = "/images/2026/tekton/Vela--zquez_-_La_Fragua_de_Vulcano_-Museo_del_Prado-_1630-.jpg"
 authors = ["LambdaClass"]
 
@@ -30,13 +31,13 @@ With this, anyone can go from a new idea, to an agent working on it in an isolat
 
 The screenshot below shows the "Tasks" tab on our dashboard. A list of different tasks from users is shown; each one is its own instance where users sent prompts and then iterated on a feature.
 
-![](/images/2026/tekton/upload_7c55981ba95bc22d9dce6ab24e73a514.png)
+![Tekton dashboard Tasks tab listing agent tasks as cards with prompt, repo, branch, preview link, cost and status](/images/2026/tekton/upload_7c55981ba95bc22d9dce6ab24e73a514.png)
 
 The links shown on each card points to a VM where it's deployed, so anyone can quickly read the prompt, then see it in action immediately. As can be seen on the left, the dashboard has an RBAC model with roles and permissions; users have different permissions and may only see specific repos, have read-only access (i.e. can see tasks but not interact with the agent), etc. We also track the agent cost for each user and show it for admins to make sure we don't go overboard. We use OpenRouter to support different models out of the box, and users can select it from their settings tab.
 
 When clicking on a task you go to their detail page, seen below.
 
-![](/images/2026/tekton/upload_676224d9c49dd7372e3efecfdfc467df.png)
+![Tekton task detail page on the Info tab, showing the prompt, task ID, creator, timestamps and Conversation, Logs, Diff and Preview tabs](/images/2026/tekton/upload_676224d9c49dd7372e3efecfdfc467df.png)
 
 Here users can check:
 
@@ -52,7 +53,7 @@ When the feature is done, a PR can be created from the dashboard itself. We plan
 
 Tekton's architecture can be seen in the following diagram:
 
-![](/images/2026/tekton/upload_c00d60ef33d99fa79f4f8fefc3f77ce4.png)
+![Tekton architecture: user prompts the dashboard, which spins up a coding agent VM on a NixOS server that deploys a feature VM routed by Caddy](/images/2026/tekton/upload_c00d60ef33d99fa79f4f8fefc3f77ce4.png)
 
 Our Bare metal server runs NixOS, and uses [nspawn containers](https://nixcademy.com/posts/nixos-nspawn/) (we may switch to     a nixos microvms setup in the future, but this is enough for our current usecase) to create lightweight VMs both for coding agents and for deploying anything users do. Users communicate with the dashboard, a React frontend with a Rust (Axum) backend which then manages the creation, destruction and communication with the VMs (both for coding and for deploying features).
 

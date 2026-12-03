@@ -26,7 +26,7 @@ A slot in LMD-GHOST has two phases: a **Propose** phase at the start of the slot
 
 This lack of coordination gives way to **balancing attacks**. In them, an attacker delivers conflicting votes to different honest validators, splitting them fifty-fifty across two competing forks. Since each half of validators see half the network voting for their chain, they never switch, stalling consensus. By delivering more conflicting votes in the following slots, the attacker can keep this split live indefinitely.
 
-![](/images/2026/goldfish-the-forgetful-fork-choice/image.png)
+![Two competing forks of three blocks each branching from genesis, as in a balancing attack that splits honest votes](/images/2026/goldfish-the-forgetful-fork-choice/image.png)
 
 *An attacker balances vote weight in two chains, maximizing uncertainty in fork-choice*
 

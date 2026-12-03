@@ -3,6 +3,7 @@ title = "What is property-based testing?  Two examples in Rust"
 date = 2023-02-03
 path = "what-is-property-based-testing"
 slug = "what-is-property-based-testing"
+description = "What property-based testing is and how we used Rust's proptest in two open source projects, the cairo-rs Cairo VM and a Patricia Merkle Tree implementation."
 
 [extra]
 feature_image = "/images/2025/12/Francisco_de_Zurbara--n_053.jpg"

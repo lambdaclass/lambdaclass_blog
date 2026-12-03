@@ -16,7 +16,7 @@ math = false
 
 *Recap of our days in New York working with Nous Research, and what we saw at NousCon.*
 
-![](/images/2026/lambdaclass-at-nouscon-2026-hermes-agent-goes-mobile/data-src-image-9378e9a0-22f4-45a4-87c4-1c483e2765a8.png)
+![Blue neon sign reading NOUS with a line drawing of a woman's face, at NousCon 2026](/images/2026/lambdaclass-at-nouscon-2026-hermes-agent-goes-mobile/data-src-image-9378e9a0-22f4-45a4-87c4-1c483e2765a8.png)
 
 *The Nous neon sign at NousCon 2026.*
 
@@ -32,7 +32,7 @@ We arrived in New York a few days before NousCon to work side by side with the r
 
 Most of our time went into the hosted services behind Hermes Agent, mainly [<u>Hermes Cloud</u>](https://portal.nousresearch.com/cloud), which lets users run their agent on infrastructure managed by Nous. We also worked on features for the [<u>Nous Portal</u>](https://portal.nousresearch.com/), where users manage their subscriptions, create teams, access models and manage their cloud agents.
 
-![](/images/2026/lambdaclass-at-nouscon-2026-hermes-agent-goes-mobile/IMG_0565.jpg)
+![Group photo of eight people, several in Nous Research sweatshirts, at NousCon 2026](/images/2026/lambdaclass-at-nouscon-2026-hermes-agent-goes-mobile/IMG_0565.jpg)
 
 *The team at NousCon 2026.*
 

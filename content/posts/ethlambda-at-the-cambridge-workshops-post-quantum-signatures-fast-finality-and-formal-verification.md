@@ -9,6 +9,7 @@ description = "From October 10 to 15, the Ethereum Foundation brought more than 
 tag = ["Ethereum", "ethlambda", "Post-Quantum"]
 
 [extra]
+seo_title = "ethlambda at Cambridge: post-quantum signatures and finality"
 authors = ["LambdaClass"]
 feature_image = "/images/2026/ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finality-and-formal-verification/feature_image--12-.png"
 math = false
@@ -20,7 +21,7 @@ We were invited to share our experience with post-quantum signatures in leanCons
 
 ## Running devnets with post-quantum signatures
 
-![](/images/2026/ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finality-and-formal-verification/image--11-.png)
+![Speaker at a lectern presenting our experience running leanConsensus devnets with post-quantum signatures](/images/2026/ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finality-and-formal-verification/image--11-.png)
 
 We've spent months running leanConsensus devnets with post-quantum signatures, and we brought that experience to the workshop. We explained how we scaled from 32 to 4,096 validators, discussed the architectural changes we tried along the way, and outlined directions worth exploring next. We also gave a joint presentation with the Lantern client team on the post-quantum transition from the perspective of leanConsensus client developers.
 
@@ -52,4 +53,4 @@ We're doubling down on beacon chain support and have started work on experimenta
 
 It was a packed week of talks, workshops, and conversations, and we're already looking forward to next year's edition. Thanks to the organizers for putting the workshops together and to everyone who presented.
 
-![](/images/2026/ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finality-and-formal-verification/121ba743-8809-42e8-bf49-19c0c52981a1--1-.jpg)
+![Group photo of six people on the lawn of a Cambridge college during the workshop week](/images/2026/ethlambda-at-the-cambridge-workshops-post-quantum-signatures-fast-finality-and-formal-verification/121ba743-8809-42e8-bf49-19c0c52981a1--1-.jpg)

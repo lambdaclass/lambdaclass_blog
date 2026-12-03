@@ -3,8 +3,10 @@ title = "Erlang and distributed systems expert gives his views on BEAM languages
 date = 2015-08-08
 path = "eric-merritt-erlang-and-distributed-systems-expert-gives-his-views-on-beam-languages-hindley"
 slug = "eric-merritt-erlang-and-distributed-systems-expert-gives-his-views-on-beam-languages-hindley"
+description = "Interview with Eric Merritt, author of Erlang and OTP in Action and creator of Joxa, on the BEAM VM, LFE, Elixir, laziness and Hindley–Milner type systems."
 
 [extra]
+seo_title = "Eric Merritt on BEAM languages and Hindley–Milner types"
 feature_image = "/images/2025/12/Le_Jugement_de_Salomon_-_1649_-_Nicolas_Poussin_-_Louvre_-_INV_7277_-_MR_2316.jpg"
 authors = ["LambdaClass"]
 
@@ -12,19 +14,19 @@ authors = ["LambdaClass"]
 tag = ["Erlang", "Programming", "Functional Programming"]
 +++
 
-![](/images/max/2000/1-Bvd7l2Q-OmEhkVC2qcclJA.png)
+![Orange illustration of two men on corded phones: Hello Mike. Hello Joe. System working? Seems to be, from the Erlang movie](/images/max/2000/1-Bvd7l2Q-OmEhkVC2qcclJA.png)
 
 ### Eric Merritt, Erlang and distributed systems expert, gives his views on BEAM languages, Hindley–Milner type systems and new technologies
 
 In this case, [This is not a Monad tutorial](https://medium.com/this-is-not-a-monad-tutorial) interviewed [Eric Merritt](https://twitter.com/ericbmerritt), author of [Erlang and OTP in Action](http://www.manning.com/logan/), [Joxa](http://joxa.org/) (a small semantically clean, functional lisp running on the Erlang VM), [relx](https://github.com/erlware/relx) (best release creation tool in Erlang).
 
-![](/images/max/2000/1-XCrgX6wctMhx0GLjNQS9nw.jpeg)
+![Portrait of Eric Merritt in sunglasses on a beach](/images/max/2000/1-XCrgX6wctMhx0GLjNQS9nw.jpeg)
 
 In the following weeks we will be talking with Robert Virding — Erlang co-inventor and [Lisp Flavored Erlang](http://lfe.io/) creator — , [Brian McKenna](https://github.com/puffnfresh) —[Roy](https://github.com/puffnfresh/roy) language creator— and with [MirageOS unikernel](https://mirage.io/) dev team. Stay tuned!
 
 **In the Functional Geekery podcast you stated that the Erlang VM (BEAM) is brilliant. What did it get right that other VMs did not?**
 
-[ Functional Geekery Episode 20 - Eric B. MerrittIn this episode I talk with Eric Merritt. We talk about his background in Erlang, static typing and using OCaml, as…www.functionalgeekery.com![](/images/external/medium-ssE1kmVx69o3l2qd.jpg)](http://www.functionalgeekery.com/episode-20-eric-b-merritt/)
+[ Functional Geekery Episode 20 - Eric B. MerrittIn this episode I talk with Eric Merritt. We talk about his background in Erlang, static typing and using OCaml, as…www.functionalgeekery.com![Functional Geekery podcast logo, a lambda wearing glasses](/images/external/medium-ssE1kmVx69o3l2qd.jpg)](http://www.functionalgeekery.com/episode-20-eric-b-merritt/)
 
 BEAM is the only reasonably popular VM that took the language model, in this case Actors, and leveraged that model to make the platform itself more efficient. I find that brilliant. The two major examples of that approach in BEAM are how the Garbage Collector works with the runtime and how IO works.
 
@@ -64,7 +66,7 @@ I love lazyness in concept. I think the idea that computation only occurs when i
 
 **Why do you like Hindley–Milner type system? [the type system used in the ML family (Standard ML, Caml, OCaml, F#) and Haskell]**
 
-![](/images/max/2000/1-TKFIhHLhfGTz5uMBn6NfkQ.png) Image stolen from [http://learnyousomeerlang.com/](http://learnyousomeerlang.com/)
+![Cartoon cardboard sign reading Will dance for types, from Learn You Some Erlang](/images/max/2000/1-TKFIhHLhfGTz5uMBn6NfkQ.png) Image stolen from [http://learnyousomeerlang.com/](http://learnyousomeerlang.com/)
 
 Essentially, it’s because I am lazy. Much like resource management, contract management is a slow, manual painful process. By contract management, I mean verifying that the form of data a function recieves is the form of data that it expects. A Hindley-Milner style type system allows me to offload that tedious work to the compiler. Computers are essentially better at that kind of tedious work than humans.
 

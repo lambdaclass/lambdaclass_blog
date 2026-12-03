@@ -3,11 +3,13 @@ title = "LogUp lookup argument and its implementation using Lambdaworks for cont
 date = 2024-12-27
 path = "logup-lookup-argument-and-its-implementation-using-lambdaworks-for-continuous-read-only-memory"
 slug = "logup-lookup-argument-and-its-implementation-using-lambdaworks-for-continuous-read-only-memory"
+description = "How the LogUp lookup argument works with univariate polynomials and how we implemented it in Lambdaworks for a continuous read-only memory example."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs"]
 
 [extra]
+seo_title = "LogUp lookup argument in Lambdaworks for read-only memory"
 math = true
 feature_image = "/images/2025/12/Carl_Blechen_007.jpg"
 authors = ["LambdaClass"]

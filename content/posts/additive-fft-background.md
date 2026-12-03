@@ -3,6 +3,7 @@ title = "Additive FFT: background"
 date = 2025-06-17
 path = "additive-fft-background"
 slug = "additive-fft-background"
+description = "The math behind the additive FFT: Cantor's algorithm, linearized polynomials and binary field towers, and how it evaluates and interpolates for Binius."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Math"]

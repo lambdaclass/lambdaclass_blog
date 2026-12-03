@@ -3,6 +3,7 @@ title = "Lambdaworks Design and Usage: Part 1 - Finite Fields"
 date = 2024-01-02
 path = "lambdaworks-design-and-usage-part-1-finite-fields"
 slug = "lambdaworks-design-and-usage-part-1-finite-fields"
+description = "First part of a series on how lambdaworks is built: an overview of its math, crypto and prover modules, then the design and usage of its finite field elements."
 
 [taxonomies]
 tag = ["Cryptography", "Math", "Rust"]

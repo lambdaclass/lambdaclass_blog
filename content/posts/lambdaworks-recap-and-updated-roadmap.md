@@ -3,6 +3,7 @@ title = "lambdaworks - recap and updated roadmap"
 date = 2024-09-24
 path = "lambdaworks-recap-and-updated-roadmap"
 slug = "lambdaworks-recap-and-updated-roadmap"
+description = "A recap of lambdaworks, our cryptography library for ZK proofs, after 493 merged pull requests and 14 releases, and a roadmap with Binius and Circle STARKs."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Cryptography"]

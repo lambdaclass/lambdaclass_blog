@@ -6,6 +6,7 @@ path = "weird-ways-to-multiply-really-fast-with-karatsuba-toom-cook-and-fourier"
 slug = "weird-ways-to-multiply-really-fast-with-karatsuba-toom-cook-and-fourier"
 
 [extra]
+seo_title = "Weird ways to multiply fast: Karatsuba, Toom–Cook, Fourier"
 math = true
 feature_image = "/images/2025/12/Edwin_Austin_Abbey_-1852-1911--y.jpg"
 authors = ["LambdaClass"]

@@ -3,11 +3,13 @@ title = "Exciting times at the intersection of Compilers and Applied Cryptograph
 date = 2023-05-03
 path = "cairo-and-mlir"
 slug = "cairo-and-mlir"
+description = "An introduction to LLVM, MLIR and Cairo's Sierra intermediate representation, and how we compile Sierra programs to MLIR from Rust to run Cairo code faster."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Programming Languages"]
 
 [extra]
+seo_title = "Compilers and applied cryptography: Cairo and MLIR"
 feature_image = "/images/2025/12/The-mysterious-wedding-in-Pistoia--1894-.jpg"
 authors = ["LambdaClass"]
 +++
@@ -28,7 +30,7 @@ If you're familiar with one of these topics, bear with us; I promise it's worth 
 Put on your seatbelts.  
 3, 2, 1...
 
-![](/images/external/BDuDQ6c.jpg)
+![Cowboy Bebop Let's Jam poster with the Swordfish ship and the crew, setting up the post's jazz fusion theme](/images/external/BDuDQ6c.jpg)
 
 ## Intro beat
 
@@ -84,7 +86,7 @@ After twenty years of expanding hardware targets and changing problem spaces, LL
 
 ## What (is MLIR?)
 
-![](/images/external/KKNOAlx.jpg)
+![MLIR logo: a white M inside a dark blue hexagon with light blue accents](/images/external/KKNOAlx.jpg)
 
 Out of this came [MLIR](https://mlir.llvm.org/) (Multi-Level Intermediate Representation), a project started by Chris Lattner et al. to build a common infrastructure to support all these different subsystems and to learn from the mistakes made and lessons learned in the development of LLVM.
 
@@ -150,7 +152,7 @@ As [Lei Zhang](https://www.lei.chat/posts/compilers-and-irs-llvm-ir-spirv-and-ml
 
 The UNIX way!
 
-![](/images/external/HNaqpaU.jpg)
+![Diagram of an MLIR flow: source language to a domain-specific dialect, through other dialects, to a backend dialect and LLVM](/images/external/HNaqpaU.jpg)
 
 Other benefits include:
 
@@ -668,7 +670,7 @@ We would like to salute and thank the team and community behind LLVM and MLIR, a
 Foundational technologies are rare, difficult to develop, and require great insight and vision to come to terms with.  
 These stones feel like the base on which great things will rest.
 
-![](/images/external/iT9Qv1X.jpg)
+![Yo Dawg meme: I heard you like compilers, so I put a compiler in your compiler so you can compile while you compile](/images/external/iT9Qv1X.jpg)
 
 ## References and Resources
 

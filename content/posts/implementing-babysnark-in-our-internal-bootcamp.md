@@ -3,11 +3,13 @@ title = "Implementing BabySNARK in lambdaworks in our internal bootcamp"
 date = 2024-02-28
 path = "implementing-babysnark-in-our-internal-bootcamp"
 slug = "implementing-babysnark-in-our-internal-bootcamp"
+description = "How BabySNARK works and how we built it in lambdaworks during our internal bootcamp: square span programs, KZG commitments, setup, proving and verification."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Cryptography"]
 
 [extra]
+seo_title = "Implementing BabySNARK in lambdaworks in our bootcamp"
 math = true
 feature_image = "/images/2025/12/Scheffer_henry_joan_arc.jpeg"
 authors = ["LambdaClass"]

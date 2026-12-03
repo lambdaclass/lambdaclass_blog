@@ -3,6 +3,7 @@ title = "Lambda Crypto Doctrine"
 date = 2023-08-23
 path = "lambda-crypto-doctrine"
 slug = "lambda-crypto-doctrine"
+description = "Our crypto doctrine: where crypto has product market fit, in developing countries and internet native communities, and why we build in the open."
 
 [taxonomies]
 tag = ["Ethereum", "Finance"]
@@ -12,7 +13,7 @@ feature_image = "/images/2025/12/Allegory-on-the-Abdication-of-Emperor-Charles-v
 authors = ["LambdaClass"]
 +++
 
-![](/images/2023/08/image-1.png)
+![Bell curve meme where both low and high IQ ends say crypto is useful and fun while the middle insists crypto lacks product market fit](/images/2023/08/image-1.png)
 
 We believe crypto has been incredibly successful at providing a trustless financial layer for the 21st century. In particular it has found product market fit in two main areas:
 

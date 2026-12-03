@@ -3,11 +3,13 @@ title = "Speeding up sumcheck for Ethereum's Lean zkVM: an in-depth walkthrough 
 date = 2025-11-28
 path = "speeding-up-sumcheck-an-in-depth-walkthrough-of-our-implementation"
 slug = "speeding-up-sumcheck-an-in-depth-walkthrough-of-our-implementation"
+description = "How we implemented the BDDT sumcheck optimizations in whir-p3 for Lean Ethereum: small value and eq-poly optimizations that delay extension field arithmetic."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Ethereum", "Performance"]
 
 [extra]
+seo_title = "Speeding up sumcheck for Ethereum's Lean zkVM"
 math = true
 feature_image = "/images/2025/12/The-age-of-augustus---Jeon-Leon-Gerome.jpg"
 authors = ["LambdaClass"]

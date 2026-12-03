@@ -3,6 +3,7 @@ title = "CUDA've been faster: learning CUDA from scratch"
 date = 2023-01-23
 path = "cuda-from-scratch"
 slug = "cuda-from-scratch"
+description = "Learn CUDA from scratch: threads, warps, blocks and grids, the GPU memory hierarchy, array addition with strides, host-device concurrency, streams and events."
 
 [extra]
 feature_image = "/images/2025/12/Antoine_Caron_-_Augustus_and_the_Sibyl_-_WGA4276.jpg"
@@ -36,7 +37,7 @@ Depending on our algorithms, warps can be ignored, or be used to further optimiz
 
 At the moment of this post, each warp has 32 threads, and each block has 1024 threads or 32 warps.
 
-![](/images/external/1dc0TeK.png)
+![Diagram of CUDA logical units: threads grouped into 32-thread warps, warps into thread blocks, and blocks into a grid](/images/external/1dc0TeK.png)
 
 #### Physical processing units and memory
 
@@ -56,7 +57,7 @@ Finally, we have **Global Memory**. This memory is the one we see in the specifi
 
 As tends to happen with hardware, operations become more expensive as we move to larger memories.
 
-![ ](/images/external/gr4u7ru.png)  
+![GPU memory hierarchy on an A100: per-SM registers and L1 or shared memory, a shared L2 cache, and global DRAM](/images/external/gr4u7ru.png)  
 _image from[Cuda Refresher - Nvidia blog](https://developer.nvidia.com/blog/cuda-refresher-cuda-programming-model/)_
 
 *_Nvidia has also released a new kind of cores, called Tensor Cores, for their Tensor Cores GPUs. These cores can run a small matrix multiplication of floating points in mixed precision as a native operation to further optimize machine learning algorithms_

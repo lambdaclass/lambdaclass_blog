@@ -3,6 +3,7 @@ title = "Multiscalar Multiplication: Strategies and Challenges"
 date = 2023-01-09
 path = "multiscalar-multiplication-strategies-and-challenges"
 slug = "multiscalar-multiplication-strategies-and-challenges"
+description = "How multiscalar multiplication works in zk-SNARK provers like Aleo's: elliptic curve operations, the bucketing method, the BLS12-377 curve and FFT tricks."
 
 [extra]
 math = true

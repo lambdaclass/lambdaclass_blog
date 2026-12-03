@@ -3,6 +3,7 @@ title = "Math Survival Kit for Developers"
 date = 2022-08-19
 path = "math-survival-kit-for-developers"
 slug = "math-survival-kit-for-developers"
+description = "The math developers need for cryptography: groups, rings and fields, modular arithmetic, the theorems behind RSA, and the discrete logarithm problem."
 
 [extra]
 math = true

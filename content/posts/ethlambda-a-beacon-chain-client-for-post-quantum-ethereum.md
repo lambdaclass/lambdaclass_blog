@@ -28,7 +28,7 @@ ethlambda started life as a client for Lean Ethereum, where we spent our time on
 
 We run ethlambda nodes on mainnet and use it for staking on the Hoodi and Sepolia testnets. On Sepolia, our[ validators recently completed the Glamsterdam hard fork transition while running ethlambda](https://x.com/ethlambda_lean/status/2107484613103043027). The transition went smoothly, without a single issue.
 
-![](/images/2026/ethlambda-a-beacon-chain-client-for-post-quantum-ethereum/Screenshot-2026-10-30-at-10.58.34.png)
+![Post by ethlambda announcing a successful Glamsterdam fork transition on Sepolia, with node logs and a Dora explorer view of epochs](/images/2026/ethlambda-a-beacon-chain-client-for-post-quantum-ethereum/Screenshot-2026-10-30-at-10.58.34.png)
 
 A fork transition is one of the most demanding moments in a client’s life. Every node must switch to the new rules at the same slot, and any divergence immediately becomes apparent through missed duties or a split view of the chain. Successfully navigating a transition with live validators is a test that no unit test suite can replace, and it is a big part of why we are comfortable calling ethlambda production-ready.
 
@@ -44,7 +44,7 @@ ethrex gave us the other half: years of experience writing a lean, fast Ethereum
 
 Today, ethlambda performs on par with other beacon chain clients, processing blocks in under 300 ms on our servers. This is only our starting point. With ethrex, we took a working client and continued profiling and optimizing it, release after release. We intend to do the same here: identify the limits of each component, measure them, and push them further.
 
-![](/images/2026/ethlambda-a-beacon-chain-client-for-post-quantum-ethereum/Screenshot-2026-10-30-at-11.32.36.png)
+![Grafana dashboard of ethlambda block import timings: end-to-end latency percentiles, mailbox queue wait and import cost breakdown](/images/2026/ethlambda-a-beacon-chain-client-for-post-quantum-ethereum/Screenshot-2026-10-30-at-11.32.36.png)
 
 We will publish benchmarks and comparisons as this work progresses.
 

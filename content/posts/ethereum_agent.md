@@ -9,6 +9,7 @@ description = "To address the architectural gaps in existing Ethereum libraries 
 tag = ["Ethereum", "Machine Learning"]
 
 [extra]
+seo_title = "Ethereum Agent: a typescript SDK for autonomous AI agents"
 authors = ["LambdaClass"]
 feature_image = "/images/2026/Napoleon_at_the_Battle_of_Rivoli.jpg"
 math = false

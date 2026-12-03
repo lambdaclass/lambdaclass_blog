@@ -3,9 +3,10 @@ title = "Stumpy: unleashing the power of the matrix profile for time series anal
 date = 2020-11-02
 path = "stumpy-unleashing-the-power-of-the-matrix-profile-for-time-series-analysis"
 slug = "stumpy-unleashing-the-power-of-the-matrix-profile-for-time-series-analysis"
-description = "An interview with Stumpy creator Sean Law"
+description = "Interview with Sean Law, creator of the STUMPY Python library, on matrix profiles, motif and anomaly discovery, semantic segmentation, Dask, Numba and GPUs."
 
 [extra]
+seo_title = "Stumpy: the matrix profile for time series analysis"
 feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.52.03---AM.png"
 authors = ["LambdaClass"]
 
@@ -15,7 +16,7 @@ tag = ["Data Science", "Programming Languages"]
 
 #### An interview with Stumpy creator Sean Law
 
-![](/images/max/2000/1-4Y5wJGqZM2AxKb7fmT9-og.png)Source: [Stumpy documentation](https://stumpy.readthedocs.io/en/latest/Tutorial_Time_Series_Chains.html)
+![Yearly time series from 2004 to 2014 with an evolving time series chain highlighted in color, from the STUMPY documentation](/images/max/2000/1-4Y5wJGqZM2AxKb7fmT9-og.png)Source: [Stumpy documentation](https://stumpy.readthedocs.io/en/latest/Tutorial_Time_Series_Chains.html)
 
 In the mid-20th century, the Information Age started. Every day an astonishing amount of data is created and analyzing it in an efficient way requires computational tools that combine novel and clever approaches that benefit from cutting edge technology.
 
@@ -25,7 +26,7 @@ Stumpy is a library for analyzing time series, that tries to address the problem
 
 * * *
 
-![](/images/max/2000/1-NWV2vLKBciK49BAVfzvN4Q.png)
+![STUMPY logo](/images/max/2000/1-NWV2vLKBciK49BAVfzvN4Q.png)
 
 #### What is STUMPY? What are the goals of the project?
 
@@ -69,7 +70,7 @@ In the context of time series, “semantic segmentation” is “the division of
 
 In general, sampling rate is quite important but it is often independent of the analysis method. If you have a conserved pattern that spans a full minute (i.e., it is a unique shape that is captured within 60 data points spaced one second apart) but you only collect a single aggregate data point once every hour, then it is impossible for any method to discover this pattern. Conversely, if you collect a data point once every microsecond then you might run out of storage space or lack the ability to analyze this large data set after 5 years. Unfortunately, in either case, having the best algorithms and the fastest hardware will not help you fix poor sampling. Or, as they say, “garbage in, garbage out”.
 
-![](/images/max/2000/1--71VCPSQe2aIyw49RucHCQ.png)Source: [Stumpy documentation](https://stumpy.readthedocs.io/en/latest/Tutorial_Time_Series_Chains.html)
+![Arc diagram linking values in a sequence with left and right nearest neighbors, illustrating time series chains](/images/max/2000/1--71VCPSQe2aIyw49RucHCQ.png)Source: [Stumpy documentation](https://stumpy.readthedocs.io/en/latest/Tutorial_Time_Series_Chains.html)
 
 #### STUMPED is the distributed version of STUMP and it is implemented using Dask. Why have you chosen Dask over other solutions to implement STUMPED?
 

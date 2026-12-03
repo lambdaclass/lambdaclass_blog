@@ -3,11 +3,13 @@ title = "Beyond Single-Core: Enhancing VM Efficiency in Parallel Environments"
 date = 2024-03-22
 path = "beyond-single-core-enhancing-vm-efficiency-in-parallel-environments"
 slug = "beyond-single-core-enhancing-vm-efficiency-in-parallel-environments"
+description = "How we traced a multicore scaling regression in the Cairo VM to cache misses and fixed it with a cache-friendly MemoryCell, with benchmarks on x86 and ARM."
 
 [taxonomies]
 tag = ["Performance", "Zero-Knowledge Proofs"]
 
 [extra]
+seo_title = "Beyond Single-Core: VM Efficiency in Parallel Environments"
 feature_image = "/images/2025/12/Entre--e_de_HENRI_IV_dans_Paris_le_22_mars_1594.jpg"
 authors = ["LambdaClass"]
 +++

@@ -3,6 +3,7 @@ title = "Happy birthday, lambdaworks!"
 date = 2024-01-30
 path = "happy-birthday-lambdaworks"
 slug = "happy-birthday-lambdaworks"
+description = "A year of lambdaworks, our Rust library for proof systems: 464 merged PRs and 60 contributors, its fields, crypto and prover crates, and the roadmap ahead."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Cryptography"]

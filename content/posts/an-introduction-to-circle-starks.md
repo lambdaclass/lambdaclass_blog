@@ -3,6 +3,7 @@ title = "An introduction to circle STARKs"
 date = 2024-07-25
 path = "an-introduction-to-circle-starks"
 slug = "an-introduction-to-circle-starks"
+description = "How circle STARKs work over Mersenne prime fields: the circle group, circle codes, vanishing polynomials, the circle FFT and the changes needed in FRI."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Math"]

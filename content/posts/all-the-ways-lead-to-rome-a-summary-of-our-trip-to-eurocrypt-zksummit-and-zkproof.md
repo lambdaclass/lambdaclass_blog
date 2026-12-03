@@ -9,6 +9,7 @@ description = "During the last two weeks, cryptographic research moved to Rome w
 tag = ["Cryptography", "Zero-Knowledge Proofs"]
 
 [extra]
+seo_title = "All ways lead to Rome: Eurocrypt, zkSummit and zkProof"
 authors = ["LambdaClass"]
 feature_image = "/images/2026/all-the-ways-lead-to-rome-a-summary-of-our-trip-to-eurocrypt-zksummit-and-zkproof/A_Roman_Triumph-_about_1630-_Peter_Paul_Rubens.jpg"
 math = false

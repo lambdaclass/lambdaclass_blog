@@ -3,6 +3,7 @@ title = "The hunting of the (zk)-SNARK"
 date = 2023-01-11
 path = "the-hunting-of-the-zk-snark"
 slug = "the-hunting-of-the-zk-snark"
+description = "An introduction to zk-SNARKs: their properties, setup, probabilistic proofs and commitment schemes, the anatomy of a SNARK, and the KZG commitment scheme."
 
 [extra]
 math = true

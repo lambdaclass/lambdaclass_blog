@@ -3,6 +3,7 @@ title = "How to code FRI from scratch"
 date = 2023-08-18
 path = "how-to-code-fri-from-scratch"
 slug = "how-to-code-fri-from-scratch"
+description = "How to implement the FRI low-degree test in Rust as in Lambdaworks: folding polynomials into layers, Merkle commitments, decommitment, verification, security."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Cryptography"]

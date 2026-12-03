@@ -3,6 +3,7 @@ title = "The missing institution of the Internet: Ethereum"
 date = 2025-12-02
 path = "the-missing-institution-of-the-internet-ethereum"
 slug = "the-missing-institution-of-the-internet-ethereum"
+description = "The internet grew digital economies without institutions for ownership and enforcement. Ethereum encodes property rights and contracts as public infrastructure."
 
 [taxonomies]
 tag = ["Ethereum", "Finance"]

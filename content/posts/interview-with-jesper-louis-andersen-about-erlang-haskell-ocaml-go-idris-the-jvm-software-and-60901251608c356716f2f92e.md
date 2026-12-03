@@ -6,6 +6,7 @@ slug = "interview-with-jesper-louis-andersen-about-erlang-haskell-ocaml-go-idris
 description = "This is part II of the interview with Jesper Louis Andersen. You can read part I here. This part of the interview is mostly about Erlang…"
 
 [extra]
+seo_title = "Jesper Louis Andersen on Erlang, Haskell, OCaml, Go, Part II"
 feature_image = "/images/2025/12/Anton_van_Dyck_-_Samson_and_Delilah_-_Google_Art_Project.jpg"
 authors = ["LambdaClass"]
 
@@ -17,7 +18,7 @@ tag = ["Functional Programming", "Erlang", "Programming Languages"]
 
 This is part II of the interview with [Jesper Louis Andersen](https://twitter.com/jlouis666). You can read [part I here.](https://medium.com/this-is-not-a-monad-tutorial/interview-with-jesper-louis-andersen-about-erlang-haskell-ocaml-go-idris-the-jvm-software-and-b0de06440fbd#.4gidstolk) This part of the interview is mostly about Erlang, one of my favorite languages. If you want to learn Erlang, take a look at [Spawned Shelter](http://spawnedshelter.com/), a website I made for Erlang newcomers.
 
-![](/images/max/2000/1-DCzEYU60hk2pO7WCJj3GoQ.jpeg)
+![Propaganda-style poster of workers raising a lambda symbol with the slogan The functional way is the right way](/images/max/2000/1-DCzEYU60hk2pO7WCJj3GoQ.jpeg)
 
 **What are the advantages of the Erlang VM over the JVM and vice versa?**
 

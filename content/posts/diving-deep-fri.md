@@ -3,8 +3,10 @@ title = "Diving DEEP FRI in the STARK world: learning your daily moon math with 
 date = 2023-03-06
 path = "diving-deep-fri"
 slug = "diving-deep-fri"
+description = "A pen-and-paper STARK example over the integers modulo 17: interpolating the trace, constraints, the composition polynomial, DEEP sampling and FRI layers."
 
 [extra]
+seo_title = "Diving DEEP FRI in the STARK world with a concrete example"
 math = true
 feature_image = "/images/2025/12/Peter_Paul_Rubens_-_The_Fall_of_Phaeton_-National_Gallery_of_Art-.jpg"
 authors = ["LambdaClass"]

@@ -219,7 +219,7 @@ If you want to see 3SF-mini in action, ethlambda is open source and running mult
 - [Join us on Telegram](https://t.me/ethlambda_client)
 - [Follow us on X](https://x.com/ethlambda_lean)
 
-![](/images/2026/lean_consensus_finality/finalization-cascade.png)
+![Diagram of slots N to N+2: each new head justifies its parent and finalizes the block before it](/images/2026/lean_consensus_finality/finalization-cascade.png)
 
 
 At each slot, validators vote for the newest block as their target, citing the latest justified checkpoint as source:
@@ -276,9 +276,9 @@ Why restrict which slots can be justified? Because it creates **natural vote con
 
 Justification alone doesn't make a block permanent. A justified checkpoint becomes **finalized** when the next justifiable slot is also justified, and there are **no justifiable slots in between**. Source and target must be consecutive entries in the justifiability schedule.
 
-![](/images/2026/lean_consensus_finality/finalization-fails.png)
+![Diagram where source 13 and target 16 are justified but justifiable slots 14 and 15 lie between them, so finalization fails](/images/2026/lean_consensus_finality/finalization-fails.png)
 
-![](/images/2026/lean_consensus_finality/finalization-succeeds.png)
+![Diagram where source 16 and target 19 are justified and slots 17 and 18 are not justifiable, so slot 16 is finalized](/images/2026/lean_consensus_finality/finalization-succeeds.png)
 
 
 The reasoning is elegant: if no justifiable slot exists between source and target, then validators couldn't have directed their votes anywhere else. There's no alternative justification path. That structural impossibility is what makes the checkpoint irreversible.
@@ -293,7 +293,7 @@ In addition to being a filter, the justifiability schedule is also a **backoff m
 
 Consider a network that's been partitioned for a long time. The finalized slot is stuck at 0, and the chain head is near slot 1000:
 
-![](/images/2026/lean_consensus_finality/justifiable-gaps.png)
+![Diagram of justifiable slots 961, 992 and 1024 near delta 1000, separated by gaps of 31 and 32 unjustifiable slots](/images/2026/lean_consensus_finality/justifiable-gaps.png)
 
 Once the network converges:
 
@@ -323,13 +323,13 @@ Let's walk through a realistic scenario where a fork delays finalization, and se
 
 **Slots 102-103: Fork splits votes.**
 
-![](/images/2026/lean_consensus_finality/fork-choice.png)
+![LMD GHOST fork tree after justified block 101: branch a has 5 votes, branch b has 4, so head is B103a](/images/2026/lean_consensus_finality/fork-choice.png)
 
 Neither branch clears two-thirds. Safe target is stuck at block 101. Attestations can't advance justification because the walk-back from head always lands on the source, so there's nothing new to justify.
 
 **Slot 104: Fork resolves.** Validators V7 and V8 receive block 102a (delayed by the partition) and switch sides.
 
-![](/images/2026/lean_consensus_finality/fork-choice-2.png)
+![LMD GHOST fork tree after V7 and V8 switch to branch a, giving it 7 votes against 2; head is B104a](/images/2026/lean_consensus_finality/fork-choice-2.png)
 
 B102a now has 7 votes >= 6. Safe target advances to B102a. Slot 102 is justifiable (delta=2 <= 5). Attestations with `source=101, target=102` reach supermajority: `3*7=21 >= 2*9=18`. Slot 102 is **justified**. No justifiable slots between 101 and 102, so slot 101 is **finalized**.
 
@@ -339,7 +339,7 @@ All 9 validators are on the a-branch. Slot 105 with target=B104a is justified. B
 
 In slot 106 target=B105a is justified. No justifiable slots between 104 and 105, so slot 104 is **finalized**. Finalization jumped from 101 to 104, skipping 102 and 103.
 
-![](/images/2026/lean_consensus_finality/slot-timeline.png)
+![Timeline of slots 100 to 106 showing head, safe target, justified and finalized checkpoints as the fork resolves](/images/2026/lean_consensus_finality/slot-timeline.png)
 
 The fork caused a brief stall, but the protocol recovered within two slots of convergence. No special recovery mode, no operator intervention. The same rules that handle the happy path handle the unhappy one.
 

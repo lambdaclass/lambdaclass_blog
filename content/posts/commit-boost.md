@@ -8,6 +8,7 @@ description = "We interviewed Drew Van der Werff on Commit Boost, a new Ethereum
 tag = ["Ethereum"]
 
 [extra]
+seo_title = "Interview with Drew Van der Werff, creator of Commit-Boost"
 authors = ["LambdaClass"]
 feature_image = "/images/2026/allegory-of-fortune-and-virtue-peter-paul-rubens.jpg"
 math = false

@@ -13,7 +13,7 @@ authors = ["LambdaClass"]
 tag = ["Programming", "Functional Programming"]
 +++
 
-![](/images/max/2000/1-uFlthCHz1YbmOvzhdVBrFw.jpeg)
+![Hand-drawn chart of the Sochin karate kata showing each numbered stance and movement step by step](/images/max/2000/1-uFlthCHz1YbmOvzhdVBrFw.jpeg)
 
 I tend to think that if I do not know how to implement something then I do not undestand completely how it works. That is why I want to learn so many things: new frameworks, programming languages, garbage collectors, type systems, compilers, editors, operating systems, protocols, kernel development. The road to enlightenment is long and difficult. To make things worse, you need to invest time on keeping up to date with technologies you thought you already knew. I usually feel like Mario in one of those levels where he needs to jump between moving clouds to reach the finish line.
 
@@ -72,7 +72,7 @@ Other two good tutorials worth mentioning are [Clojure from the ground up](https
 
 Clojure is not Java, neither Common Lisp or Scheme. You should learn to write idiomatic Clojure. The Joy of Clojure is your best friend to become a native Clojure speaker:
 
-[About The Joy of ClojureWhen this book was conceived, our first instinct was to create a comprehensive com- parison between Clojure and its…www.joyofclojure.com![](/images/external/medium-B4upiW5LhjZYt_TK.jpg)](http://www.joyofclojure.com/the-book/)
+[About The Joy of ClojureWhen this book was conceived, our first instinct was to create a comprehensive com- parison between Clojure and its…www.joyofclojure.com![Cover of the book The Joy of Clojure by Michael Fogus and Chris Houser](/images/external/medium-B4upiW5LhjZYt_TK.jpg)](http://www.joyofclojure.com/the-book/)
 
 It is also important to follow table manners or the [Clojure style guide](https://github.com/bbatsov/clojure-style-guide).
 

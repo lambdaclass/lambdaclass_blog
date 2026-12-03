@@ -3,8 +3,10 @@ title = "If you don't know, look it up or how to create lookup tables for zero k
 date = 2023-11-02
 path = "lookups"
 slug = "lookups"
+description = "How lookup arguments let ZK provers check range checks and bitwise operations against a table, and how Plookup is added to Plonk round by round."
 
 [extra]
+seo_title = "If you don't know, look it up: lookup tables for ZK proofs"
 math = true
 feature_image = "/images/2025/12/Hubert_Robert_-French_-_A_Hermit_Praying_in_the_Ruins_of_a_Roman_Temple_-_Google_Art_Project.jpg"
 authors = ["LambdaClass"]

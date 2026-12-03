@@ -3,11 +3,13 @@ title = "Do You Want Quality Code? Learn How to Use Differential Fuzzers!"
 date = 2023-04-14
 path = "do-you-want-quality-code-learn-how-to-use-differential-fuzzers"
 slug = "do-you-want-quality-code-learn-how-to-use-differential-fuzzers"
+description = "What differential fuzzing is, when to use it, and how to build one in Rust with libfuzzer that compares two deflate decoders and adapts inputs and outputs."
 
 [taxonomies]
 tag = ["Security", "Programming"]
 
 [extra]
+seo_title = "Want Quality Code? Learn How to Use Differential Fuzzers"
 feature_image = "/images/2025/12/-Hercules_and_Achelous-_by_Cornelis_Cornelisz._van_Haarlem-_1590.jpg"
 authors = ["LambdaClass"]
 +++
@@ -68,7 +70,7 @@ In the example, we can see an example of a differential fuzzer. This fuzzer is c
 
 First, we have the imports that include the implementations we want to compare in our fuzzer. Then we have the function that´s going to run the fuzzer, in this case, is the `fuzz_target!()` function. This function supplies us with a randomly generated input, in this case, the variable `data`. With the previous `data` generated, we run the piece of code that we want to test. In cases like the one in the example code used by `libflate,` we need to adjust the random `data` to be received by the code in the first instance. As the last step we do the differential magic, that is, we compare the result returned by the different implementations.
 
-![](/images/external/DzicizT.png)
+![Terminal output of cargo fuzz run where the target panics with differential fuzz failed false-true and libFuzzer reports a deadly signal](/images/external/DzicizT.png)
 
 In this case, as we can see in the image when we run the fuzzer, it finds a crash because one of the implementations returns a valid result and the other one an error.
 

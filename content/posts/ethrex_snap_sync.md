@@ -19,13 +19,13 @@ At its core, an Ethereum node executes blocks. A block is a batch of transaction
 
 The EVM (Ethereum Virtual Machine) is the state machine that processes these transitions. Given state **S** and a block of transactions **[tx1, tx2, ..., txN]**, the EVM produces state **S'**:
 
-![](/images/2026/ethrex_snap_sync/1-mermaid-diagram-2026-03-13-093710.png)
+![Diagram of the EVM taking state S and a block of transactions tx1 to txN and producing the new state S'](/images/2026/ethrex_snap_sync/1-mermaid-diagram-2026-03-13-093710.png)
 
 This means that to start functioning, a node needs an **initial state**. For nodes running *full sync*, that state is **genesis** — the hardcoded state at block 0. The node then re-executes every block ever produced to arrive at the current state.
 
 But there's another option: download a state snapshot from somewhere in Ethereum's history and start executing blocks from that point forward. This is dramatically faster — you skip years of block execution and just need to catch up from your snapshot to the current head.
 
-![](/images/2026/ethrex_snap_sync/2-mermaid-diagram-2026-03-13-093738.png)
+![Diagram comparing full sync, which executes all blocks from genesis, with snap sync, which downloads state at block N and executes from N+1](/images/2026/ethrex_snap_sync/2-mermaid-diagram-2026-03-13-093738.png)
 
 The challenge is: how do you download a state that has hundreds of millions of accounts?
 
@@ -39,7 +39,7 @@ Ethereum stores its state in a Merkle Patricia Trie — a tree structure where t
 
 Fast sync downloads this trie **top-down**. You ask a peer for the root node, then its children, then their children, until you reach every leaf:
 
-![](/images/2026/ethrex_snap_sync/3-mermaid-diagram-2026-03-13-093755.png)
+![Fast sync in progress on a trie: root, branches A and B and leaves 1 and 2 downloaded, branch C and leaves 3 to 6 still pending](/images/2026/ethrex_snap_sync/3-mermaid-diagram-2026-03-13-093755.png)
 
 *Fast sync in progress: green nodes are downloaded, gray nodes are still pending. The trie is traversed top-down, level by level.*
 
@@ -55,7 +55,7 @@ Snap sync flips the approach. Instead of downloading the trie top-down (root -> 
 
 But there's a catch: downloading all the leaves also takes longer than 25 minutes. The pivot goes stale, we switch to a new one, and continue downloading. The resulting set of leaves is assembled from fragments of different blocks — a chimera that doesn't match any real on-chain state:
 
-![](/images/2026/ethrex_snap_sync/4-mermaid-diagram-2026-03-13-093658.png)
+![Downloaded account leaves across the key space, the first three from block N and the last three from block N+100](/images/2026/ethrex_snap_sync/4-mermaid-diagram-2026-03-13-093658.png)
 
 *Leaves downloaded from two different pivots. Blue leaves came from block N, orange from block N+100. Some accounts may have changed between these blocks, so the combined set doesn't represent any real state.*
 
@@ -90,9 +90,9 @@ After downloading leaves from multiple pivots and rebuilding the trie locally, w
 - We download 1 more account at block N+100: Dave (3 ETH).
 - Between block N and N+100, Alice's balance changed from 10 ETH to 7 ETH.
 
-![](/images/2026/ethrex_snap_sync/5-mermaid-diagram-2026-03-13-093826.png)
+![Chimera trie built from mixed pivots, with Alice's stale 10 ETH leaf, its branch and the root marked in red as wrong](/images/2026/ethrex_snap_sync/5-mermaid-diagram-2026-03-13-093826.png)
 
-![](/images/2026/ethrex_snap_sync/6-mermaid-diagram-2026-03-13-093843.png)
+![The real state trie at block N+100, where Alice has 7 ETH and the root hash differs from the chimera trie](/images/2026/ethrex_snap_sync/6-mermaid-diagram-2026-03-13-093843.png)
 
 *Above: the trie we built has a wrong root because Alice's balance is stale. Below: the real state at block N+100. Healing must fix the red nodes to make our trie match.*
 
@@ -141,9 +141,9 @@ The most important invariant in the entire healing algorithm is:
 
 This invariant is what makes healing efficient. When walking the trie top-down, if we encounter a node that's already in the DB, we can skip the entire subtree — we know everything below it is already there.
 
-![](/images/2026/ethrex_snap_sync/7-mermaid-diagram-2026-03-13-093856.png)
+![Trie where node A and all its descendants B to G are in the database, so the subtree invariant holds](/images/2026/ethrex_snap_sync/7-mermaid-diagram-2026-03-13-093856.png)
 
-![](/images/2026/ethrex_snap_sync/8-mermaid-diagram-2026-03-13-093912.png)
+![Trie violating the subtree invariant: A and B are in the database but B's child E is missing](/images/2026/ethrex_snap_sync/8-mermaid-diagram-2026-03-13-093912.png)
 
 *Top: the invariant holds — if the healer finds A in the DB, it can safely skip the entire subtree. Bottom: if the invariant is violated (E is missing), the healer would skip A's subtree and never discover the gap, resulting in a corrupted trie.*
 
@@ -219,7 +219,7 @@ This preserves the subtree invariant across healing cycles. If healing is interr
 
 The state healing algorithm (`heal_state_trie` in `state.rs`) is an async event loop:
 
-![](/images/2026/ethrex_snap_sync/9-mermaid-diagram-2026-03-13-093947.png)
+![Sequence diagram of the state healing loop between event loop, download queue, snap peers, mpsc channel, healing queue and RocksDB](/images/2026/ethrex_snap_sync/9-mermaid-diagram-2026-03-13-093947.png)
 
 In detail:
 
@@ -267,7 +267,7 @@ pub type StorageHealingQueue = HashMap<StorageHealingQueueKey, StorageHealingQue
 
 Both healing algorithms share the same concurrency pattern:
 
-![](/images/2026/ethrex_snap_sync/10-mermaid-diagram-2026-03-13-094004.png)
+![Concurrency model: a single event loop spawns tokio GetTrieNodes tasks per peer over mpsc channels and one blocking RocksDB writer](/images/2026/ethrex_snap_sync/10-mermaid-diagram-2026-03-13-094004.png)
 
 This design keeps the state management simple (no locks on the healing queue) while still achieving high throughput through concurrent network requests. The event loop is the only thing that reads or writes the healing queue and download queue — the tokio tasks only do network I/O and send results back through the channel.
 

@@ -26,7 +26,7 @@ To dogfood the Router, we started collaborating with [our partners at Zonda Mark
 
 The Factory brings together the two core parts of a PropAMM: the on-chain contract that fills swaps and the off-chain quote updater that publishes its prices.
 
-![](/images/2026/announcing-propamm-factory/image-1.png)
+![Flow diagram: exchange feeds go to the quote updater, signed quotes go to builders and the registry, and the router sends swaps to your PropAMM](/images/2026/announcing-propamm-factory/image-1.png)
 
 The quote updater connects to exchange feeds, runs a pricing model for each pair, signs the price updates, and streams them to your configured builders. A builder places the applicable price update before the swaps that use it, the PropAMM contract then reads that price from the Priority Update Registry and fills the trades.
 

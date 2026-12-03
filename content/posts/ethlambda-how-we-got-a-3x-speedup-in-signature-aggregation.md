@@ -68,7 +68,7 @@ Someone from the leanConsensus community mentioned that compiling leanMultisig f
 
 ## Results
 
-![](/images/2026/ethlambda-how-we-got-a-3x-speedup-in-signature-aggregation/metrics.png)
+![Grafana dashboard of a 4-node ethlambda devnet with finalized, justified and head slots advancing steadily after the fixes](/images/2026/ethlambda-how-we-got-a-3x-speedup-in-signature-aggregation/metrics.png)
 
 With async aggregation and `x86-64-v3` in place, our devnet 4 runs match the throughput we had before recursive aggregation, with the verifier-side savings recursion promised on top.
 

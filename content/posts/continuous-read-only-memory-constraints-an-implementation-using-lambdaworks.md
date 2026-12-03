@@ -3,11 +3,13 @@ title = "Continuous Read-Only Memory Constraints: An implementation using Lambda
 date = 2024-12-02
 path = "continuous-read-only-memory-constraints-an-implementation-using-lambdaworks"
 slug = "continuous-read-only-memory-constraints-an-implementation-using-lambdaworks"
+description = "Implementing the constraints for Cairo's continuous, non-deterministic read-only memory in Lambdaworks: continuity, single-value and permutation constraints."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs"]
 
 [extra]
+seo_title = "Continuous read-only memory constraints with Lambdaworks"
 math = true
 feature_image = "/images/2025/12/Joseph_Vernet_bundet_til_masten.jpg"
 authors = ["LambdaClass"]

@@ -3,23 +3,24 @@ title = "The eleventh year: what to do after having taught yourself programming 
 date = 2015-01-11
 path = "the-eleventh-year-what-to-do-after-having-taught-yourself-programming-in-ten-years"
 slug = "the-eleventh-year-what-to-do-after-having-taught-yourself-programming-in-ten-years"
-description = "You have followed the “Teach Yourself Programming in Ten Years” advice. Now what?"
+description = "Goals for 2015 after a decade as a programmer and sysadmin: finish gut, tinyerl and lunfardo, then study distributed systems and programming language design."
 
 [taxonomies]
 tag = ["Programming"]
 
 [extra]
+seo_title = "The eleventh year after teaching yourself programming"
 feature_image = "/images/2025/12/Poussin_-_Paysage_avec_saint_Jean_a--_Patmos_-_Chicago_Art_Institute.jpg"
 authors = ["LambdaClass"]
 +++
 
-![](/images/2025/12/1-ITiI4UpZDr3uVhpAqtmzIw.png)
+![Emacs split into panes showing Magit status, Elisp config and Erlang code from the gut project](/images/2025/12/1-ITiI4UpZDr3uVhpAqtmzIw.png)
 
 You have followed the “[Teach Yourself Programming in Ten Years](http://norvig.com/21-days.html)” advice. Now what?
 
 * * *
 
-![](/images/max/2000/1-oNMoLW1PYnEIcHQaHkDD_w.jpeg)__“when you don’t create things, you become defined by your tastes rather than ability. your tastes only narrow & exclude people. so create.”―__****Why The Lucky  Stiff****
+![Cartoon of Homer Simpson as Santa stuck in a chimney while Bart and the dog watch](/images/max/2000/1-oNMoLW1PYnEIcHQaHkDD_w.jpeg)__“when you don’t create things, you become defined by your tastes rather than ability. your tastes only narrow & exclude people. so create.”―__****Why The Lucky  Stiff****
 
 Christmas and the new year’s eve have passed. Now you are a few kilograms fatter. You have spent the last few days reading Hacker News and Reddit and playing League of Legends or GTA V for the PS4. Finally, even if you will never accomplish all of them, you know that it is time to write your goals for this new year.
 
@@ -49,7 +50,7 @@ swank-js for editing Javascript…
 
 and undo-tree for treating history as tree.
 
-![](/images/max/2000/1-xcDvxVvdrTYMR_WMunTlqw.png)
+![Emacs with JavaScript code on the left and the undo-tree visualizer showing edit history as a branching tree](/images/max/2000/1-xcDvxVvdrTYMR_WMunTlqw.png)
 
 This video shows really well how easy it is to hack with Emacs and lisp:
 
@@ -77,7 +78,7 @@ Next I want to implement Plan9 [venti](https://medium.com/@jlouis666/eventi-ffd4
 
 I hope I will have some spare time to play with the following list of interesting Erlang libraries: [fuse](https://github.com/jlouis/fuse), [safetyvalve](https://github.com/jlouis/safetyvalve), [dispcount](https://github.com/ferd/dispcount), [worker_pool](https://github.com/inaka/worker_pool), [epocxy](https://github.com/duomark/epocxy), [pobox](https://github.com/ferd/pobox), and to read the latest book from [Fred Hébert](http://ferd.ca/):
 
-[Stuff Goes Bad: Erlang in AngerThis book intends to be a little guide about how to be the Erlang medic in a time of war. It is first and foremost a…www.erlang-in-anger.com![](/images/external/medium-nevqmTdZyE2QPpJN.png)](http://www.erlang-in-anger.com/)
+[Stuff Goes Bad: Erlang in AngerThis book intends to be a little guide about how to be the Erlang medic in a time of war. It is first and foremost a…www.erlang-in-anger.com![Cover of Fred Hébert's book Stuff Goes Bad: Erlang in Anger](/images/external/medium-nevqmTdZyE2QPpJN.png)](http://www.erlang-in-anger.com/)
 
 ### Programming Languages
 
@@ -91,7 +92,7 @@ Someday I hope that I can implement an Erlang clone that runs on the [really](ht
 
 Since I am noob in this area and I like to share what I learn I will continue interviewing language developers and good devs for my [Indie Programming Languages](https://medium.com/indie-programming-languages) collection. I will publish two interviews in the following weeks. In the meanwhile you can read:
 
-[Indie languages — Interview with Timothy Baldridge, Pixie’s language creatorPlease tell us a little bit about Pixie’s inception and the road to the current status I’ve been a language hacker for…medium.com![](/images/fit/c/160/160/1-jYqNf1VQpmxhv7WwkPm1Ag.jpeg)](https://medium.com/p/cadbc36418dc)
+[Indie languages — Interview with Timothy Baldridge, Pixie’s language creatorPlease tell us a little bit about Pixie’s inception and the road to the current status I’ve been a language hacker for…medium.com![Tinker Bell fairy illustration used as the thumbnail of the Pixie language interview](/images/fit/c/160/160/1-jYqNf1VQpmxhv7WwkPm1Ag.jpeg)](https://medium.com/p/cadbc36418dc)
 
 ### Do you need a cool project?
 
@@ -103,4 +104,4 @@ As you have read, in my free time I am not trying to code anything groundbreakin
 
 Even if this is not your eleventh year in the world of development and you are pretty new, I cannot stress enough how much functional programming will open your mind. At least in my case it has been a mind-blowing experience since it has opened me the hell’s gate of distributed systems and programming languages implementation and design. Someday it might be time to return to the old and powerful C, but not yet…
 
-![](/images/max/2000/1-zIUcPGRK3us1N3oFwJ8y5w.jpeg)
+![Tweet by William Morgan joking that functional programming turns smart competitors into unemployable crazies](/images/max/2000/1-zIUcPGRK3us1N3oFwJ8y5w.jpeg)

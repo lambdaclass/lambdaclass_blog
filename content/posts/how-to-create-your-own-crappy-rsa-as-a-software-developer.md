@@ -3,6 +3,7 @@ title = "How to create your own crappy RSA as a software developer"
 date = 2022-08-26
 path = "how-to-create-your-own-crappy-rsa-as-a-software-developer"
 slug = "how-to-create-your-own-crappy-rsa-as-a-software-developer"
+description = "How RSA works, from key generation to encryption and decryption, its common pitfalls and attacks, and how to implement its basic arithmetic in Rust."
 
 [extra]
 math = true

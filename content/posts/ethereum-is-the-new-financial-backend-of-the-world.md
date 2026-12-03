@@ -3,6 +3,7 @@ title = "Ethereum is the new financial backend of the world"
 date = 2025-12-11
 path = "ethereum-is-the-new-financial-backend-of-the-world"
 slug = "ethereum-is-the-new-financial-backend-of-the-world"
+description = "Federico Carrone and Roberto Catalan argue Ethereum lowers the frictions of trust, transfer and triangulation by turning custody and settlement into software."
 
 [taxonomies]
 tag = ["Ethereum", "Finance"]

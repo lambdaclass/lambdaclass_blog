@@ -3,9 +3,10 @@ title = "BEAM all the things! ClojErl, an implementation of Clojure on the Erlan
 date = 2021-07-15
 path = "clojerl-an-implementation-of-the-clojure-language-that-runs-on-the-beam"
 slug = "clojerl-an-implementation-of-the-clojure-language-that-runs-on-the-beam"
-description = "An interview with its creator, Juan Facorro."
+description = "Interview with Juan Facorro, creator of ClojErl, Clojure on the BEAM: the actor model, losing Java interop, Erlang and Elixir interop, and the hardest parts."
 
 [extra]
+seo_title = "BEAM all the things! ClojErl, Clojure on the Erlang VM"
 feature_image = "/images/2025/12/Screenshot-2025-12-17-at-10.39.00---AM.png"
 authors = ["LambdaClass"]
 

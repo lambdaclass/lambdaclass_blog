@@ -17,7 +17,7 @@ Welcome back to another interview of [Not a Monad Tutorial](https://notamonadtut
 
 Vote and discuss at [lobsters](https://lobste.rs/s/nz28ef/pythonist_finds_new_home_at_clojure_land), [reddit](https://www.reddit.com/r/programming/comments/65ct5j/a_pythonist_finds_a_new_home_at_clojure_land/), [hn](https://news.ycombinator.com/item?id=14114624).
 
-![](/images/max/2000/1-4XmtTGqxc82DyQwcpmr9pw.jpeg)A wallpaper I created for my OpenBSD laptop. Lisp, BSD, Erlang, Rust. We live in the best of all possible worlds.
+![Laptop wallpaper: black and white photo of a bearded man at a computer terminal with the text LISP, keeping programming weird since 1959](/images/max/2000/1-4XmtTGqxc82DyQwcpmr9pw.jpeg)A wallpaper I created for my OpenBSD laptop. Lisp, BSD, Erlang, Rust. We live in the best of all possible worlds.
 
 **You are quite in love with Python. Why is that?**
 

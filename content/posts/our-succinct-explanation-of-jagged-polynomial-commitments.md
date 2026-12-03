@@ -3,6 +3,7 @@ title = "Our Succinct explanation of jagged polynomial commitments"
 date = 2025-06-06
 path = "our-succinct-explanation-of-jagged-polynomial-commitments"
 slug = "our-succinct-explanation-of-jagged-polynomial-commitments"
+description = "Succinct's jagged polynomial commitments explained: packing tables with unequal column lengths into one dense multilinear polynomial, the jagged PCS, batching."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Math"]

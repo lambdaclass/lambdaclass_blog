@@ -3,6 +3,7 @@ title = "An overview of the Groth16 proof system"
 date = 2023-10-17
 path = "groth16"
 slug = "groth16"
+description = "How the Groth16 proof system works: arithmetization into R1CS and quadratic arithmetic programs, trusted setup, proof generation and pairing-based verification."
 
 [extra]
 math = true

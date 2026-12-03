@@ -3,6 +3,7 @@ title = "An overview of the Stone Cairo STARK Prover"
 date = 2023-09-28
 path = "overview-of-the-stone-prover"
 slug = "overview-of-the-stone-prover"
+description = "A walkthrough of Starkware's open-source Stone Prover for Cairo: domains, the transcript, composition and DEEP polynomials, the commitment scheme and FRI."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs"]
@@ -101,7 +102,7 @@ There are two implementations of this: the Fibonacci AIR and the Cairo AIR (`Cpu
 
 The flag `-generate_annotations` can be enabled when the main prover is executed. This logs the interactions between the prover and the verifier and can help debug and address compatibility issues. The annotations are added to the output JSON file of the proof.
 
-![](/images/external/r15g0-BAn.png)
+![Proof annotations from the Stone Prover logging prover-verifier interactions: trace commitments, interaction elements and OODS values](/images/external/r15g0-BAn.png)
 
 ### Hash functions
 

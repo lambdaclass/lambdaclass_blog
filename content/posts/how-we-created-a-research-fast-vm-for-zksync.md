@@ -3,6 +3,7 @@ title = "How we created a research fast VM for ZKsync"
 date = 2024-08-05
 path = "how-we-created-a-research-fast-vm-for-zksync"
 slug = "how-we-created-a-research-fast-vm-for-zksync"
+description = "How we reimplemented ZKsync's EraVM for speed and to explore parallel execution: a simple-first process, how EraVM differs from the EVM, and a contract example."
 
 [taxonomies]
 tag = ["Zero-Knowledge Proofs", "Performance"]
