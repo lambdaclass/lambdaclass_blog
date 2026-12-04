@@ -48,6 +48,8 @@ jobs:
 
       - name: Redirect old Ghost URLs (post-build)
         run: python3 scripts/legacy_redirects.py public
+      - name: Write Markdown copies of articles (post-build)
+        run: python3 scripts/markdown_copies.py public
 
       - name: Minify CSS
         run: nix develop --command sh -c 'find public -name "*.css" -print0 | xargs -0 -I{} lightningcss --minify {} -o {}'

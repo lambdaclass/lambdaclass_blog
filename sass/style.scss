@@ -2089,6 +2089,94 @@ input {
   text-underline-offset: 2px;
 }
 
+// "Cite this article" (macros/cite.html): collapsed by default.
+.cite {
+  margin-bottom: 2rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--lc-rule);
+  border-radius: 6px;
+  background: var(--lc-bg-raised);
+  font-family: var(--lc-sans);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+
+  summary {
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker { display: none; }
+
+    &::after {
+      content: "";
+      display: inline-block;
+      width: 0.4em;
+      height: 0.4em;
+      margin: 0 0 0.15em 0.6em;
+      border-right: 1.5px solid currentColor;
+      border-bottom: 1.5px solid currentColor;
+      transform: rotate(-45deg);
+      transition: transform var(--lc-ease);
+    }
+  }
+
+  &[open] summary::after { transform: rotate(45deg); }
+
+  .cite-plain {
+    margin-top: 0.9rem;
+    color: var(--lc-ink-soft);
+    overflow-wrap: anywhere;
+  }
+
+  .cite-bibtex {
+    position: relative;
+    margin-top: 0.9rem;
+  }
+
+  pre {
+    margin: 0;
+    padding: 0.9rem 1rem;
+    overflow-x: auto;
+    background: var(--lc-code-bg);
+    color: var(--lc-code-ink);
+    border-radius: 4px;
+    font-family: var(--lc-mono);
+    font-size: 0.75rem;
+    line-height: 1.6;
+  }
+
+  .cite-copy {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.4rem 0.6rem;
+    font: 600 0.6875rem/1 var(--lc-sans);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--lc-code-meta);
+    background: var(--lc-code-bg);
+    border: 1px solid var(--lc-code-rule);
+    border-radius: 4px;
+    cursor: pointer;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--lc-code-ink);
+      border-color: var(--lc-code-meta);
+    }
+  }
+
+  .cite-source {
+    margin-top: 0.75rem;
+    font-size: 0.8125rem;
+    color: var(--lc-meta);
+
+    a {
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+    }
+  }
+}
+
 .series-nav {
   margin-bottom: 2rem;
   padding: 1.25rem 1.5rem;
@@ -2210,6 +2298,7 @@ input {
   .project-cards,
   .related,
   .post-tags-footer,
+  .cite,
   .post-navigation {
     display: none !important;
   }

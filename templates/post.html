@@ -1,6 +1,7 @@
 {% import "macros/img.html" as img %}
 {% import "macros/seo.html" as seo %}
 {% import "macros/newsletter.html" as newsletter %}
+{% import "macros/cite.html" as cite %}
 {% extends "base.html" %}
 
 {#- Search results cut titles near 60 characters; long titles drop the site suffix. -#}
@@ -54,6 +55,7 @@
 {% endblock twitter_tags %}
 
 {% block head_extra %}
+<link rel="alternate" type="text/markdown" title="Markdown" href="{{ page.permalink }}index.md">
 {% if page.extra.feature_image %}{{ img::preload(path=page.extra.feature_image, sizes="(max-width: 1040px) 100vw, 960px") }}{% endif %}
 {%- set desc = seo::describe(page=page, length=300) -%}
 <script type="application/ld+json">
@@ -205,6 +207,8 @@
         </aside>
         {% endif %}
 
+        {{ cite::box(page=page) }}
+
         {% if page.taxonomies.tag %}
         <div class="post-tags-footer">
             <span class="eyebrow tags-label">Topics</span>
@@ -320,6 +324,18 @@
         }, { passive: true });
         mark();
     }
+
+    // "Cite this article": copy the BibTeX entry.
+    const citeCopy = document.querySelector('.cite-copy');
+    if (citeCopy) citeCopy.addEventListener('click', async () => {
+        try {
+            await navigator.clipboard.writeText(document.querySelector('.cite-bibtex code').textContent);
+            citeCopy.textContent = 'Copied';
+        } catch (err) {
+            citeCopy.textContent = 'Copy failed';
+        }
+        setTimeout(() => { citeCopy.textContent = 'Copy BibTeX'; }, 2000);
+    });
 })();
 </script>
 {% endblock %}

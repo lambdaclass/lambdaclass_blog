@@ -1,0 +1,36 @@
+{#- "Cite this article": a plain reference and a BibTeX entry. Authors come from
+    [extra] authors, or the organisation when a post has none. -#}
+{% macro box(page) %}
+{%- set authors = page.extra.authors | default(value=["LambdaClass"]) -%}
+{%- set year = page.date | date(format="%Y") -%}
+{%- set stop = ["the","a","an","of","in","on","to","for","and","or","how","why","what","is","at","from","with","by","its","are","we","our","your"] -%}
+{%- set_global words = [] -%}
+{%- for w in page.slug | split(pat="-") -%}
+    {%- if w and w not in stop and words | length < 2 -%}{%- set_global words = words | concat(with=w) -%}{%- endif -%}
+{%- endfor -%}
+{%- set key_words = words | join(sep="") -%}
+{%- set key = "lambdaclass" ~ year ~ key_words -%}
+{%- set title = page.title | striptags | trim -%}
+{%- set_global bib_authors = [] -%}
+{%- for a in authors -%}
+    {%- if a == "LambdaClass" -%}{%- set_global bib_authors = bib_authors | concat(with="{LambdaClass}") -%}
+    {%- else -%}{%- set_global bib_authors = bib_authors | concat(with=a) -%}{%- endif -%}
+{%- endfor -%}
+{%- set bib_title = title | replace(from="&", to="\&") | replace(from="%", to="\%") | replace(from="#", to="\#") | replace(from="_", to="\_") | replace(from="$", to="\$") -%}
+<details class="cite" id="cite">
+    <summary class="eyebrow">Cite this article</summary>
+    <p class="cite-plain">{{ authors | join(sep=", ") }}. &ldquo;{{ title }}{% if not title is ending_with("?") and not title is ending_with("!") %}.{% endif %}&rdquo; <em>{{ config.title }}</em>, {{ page.date | date(format="%B %-d, %Y") }}. {{ page.permalink }}</p>
+    <div class="cite-bibtex">
+<pre><code>@misc{ {{- key }},
+  title        = { {{- bib_title }}},
+  author       = { {{- bib_authors | join(sep=" and ") }}},
+  howpublished = {\url{ {{- page.permalink }}}},
+  year         = { {{- year }}},
+  month        = {{ page.date | date(format="%b") | lower }},
+  note         = {{ "{" }}{{ config.title }}}
+}</code></pre>
+        <button type="button" class="cite-copy">Copy BibTeX</button>
+    </div>
+    <p class="cite-source"><a href="{{ page.permalink }}index.md" type="text/markdown">Markdown version</a> of this article</p>
+</details>
+{% endmacro box %}

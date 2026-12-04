@@ -53,8 +53,9 @@ def main():
         "Rust, formal verification, distributed systems and programming languages. "
         "%d articles since 2014." % len(posts),
         "",
-        "Every article is plain HTML at its URL. Full-text feeds: "
-        "%s/rss.xml and %s/atom.xml; each topic also has its own feed at /tag/<topic>/rss.xml." % (SITE, SITE),
+        "Every article is plain HTML at its URL, with a Markdown copy at <URL>index.md "
+        "(for example %s/a-sharper-look-at-fri/index.md). Full-text feeds: "
+        "%s/rss.xml and %s/atom.xml; each topic also has its own feed at /tag/<topic>/rss.xml." % (SITE, SITE, SITE),
         "",
         "## Start here",
         "",
