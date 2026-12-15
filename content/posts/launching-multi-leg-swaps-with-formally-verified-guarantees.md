@@ -29,9 +29,8 @@ If a particular leg reverts or delivers too little, the router rolls back the le
 Suppose you're swapping 1,000 USDC. Venue A offers a good quote for 600 USDC, and venue B can fill another 250 USDC. A single-venue swap would send the full order to one venue. The new routing path can use both quotes and send the remaining 150 USDC to Uniswap.
 
 <figure>
-  <video controls autoplay loop muted playsinline preload="metadata" width="1600" height="900" style="width: 100%; height: auto; display: block;">
+  <video autoplay loop muted playsinline width="1600" height="900" aria-label="Animated example of a 1,000 USDC swap filling across five PropAMM legs: 400 USDC on venue A, 250 on B, 150 on C, and 100 each on D and E" style="width: 100%; height: auto; display: block;">
     <source src="/images/2026/launching-multi-leg-swaps-with-formally-verified-guarantees/multi-leg-swaps.mp4" type="video/mp4">
-    Your browser does not support the video tag.
   </video>
   <figcaption>A 1,000 USDC swap splitting across up to five PropAMM legs in a single transaction.</figcaption>
 </figure>
